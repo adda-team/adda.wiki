@@ -163,7 +163,7 @@ Below we list journal papers that use results of simulations using `ADDA`. They 
   1. M. A. Yurkin, V. P. Maltsev, and A. G. Hoekstra, “Convergence of the discrete dipole approximation. I. Theoretical analysis,” [J. Opt. Soc. Am. A 23, 2578-2591 (2006)](http://dx.doi.org/10.1364/JOSAA.23.002578).
 
 # 2005 and earlier (11) #
-Those papers used [earlier version of the code](EarlyHistory.md) before the public release of `ADDA`.
+Those papers used [earlier version of the code](EarlyHistory) before the public release of `ADDA`.
   1. M. A. Yurkin, K. A. Semyanov, P. A. Tarasov, A. V. Chernyshev, A. G. Hoekstra, and V. P. Maltsev, “Experimental and theoretical study of light scattering by individual mature red blood cells with scanning flow cytometry and discrete dipole approximation,” [Appl. Opt. 44, 5249-5256 (2005)](http://dx.doi.org/10.1364/AO.44.005249).
   1. A. G. Hoekstra, M. Frijlink, L. B. F. M. Waters, and P. M. A. Sloot, “Radiation forces in the discrete-dipole approximation,” [J. Opt. Soc. Am. A 18, 1944-1953 (2001)](http://dx.doi.org/10.1364/JOSAA.18.001944).
   1. A. G. Hoekstra, M. D. Grimminck, and P. M. A. Sloot, “Large scale simulations of elastic light scattering by a fast discrete dipole approximation,” [Int. J. Mod. Phys. C 9, 87-102 (1998)](http://dx.doi.org/10.1142/S012918319800008X).

@@ -6,7 +6,7 @@
 
 * [Download](http://developer.amd.com/tools-and-sdks/opencl-zone/opencl-libraries/amd-accelerated-parallel-processing-math-libraries/) the package of `clAmdFft` for Linux and install it. The default installation directory is `/opt/clAmdFft-<version>`. It is also possible to specify any other directory, for example, inside the home directory of a particular user.
 * Either
-  * specify paths to `include` and `lib64` (or `lib32`) subdirectories of the install directory in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA.md).
+  * specify paths to `include` and `lib64` (or `lib32`) subdirectories of the install directory in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA).
   * or add `.../include` to environmental variable `C_INCLUDE_PATH` and `.../lib64` (or `lib32`) - to `LIBRARY_PATH` and `LD_LIBRARY_PATH` (for linking and runtime). Setting `LD_LIBRARY_PATH` can be replaced by modifying `/etc/ld.so.conf` or by sourcing `appmlEnv.sh` in the installation directory.
 * There is a known bug when using `clAmdFft` together with `libOpenCL.so` provided by Nvidia GPU driver. During linking spurious errors appear, like:
 
@@ -32,5 +32,5 @@ If you want to compile `adda_ocl` on Windows yourself, proceed further:
 * [Download](http://developer.amd.com/tools/heterogeneous-computing/amd-accelerated-parallel-processing-math-libraries/) the installer of `clAmdFft` for Windows and install it. The default installation directory is `C:\Program Files (x86)\AMD\clAmdFft` or `C:\Program Files\AMD\clAmdFft`.
 * Add `bin64` or `bin32` (depending on the Windows bitness) subdirectory in the installation directory to Windows environmental variable `PATH`
 * Either
-  * specify paths to `include` and `bin64` (or `bin32`) subdirectories of the install directory in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA.md). The compiler will link directly to `*.dll` (instead of `*.lib`).
+  * specify paths to `include` and `bin64` (or `bin32`) subdirectories of the install directory in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA). The compiler will link directly to `*.dll` (instead of `*.lib`).
   * or copy contents of `include` folder and `clAmdFft.Runtime.dll` of `bin` folder to corresponding `include` and `lib` folders of the [MinGW/MSYS environment](InstallingMinGW.md#advanced-options).

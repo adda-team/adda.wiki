@@ -1,11 +1,11 @@
-Here most important changes are listed grouped by releases in reverse chronological order. Full history with all hardly significant details can be found in [doc/history](http://a-dda.googlecode.com/svn/trunk/doc/history). Very early history starting from 1990 is [documented separately](EarlyHistory.md). Packages of versions starting from 0.73 are available in [Downloads](Downloads.md), while earlier versions can be extracted from the [Subversion repository](http://code.google.com/p/a-dda/source/browse/tags/).
+Here most important changes are listed grouped by releases in reverse chronological order. Full history with all hardly significant details can be found in [doc/history](http://a-dda.googlecode.com/svn/trunk/doc/history). Very early history starting from 1990 is [documented separately](EarlyHistory). Packages of versions starting from 0.73 are available in [Downloads](Downloads), while earlier versions can be extracted from the [Subversion repository](http://code.google.com/p/a-dda/source/browse/tags/).
 
 
 
 # Ver. 1.2 - 08.06.13 #
 
-  * [Sparse mode](SparseMode.md) is now fully integrated into `ADDA` and significantly improved ([issue 98](https://code.google.com/p/a-dda/issues/detail?id=98)). It is designed for very porous particles.
-  * Linked to new OpenCL FFT library from AMD ([clAmdFft](InstallingclAmdFft.md)), it is now the default one in OpenCL mode ([issue 144](https://code.google.com/p/a-dda/issues/detail?id=144)). Speed improvement is a few times depending on the GPU. But there are some limitations ([issue 157](https://code.google.com/p/a-dda/issues/detail?id=157)).
+  * [Sparse mode](SparseMode) is now fully integrated into `ADDA` and significantly improved ([issue 98](https://code.google.com/p/a-dda/issues/detail?id=98)). It is designed for very porous particles.
+  * Linked to new OpenCL FFT library from AMD ([clAmdFft](InstallingclAmdFft)), it is now the default one in OpenCL mode ([issue 144](https://code.google.com/p/a-dda/issues/detail?id=144)). Speed improvement is a few times depending on the GPU. But there are some limitations ([issue 157](https://code.google.com/p/a-dda/issues/detail?id=157)).
   * New iterative solver `BCGS2` - an improved version of `BICGSTAB` ([issue 24](https://code.google.com/p/a-dda/issues/detail?id=24)).
   * New command line option argument `-init_field read <filenameY> [<filenameX>]` to initialize an iterative solver by the field read from file ([issue 2](https://code.google.com/p/a-dda/issues/detail?id=2)).
   * Behavior of WKB initial field was slightly improved. Before WKB result was assigned to **E**<sub>exc</sub>, now it is assigned to **E** (similar to the behavior of `-init_field read`).
@@ -26,7 +26,7 @@ Here most important changes are listed grouped by releases in reverse chronologi
 
 # Ver. 1.1 - 05.06.12 #
 
-  * New [OpenCL-based](OpenCL.md) version of `ADDA` to effectively use GPUs for simulations ([issue 118](https://code.google.com/p/a-dda/issues/detail?id=118)).
+  * New [OpenCL-based](OpenCL) version of `ADDA` to effectively use GPUs for simulations ([issue 118](https://code.google.com/p/a-dda/issues/detail?id=118)).
   * Calculation of radiation forces was largely improved, fixing several bugs. Now it is well-tested with only two remaining limitations ([issue 14](https://code.google.com/p/a-dda/issues/detail?id=14), [issue 135](https://code.google.com/p/a-dda/issues/detail?id=135)). Connected changes:
     * Output files `VisFrp-?.dat` were renamed into `RadForce-?`.
     * Command line option `-Cpr_mat` was renamed into `-Cpr`. The former was marked deprecated.
@@ -48,7 +48,7 @@ Here most important changes are listed grouped by releases in reverse chronologi
   * Added automatic tests of `ADDA` executables to `/tests/2exec` ([issue 6](https://code.google.com/p/a-dda/issues/detail?id=6)).
   * Minor bugs were fixed ([issue 123](https://code.google.com/p/a-dda/issues/detail?id=123), [issue 124](https://code.google.com/p/a-dda/issues/detail?id=124), [issue 128](https://code.google.com/p/a-dda/issues/detail?id=128), [issue 136](https://code.google.com/p/a-dda/issues/detail?id=136), [issue 139](https://code.google.com/p/a-dda/issues/detail?id=139), [issue 146](https://code.google.com/p/a-dda/issues/detail?id=146)).
   * Minor bug in handling input shape filename was fixed ([r1141](https://code.google.com/p/a-dda/source/detail?r=1141)).
-  * Several wiki pages were added: AddingShapeFileFormat, [Awards](Awards.md), [InstallingMinGW](InstallingMinGW.md), InstructionCommitters, LargestSimulations, [OpenCL](OpenCL.md), [Publications](Publications.md), and [References](References.md) ([issue 117](https://code.google.com/p/a-dda/issues/detail?id=117)).
+  * Several wiki pages were added: AddingShapeFileFormat, [Awards](Awards), [InstallingMinGW](InstallingMinGW), InstructionCommitters, LargestSimulations, [OpenCL](OpenCL), [Publications](Publications), and [References](References) ([issue 117](https://code.google.com/p/a-dda/issues/detail?id=117)).
   * Deprecated command line option `-prognose` was finally removed.
   * Automatic names for output directory were slightly changed ([r1106](https://code.google.com/p/a-dda/source/detail?r=1106)).
   * Two new development branches (try them at your own risk): weighted discretization ([issue 12](https://code.google.com/p/a-dda/issues/detail?id=12)) and sparse (non-FFT) DDA ([issue 98](https://code.google.com/p/a-dda/issues/detail?id=98)).
@@ -59,9 +59,9 @@ Here most important changes are listed grouped by releases in reverse chronologi
   * New predefined shapes: `bisphere`, `bicoated`, and `biellipsoid`.
   * New command line option `-scat_matr {muel|ampl|both|none}` to specify which scattering matrix (amplitude and/or Mueller) need to be stored to file ([issue 7](https://code.google.com/p/a-dda/issues/detail?id=7)).
   * Calculation of Green's tensor was accelerated by doing all 6 components at once ([issue 58](https://code.google.com/p/a-dda/issues/detail?id=58)).
-  * The code was refactored (see [current state](PackageDescription.md)). Makefiles were significantly improved (see [compilation instructions](CompilingADDA.md)). In particular, [issue 65](https://code.google.com/p/a-dda/issues/detail?id=65) and [issue 81](https://code.google.com/p/a-dda/issues/detail?id=81) were fixed.
+  * The code was refactored (see [current state](PackageDescription)). Makefiles were significantly improved (see [compilation instructions](CompilingADDA)). In particular, [issue 65](https://code.google.com/p/a-dda/issues/detail?id=65) and [issue 81](https://code.google.com/p/a-dda/issues/detail?id=81) were fixed.
   * [Homepage at Google Code](http://code.google.com/p/a-dda/) was completely rewritten. Now it is is the main official page of `ADDA`.
-  * Documentation was significantly reworked. Many sections of the [manual](http://a-dda.googlecode.com/svn/trunk/doc/manual.pdf), not directly related to performing light scattering simulations were moved to wiki pages. A number of other [wiki pages](GettingStarted.md) were added. `doc/faq` was moved to a wiki page [FAQ](FAQ.md).
+  * Documentation was significantly reworked. Many sections of the [manual](http://a-dda.googlecode.com/svn/trunk/doc/manual.pdf), not directly related to performing light scattering simulations were moved to wiki pages. A number of other [wiki pages](GettingStarted) were added. `doc/faq` was moved to a wiki page [FAQ](FAQ).
   * Several bugs in granule generator were fixed ([issue 108](https://code.google.com/p/a-dda/issues/detail?id=108), [issue 109](https://code.google.com/p/a-dda/issues/detail?id=109)).
   * Fixed bug in calculation of radiative forces ([r972](https://code.google.com/p/a-dda/source/detail?r=972)).
   * Minor bugs were fixed ([issue 93](https://code.google.com/p/a-dda/issues/detail?id=93), [issue 96](https://code.google.com/p/a-dda/issues/detail?id=96), [issue 97](https://code.google.com/p/a-dda/issues/detail?id=97), [issue 107](https://code.google.com/p/a-dda/issues/detail?id=107),  [issue 110](https://code.google.com/p/a-dda/issues/detail?id=110)).

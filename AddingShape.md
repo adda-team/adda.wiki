@@ -1,4 +1,4 @@
-This page describes how to add new shape, defined by a relatively small number of parameters. These shapes provide a high-level description, which is automatically discretized by `ADDA` into a set of dipoles (voxels). If you just want `ADDA` to read voxel structure from file, please consider [adding support for new format of shape file](AddingShapeFileFormat.md) instead.
+This page describes how to add new shape, defined by a relatively small number of parameters. These shapes provide a high-level description, which is automatically discretized by `ADDA` into a set of dipoles (voxels). If you just want `ADDA` to read voxel structure from file, please consider [adding support for new format of shape file](AddingShapeFileFormat) instead.
 
 All places in the code, where something should be added, are commented. These comments start with "`TO ADD NEW SHAPE`" and contain detailed description; the text below is less detailed. Added code should be analogous to shapes already present. The procedure is the following:
   * Add new shape descriptor in the file [const.h](http://code.google.com/p/a-dda/source/browse/trunk/src/const.h). Starting descriptor name with `SH_` is recommended, as well as adding a descriptive comment.
@@ -18,4 +18,4 @@ All places in the code, where something should be added, are commented. These co
 
 Please refer to section _Defining a Scatterer_ of the [manual](http://a-dda.googlecode.com/svn/trunk/doc/manual.pdf) for description of the above-mentioned variables and for general overview of how the particle shape is treated inside `ADDA`.
 
-If you add a new predefined shape to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters.md) to be incorporated in future releases.
+If you add a new predefined shape to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters) to be incorporated in future releases.

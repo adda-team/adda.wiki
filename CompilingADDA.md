@@ -4,7 +4,7 @@
 
 The simplest way to compile `ADDA` is using the provided `Makefile`. This can be done on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed, which includes but not limited to almost all Unix-type systems. Core parts of `ADDA` are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below).
 
-Position yourself in the `src/` directory of the [ADDA package](PackageDescription.md) and type "`make seq`", "`make mpi`", or "`make ocl`" to compile the sequential, MPI, or OpenCL version respectively (on some systems, GNU `make` is available under a different name, e.g. `gmake`) . Compiled executables are then `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl` respectively. Full list of possible targets (arguments to `make`) is the following:
+Position yourself in the `src/` directory of the [ADDA package](PackageDescription) and type "`make seq`", "`make mpi`", or "`make ocl`" to compile the sequential, MPI, or OpenCL version respectively (on some systems, GNU `make` is available under a different name, e.g. `gmake`) . Compiled executables are then `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl` respectively. Full list of possible targets (arguments to `make`) is the following:
 
 | Target | Description |
 |:-------|:------------|
@@ -22,9 +22,9 @@ Position yourself in the `src/` directory of the [ADDA package](PackageDescripti
 | `cleanrunsmpi` | Removes files produced during run of MPI version (located in `src/mpi/`).                                  |
 | `cleanrunsocl` | Removes files produced during run of OpenCL version (located in `src/ocl/`).                               |
 
-The [Makefile](http://code.google.com/p/a-dda/source/browse/trunk/src/Makefile) is designed to work out-of-box on many systems using [GNU compilers](http://www.gnu.org/software/gcc/) (intercompatible versions of `gcc` and `gfortran` are required). However, [FFTW3 package need to be installed](InstallingFFTW3.md) on your system. Moreover, MPI version of `ADDA` requires [installed MPI implementation](InstallingMPI.md). Using the latter, `ADDA` can run both on multiprocessor systems (clusters) and on multicore processors of a single PC, as well as on heterogeneous hardware.
+The [Makefile](http://code.google.com/p/a-dda/source/browse/trunk/src/Makefile) is designed to work out-of-box on many systems using [GNU compilers](http://www.gnu.org/software/gcc/) (intercompatible versions of `gcc` and `gfortran` are required). However, [FFTW3 package need to be installed](InstallingFFTW3) on your system. Moreover, MPI version of `ADDA` requires [installed MPI implementation](InstallingMPI). Using the latter, `ADDA` can run both on multiprocessor systems (clusters) and on multicore processors of a single PC, as well as on heterogeneous hardware.
 
-The OpenCL version of `ADDA` is designed to use graphic cards (GPUs) to accelerate computations. It requires [OpenCL environment](OpenCL.md) and [clAmdFft library](InstallingclAmdFft.md) (alternatively, slower built-in OpenCL FFT routines can be used). The future goal is to make OpenCL version capable of running on other compatible hardware, including hybrid CPU-GPUs and [Cell processors](http://en.wikipedia.org/wiki/Cell_(microprocessor)).
+The OpenCL version of `ADDA` is designed to use graphic cards (GPUs) to accelerate computations. It requires [OpenCL environment](OpenCL) and [clAmdFft library](InstallingclAmdFft) (alternatively, slower built-in OpenCL FFT routines can be used). The future goal is to make OpenCL version capable of running on other compatible hardware, including hybrid CPU-GPUs and [Cell processors](http://en.wikipedia.org/wiki/Cell_(microprocessor)).
 
 `ADDA` is fully ready for 64-bit mode, which allows it to use practically unlimited memory per single process. Moreover, it will automatically compile as such in a 64-bit operating system.
 
@@ -61,8 +61,8 @@ Note that multi-word value of `OPTIONS` need to be enclosed in quotes.
 |           | `CLFFT_APPLE`      | Uses built-in clFFT routines by Apple for OpenCL version (requires C++ compiler). This is recommended if you have problems installing `clAmdFft`. |
 |           | `NO_SVNREV`        | Disables obtaining the current subversion revision number of the source code during compilation. Use it only if the corresponding procedure causes any problems (including significant delays). |
 | `EXTRA_FLAGS` | any | Additional flags to be passed to the compiler (for all languages). For instance, `-m32` to compile 32-bit binaries in a 64-bit environment. |
-| `FFTW3_INC_PATH` | path | Path to `FFTW3` headers. May be not needed, if `FFTW3` is [installed](InstallingFFTW3.md) on a whole system.                                |
-| `FFTW3_LIB_PATH` | path | Path to `FFTW3` library. May be not needed, if `FFTW3` is [installed](InstallingFFTW3.md) on a whole system.                                |
+| `FFTW3_INC_PATH` | path | Path to `FFTW3` headers. May be not needed, if `FFTW3` is [installed](InstallingFFTW3) on a whole system.                                |
+| `FFTW3_LIB_PATH` | path | Path to `FFTW3` library. May be not needed, if `FFTW3` is [installed](InstallingFFTW3) on a whole system.                                |
 
 Although [Makefile](http://code.google.com/p/a-dda/source/browse/trunk/src/Makefile) contain options for several compilers, described above, the new releases are usually tested only with GNU and Intel compilers. So the options for other compilers may be outdated. If you modify these options to successfully compile the current version of `ADDA`, please communicate these modifications to the [discussion group](http://groups.google.com/group/adda-discuss), so they can be incorporated in future releases.
 
@@ -83,4 +83,4 @@ When asked to repeat compilation, `make` automatically determines, which source 
 
 GNU `make` and GNU compiler collection has been ported to a wide variety of platforms (including Windows). This makes it possible to compile `ADDA` on all of these platforms exactly as described above. If for some reason it doesn't work, one may compile all source files (with maximum possible optimizations) and link them into an executable. In that case adjusting some of compilation options is possible by uncommenting defines in corresponding header files (see comments in the [Makefile](http://code.google.com/p/a-dda/source/browse/trunk/src/Makefile)).
 
-If you wish to compile `ADDA` on Windows, we recommend using [MinGW](http://www.mingw.org/) (or [MinGW-w64](http://mingw-w64.sourceforge.net/)) environment and provide [detailed instructions](InstallingMinGW.md) for that. However, a simpler option is to use precompiled [executables for Windows](PackageDescription#Windows_executables.md), which are available for [downloading](Downloads.md).
+If you wish to compile `ADDA` on Windows, we recommend using [MinGW](http://www.mingw.org/) (or [MinGW-w64](http://mingw-w64.sourceforge.net/)) environment and provide [detailed instructions](InstallingMinGW) for that. However, a simpler option is to use precompiled [executables for Windows](PackageDescription#Windows_executables), which are available for [downloading](Downloads).

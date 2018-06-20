@@ -6,12 +6,12 @@ This list is far from being complete, therefore please send your questions to [a
 It is `ADDA`.
 
 ## I am new to `ADDA` and want to simulate ... What should I start with? ##
-  * Read [GettingStarted](GettingStarted.md) and other pages it links to.
-  * In particular, go through the [Tutorial](Tutorial.md) to understand basic `ADDA` functionality.
+  * Read [GettingStarted](GettingStarted) and other pages it links to.
+  * In particular, go through the [Tutorial](Tutorial) to understand basic `ADDA` functionality.
   * Scan through the [manual](../master/doc/manual.pdf) to understand where to get more details if needed.
 
 ## Do you have GUI/wrapper for `ADDA`? Can `ADDA` plot its results? ##
-Development of `ADDA` is focused on its core functionality (that is efficient and large-scale simulations of interaction of electromagnetic waves with particles). Any kind of pre- and post-processing can be implemented by scripts or independent programs without changing the core code. Some examples can be found in [misc/](../../tree/master/misc) folder ([short overview](PackageDescription.md)). Also a few [wrappers](Links.md#Codes_that_use_ADDA) are available.
+Development of `ADDA` is focused on its core functionality (that is efficient and large-scale simulations of interaction of electromagnetic waves with particles). Any kind of pre- and post-processing can be implemented by scripts or independent programs without changing the core code. Some examples can be found in [misc/](../../tree/master/misc) folder ([short overview](PackageDescription)). Also a few [wrappers](Links.md#Codes_that_use_ADDA) are available.
 
 ## I run `ADDA` and get strange output (different from my expectations). What should I do? ##
   * Make sure you are using the latest version of `ADDA`. Read carefully the relevant parts of the [manual](../master/doc/manual.pdf).
@@ -28,7 +28,7 @@ Development of `ADDA` is focused on its core functionality (that is efficient an
 # Defining scattering problem #
 
 ## How to simulate light scattering by a particle which shape can not be described by any of the `ADDA` predefined shapes? ##
-The simplest is to specify your particle by a shape file. However, if your shape can easily be described in some parametric form and you are going to simulate a lot of particles with shapes from this class or if you think other users will probably simulate the same shapes, you are encouraged to [implement new shape inside ADDA](AddingShape.md).
+The simplest is to specify your particle by a shape file. However, if your shape can easily be described in some parametric form and you are going to simulate a lot of particles with shapes from this class or if you think other users will probably simulate the same shapes, you are encouraged to [implement new shape inside ADDA](AddingShape).
 
 To produce a shape file you can use any programming language/software. `ADDA` contains a couple of auxiliary packages to alleviate this problem:
   * Point-in-polyhedron (`misc/pip`, see [description](../master/misc/pip/README)) allows transformation of [.obj](http://en.wikipedia.org/wiki/Wavefront_.obj_file) format (and several other common 3D formats) into the format readable by `ADDA`. There is also [another code](http://nanohub.org/resources/ddaconvert/) (related) with similar functionality.

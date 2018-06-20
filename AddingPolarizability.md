@@ -11,4 +11,4 @@ All places in the code, where something should be added, are commented. These co
 
 Please refer to section _Polarizability prescription_ of the [manual](http://a-dda.googlecode.com/svn/trunk/doc/manual.pdf) for general overview and precise definition of the dipole polarizability inside `ADDA`.
 
-If you add a new polarizability formulation to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters.md) to be incorporated in future releases.
+If you add a new polarizability formulation to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters) to be incorporated in future releases.

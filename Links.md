@@ -9,7 +9,7 @@ A variety of links to different application examples of `ADDA` and to related co
   * [Python tool](https://github.com/yasokada/pySpherepts_171126) to generate spherical-quadrature points and wrappers/code snippets ([1](https://qiita.com/7of9/items/62151891b11b53857b46), [2](https://qiita.com/7of9/items/5c52189aba265d4c9d09)) to use them for orientation averaging with `ADDA`.
 
 # Tools that operate with `ADDA` input/output #
-Here we do not list tools/workflows that are supplied in [misc/](http://code.google.com/p/a-dda/source/browse/#svn%2Ftrunk%2Fmisc) folder ([short overview](PackageDescription.md)).
+Here we do not list tools/workflows that are supplied in [misc/](http://code.google.com/p/a-dda/source/browse/#svn%2Ftrunk%2Fmisc) folder ([short overview](PackageDescription)).
 
   * [LiteBil](http://users.abo.fi/jkniivil/litebil/) allows visualization of `ADDA` and `DDSCAT` shape files.
 

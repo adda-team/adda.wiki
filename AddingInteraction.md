@@ -20,4 +20,4 @@ All places in the code, where something should be added, are commented. These co
 
 Please refer to section _Interaction Term_ of the [manual](http://a-dda.googlecode.com/svn/trunk/doc/manual.pdf) for general overview and precise definition of the interaction term inside `ADDA`.
 
-If you add a new interaction formulation to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters.md) to be incorporated in future releases. You may also consider generalizing the new formulation for particles near surface, and [adding a new reflection formulation](AddingReflection.md).
+If you add a new interaction formulation to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters) to be incorporated in future releases. You may also consider generalizing the new formulation for particles near surface, and [adding a new reflection formulation](AddingReflection).

@@ -2,11 +2,11 @@
 
 # Introduction #
 
-The main advantage of the open-source software is that you may not only use it, but also modify it. We provide detailed instructions for modification of some parts of `ADDA` to add additional functionality on separate pages (see the section "Adding new code" of the left-side tab), including, for example, adding [new shapes](AddingShape.md) and [incident beams](AddingBeam.md). However, you should not limit your efforts to these parts, if you are not afraid of somewhat larger complexity. You may also want to help the developers and fix some nasty bug in `ADDA`.
+The main advantage of the open-source software is that you may not only use it, but also modify it. We provide detailed instructions for modification of some parts of `ADDA` to add additional functionality on separate pages (see the section "Adding new code" of the left-side tab), including, for example, adding [new shapes](AddingShape) and [incident beams](AddingBeam). However, you should not limit your efforts to these parts, if you are not afraid of somewhat larger complexity. You may also want to help the developers and fix some nasty bug in `ADDA`.
 
-In any case, if you add code or change something in `ADDA`, please consider contributing your code to be incorporated in future releases. The rest of this page provides instructions for such contribution. Moreover, it is best to plan your contribution _before_ the coding. In particular, please first search the [issue tracker](https://github.com/adda-team/adda/issues) for the corresponding issue. If no suitable issue is found, submit a new one. A careful description of an issue with possible additions or changes from other developers is a key to easy incorporation of the new features into the main `ADDA` code. It is also recommended to study the [structure of the existent code](CodeDesign.md) to better place your efforts.
+In any case, if you add code or change something in `ADDA`, please consider contributing your code to be incorporated in future releases. The rest of this page provides instructions for such contribution. Moreover, it is best to plan your contribution _before_ the coding. In particular, please first search the [issue tracker](https://github.com/adda-team/adda/issues) for the corresponding issue. If no suitable issue is found, submit a new one. A careful description of an issue with possible additions or changes from other developers is a key to easy incorporation of the new features into the main `ADDA` code. It is also recommended to study the [structure of the existent code](CodeDesign) to better place your efforts.
 
-Before you contribute your code, please try to make it readable and include enough comments, so the others may understand and modify it. There are many guides on good coding practices (see, e.g., [1](http://www.teamten.com/lawrence/style/notes.html) and [2](http://www.ibm.com/developerworks/aix/library/au-hook_duttaC.html)), which to some extent contradict each other. A good idea is to adhere to the [code style](CodeStyleGuide.md), which is already used throughout the code.
+Before you contribute your code, please try to make it readable and include enough comments, so the others may understand and modify it. There are many guides on good coding practices (see, e.g., [1](http://www.teamten.com/lawrence/style/notes.html) and [2](http://www.ibm.com/developerworks/aix/library/au-hook_duttaC.html)), which to some extent contradict each other. A good idea is to adhere to the [code style](CodeStyleGuide), which is already used throughout the code.
 
 By contributing the code, you naturally accept that it will be distributed under [GPL 3 license](http://www.gnu.org/licenses/gpl.html). Additionally, please put a copyright notice in header of each new source file (which you created yourself). You can find example of such notice in any existing source file. 
 
@@ -33,7 +33,7 @@ This way is recommended if your piece of code is relatively simple, addresses a 
   ```
 * Submit `patchfile` as a comment (attachment) to the issue, which it addresses. If you have added new files to the source, include these files as well.
 
-Developers will evaluate the patch and, if considered suitable, apply it. Your contribution will be acknowledged by comments in the code and at [Acknowledgements](Acknowledgements.md).
+Developers will evaluate the patch and, if considered suitable, apply it. Your contribution will be acknowledged by comments in the code and at [Acknowledgements](Acknowledgements).
 
 # Becoming an official contributor #
 
@@ -94,7 +94,7 @@ If you need to implement a large feature, which will modify different parts of t
   ```
   svn checkout https://a-dda.googlecode.com/svn/branches/<branch_name> adda_branch
   ```
-* Modify the code inside this branch and commit it as often as needed, as described [above](InstructionCommitters#Committing_minor_changes.md).
+* Modify the code inside this branch and commit it as often as needed, as described [above](InstructionCommitters#Committing_minor_changes).
 * If during your work the trunk is changed by other developers, you may want to merge their changes into your branch to minimize future conflicts. The best time to do it is after the next commit on the branch, when there are no local changes in your working copy. Positioning in `adda_branch/` type
 
   ```
@@ -129,7 +129,7 @@ See [the chapter of Subversion book](http://svnbook.red-bean.com/en/1.6/svn.bran
 
 If you intensively use `ADDA` in your research, you probably have devised some tricks to make this process faster, more convenient, and less error-prone. Or you may have been so desperate to wait for implementation of a particular new `ADDA` feature that you devised a dirty but effective workaround. Either way, if you have something that anyhow enhances `ADDA` functionality, please consider sharing it with other users.
 
-There is a special place in [ADDA package](PackageDescription.md) for this purpose - [misc/](http://code.google.com/p/a-dda/source/browse/#svn%2Ftrunk%2Fmisc) directory. It is distributed with `ADDA` but is not tightly integrated with the main code. The latter implies two advantages:
+There is a special place in [ADDA package](PackageDescription) for this purpose - [misc/](http://code.google.com/p/a-dda/source/browse/#svn%2Ftrunk%2Fmisc) directory. It is distributed with `ADDA` but is not tightly integrated with the main code. The latter implies two advantages:
 * Almost anything can be contributed: bash or python scripts, Windows `*.bat` files, source codes in C, Fortran, Matlab, Mathematica, etc., even binary executables.
 * You do not need to worry about the future `ADDA` development and backward compatibility.
 
@@ -137,7 +137,7 @@ Of course, the amount of potential users of your tool depends on its portability
 
 The easiest way to contribute your tool is to give it as-is through the [discussion group](http://groups.google.com/group/adda-discuss), [issue tracker](https://github.com/adda-team/adda/issues), or contacting [developers](http://code.google.com/p/a-dda/people/list) directly. The developers will place your tool in an appropriate place inside `misc/`. We only ask that you include a short description of the tool, e.g. in a text file. Please also specify examples of usage and a particular version of `ADDA`, with which the tool was used (tested). If you have a relevant publication, in which your tool is described or used, include it in the description and ask others to cite your paper when they use your tool.
 
-However, if you can invest a little bit more time, please consider [becoming the official contributor](InstructionCommitters#Becoming_an_official_contributor.md). After that you can commit your tool directly and make any changes in the future. The additional effort required from you is quite small since you do not need to worry about interaction with other developers (branches, etc.). In other words, you directory inside `misc/` is like a branch itself. The procedure is similar to the one described [above](InstructionCommitters#Committing_minor_changes.md), the only difference is that all changes are localized inside `misc/` directory.
+However, if you can invest a little bit more time, please consider [becoming the official contributor](InstructionCommitters#Becoming_an_official_contributor). After that you can commit your tool directly and make any changes in the future. The additional effort required from you is quite small since you do not need to worry about interaction with other developers (branches, etc.). In other words, you directory inside `misc/` is like a branch itself. The procedure is similar to the one described [above](InstructionCommitters#Committing_minor_changes), the only difference is that all changes are localized inside `misc/` directory.
 * Checkout the current `misc/` directory
 
   ```

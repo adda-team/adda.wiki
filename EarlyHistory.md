@@ -58,7 +58,7 @@ That version of `ADDA` was used for a long time. We used it to report DDA simula
 
 `ADDA` was used for many different light scattering studies, but its implementation was hardly changed. The number of pre-defined particles were slowly increased, new observables were added (e.g. the option to compute radiative forces [[10](#references)]) and the code was constantly ported to new parallel machines. The later was an easy job, as the combination of a C code with MPI was easily portable.
 
-With the arrival of Maxim Yurkin in Amsterdam in 2004 a next wave of `ADDA` development started. The code was completely redone, an optimized parallel FFT package ([the FFTW](http://www.fftw.org/)) was included, a Windows version was created, finally reaching its current state. `ADDA` was then put into the public domain, and can now be used by the community at large. The history of the latter stage is documented in [Release notes](ReleaseNotes.md).
+With the arrival of Maxim Yurkin in Amsterdam in 2004 a next wave of `ADDA` development started. The code was completely redone, an optimized parallel FFT package ([the FFTW](http://www.fftw.org/)) was included, a Windows version was created, finally reaching its current state. `ADDA` was then put into the public domain, and can now be used by the community at large. The history of the latter stage is documented in [Release notes](ReleaseNotes).
 
 # References #
   1. INMOS Ltd., _Occam 2 Reference Manual_, Prentice Hall, 1988.

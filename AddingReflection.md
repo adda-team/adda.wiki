@@ -1,4 +1,4 @@
-Here "reflection" denotes the part of the total Green's tensor for two interacting dipoles, which comes from the surface. So if you want to implement a new formulation of the total Green's tensor, you may also consider the [direct interaction](AddingInteraction.md).
+Here "reflection" denotes the part of the total Green's tensor for two interacting dipoles, which comes from the surface. So if you want to implement a new formulation of the total Green's tensor, you may also consider the [direct interaction](AddingInteraction).
 
 All places in the code, where something should be added, are commented. These comments start with "`TO ADD NEW REFLECTION FORMULATION`" and contain detailed description; the text below is less detailed. Added code should be analogous to reflection formulations already present. The procedure is the following:
   * Add new reflection term descriptor in the file [const.h](http://code.google.com/p/a-dda/source/browse/trunk/src/const.h). Starting descriptor name with `GR_` is recommended, as well as adding a descriptive comment.
@@ -20,4 +20,4 @@ All places in the code, where something should be added, are commented. These co
 
 Please refer to section _Interaction Term_ of the [manual](http://a-dda.googlecode.com/svn/trunk/doc/manual.pdf) for general overview and precise definition of the reflection term inside `ADDA`.
 
-If you add a new refletion formulation to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters.md) to be incorporated in future releases.
+If you add a new refletion formulation to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters) to be incorporated in future releases.

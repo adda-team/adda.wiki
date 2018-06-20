@@ -44,7 +44,7 @@ In sparse mode, `MatVec` consists in direct calculation of matrix-vector product
 # FFT routines #
 ![FFT routines](fft.svg)
 
-FFTs are performed during `initDmatrix` and during each call to `MatVec` (when not in sparse mode). Currently, ADDA may use one of the two CPU implementations: `FFTW3` (`fftw3.h`) or Temperton FFT (`cfft99D.f`), and one of the two GPU (OpenCL) implementations: `clAmdFft` (`clAmdFft.h`) or Apple FFT. `FFTW3` and `clAmdFft` are external packages, requiring separate [installation](CompilingADDA.md), while other two are supplied in the main `ADDA` package. The particular FFT implementation is chosen at compile time. However, the FFT of interaction matrix (`initDmatrix`) can currently be performed only using a CPU implementation.
+FFTs are performed during `initDmatrix` and during each call to `MatVec` (when not in sparse mode). Currently, ADDA may use one of the two CPU implementations: `FFTW3` (`fftw3.h`) or Temperton FFT (`cfft99D.f`), and one of the two GPU (OpenCL) implementations: `clAmdFft` (`clAmdFft.h`) or Apple FFT. `FFTW3` and `clAmdFft` are external packages, requiring separate [installation](CompilingADDA), while other two are supplied in the main `ADDA` package. The particular FFT implementation is chosen at compile time. However, the FFT of interaction matrix (`initDmatrix`) can currently be performed only using a CPU implementation.
 
 Overall, the usage of FFT routines is very similar: initialization including creation of "plans" is done once followed by multiple execution of these plans for the fixed setting. There is, however, a certain difference in sophistication of plans between different implementations.
 

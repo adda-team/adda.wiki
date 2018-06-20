@@ -29,11 +29,11 @@ If you obtain headers and libraries in a package (on Unix), the latter should al
   * set these paths yourself:
     * _on Unix_ add headers location to environmental variables `C_INCLUDE_PATH` and `CPLUS_INCLUDE_PATH` and libraries location - to `LIBRARY_PATH` and `LD_LIBRARY_PATH` (for linking and runtime). Setting `LD_LIBRARY_PATH` can be replaced by modifying `/etc/ld.so.conf`, which sometimes is done automatically during driver installation.
     * _on Windows_ copy contents of corresponding folders to `include` and `lib` folders of the [MinGW/MSYS environment](InstallingMinGW.md#advanced-options).
-  * or specify paths to corresponding `include` and `lib` folders in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA.md).
+  * or specify paths to corresponding `include` and `lib` folders in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA).
 
 # Implementation #
 
 In general the whole matrix-vector multiplication is done on the GPU.
-For details and benchmarks see [J. Comput. Sci. 2, 262-271 (2011)](http://dx.doi.org/10.1016/j.jocs.2011.05.011). Currently, `ADDA` on high-end gaming GPUs outperform that on high-end processors at least several times (sometimes by a factor of 10 or more). And this factor is significantly limited by relatively slow double-precision computations on current gaming GPUs and very modest performance of OpenCL FFT routines (compared to sophisticated `FFTW3`). Recently, we switched (in the default mode) to [clAmdFft](InstallingclAmdFft.md), which further increased speed a few times.
+For details and benchmarks see [J. Comput. Sci. 2, 262-271 (2011)](http://dx.doi.org/10.1016/j.jocs.2011.05.011). Currently, `ADDA` on high-end gaming GPUs outperform that on high-end processors at least several times (sometimes by a factor of 10 or more). And this factor is significantly limited by relatively slow double-precision computations on current gaming GPUs and very modest performance of OpenCL FFT routines (compared to sophisticated `FFTW3`). Recently, we switched (in the default mode) to [clAmdFft](InstallingclAmdFft), which further increased speed a few times.
 
 Although OpenCL version of `ADDA` is fully operational, there are a number of [limitations](http://code.google.com/p/a-dda/issues/list?q=label:OpenCL). In particular, the maximum problem size is limited by the available GPU memory, more specifically, by its part available to `ADDA`.

@@ -7,4 +7,4 @@ The complexity of implementing a new command line option (and corresponding feat
   * If a new command line option may potentially conflict or interact with other options, address this issue in function `VariablesInterconnect`.
   * If any output in `log` or `stdout` should be produced based on the presence of command line option or on the values of its parameters, it should be implemented in function `PrintInfo`.
 
-If you add a new command line option to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters.md) to be incorporated in future releases.
+If you add a new command line option to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters) to be incorporated in future releases.

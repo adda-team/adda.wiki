@@ -53,4 +53,4 @@ ITER_FUNC(_name_)
 
 Please refer to section _Iterative Solvers_ of the [manual](http://a-dda.googlecode.com/svn/trunk/doc/manual.pdf) for general overview of how the iterative solvers operate inside `ADDA`.
 
-If you add a new iterative solver to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters.md) to be incorporated in future releases.
+If you add a new iterative solver to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters) to be incorporated in future releases.

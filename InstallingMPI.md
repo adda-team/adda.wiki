@@ -33,7 +33,7 @@ A detailed description for compiling `MPICH2` yourself are given in its [Install
   ```
   export PATH=$HOME/mpich2-install/bin:$PATH
   ```
-  to your `.bash_profile` and relogin. Now you should be able to [compile MPI-version of ADDA](CompilingADDA.md) using `mpicc` (automatically detected by the `Makefile`) and run it using `mpiexec`.
+  to your `.bash_profile` and relogin. Now you should be able to [compile MPI-version of ADDA](CompilingADDA) using `mpicc` (automatically detected by the `Makefile`) and run it using `mpiexec`.
 
 # Windows #
 `MPICH2` [Installer's Guide](http://www.mcs.anl.gov/research/projects/mpich2/documentation/index.php?s=docs) contains instructions for Windows - Section 9 "Windows Version". However, they seem somewhat incomplete in comparison with the following practical guide.
@@ -50,7 +50,7 @@ A detailed description for compiling `MPICH2` yourself are given in its [Install
 
 The above actions are necessary to use precompiled `adda_mpi`, included in [Windows packages](http://code.google.com/p/a-dda/wiki/PackageDescription#Windows_executables). If you want to compile MPI version of `ADDA` yourself, then additionally
 * Either
-  * specify paths to `include` and `lib` subdirectories of `MPICH2` directory in file `src/mpi/Makefile`, as described in [CompilingADDA](CompilingADDA.md).
-  * or copy contents of these folders to corresponding `include` and `lib` folders of the [MinGW/MSYS environment](InstallingMinGW#Advanced_options.md).
+  * specify paths to `include` and `lib` subdirectories of `MPICH2` directory in file `src/mpi/Makefile`, as described in [CompilingADDA](CompilingADDA).
+  * or copy contents of these folders to corresponding `include` and `lib` folders of the [MinGW/MSYS environment](InstallingMinGW#Advanced_options).
 
   This is required since Windows package of `MPICH2` does not contain compiler wrapper `mpicc`.
