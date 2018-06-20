@@ -2,7 +2,7 @@ If you are not sure, what is `ADDA` and whether it suits your needs, look first 
 
 When you decide to give `ADDA` a try, obtain one of the [packages](PackageDescription.md). You may either get the source code and [compile](CompilingADDA.md) it yourself or get compiled executables for your platform (if available). All packages are available from [Downloads](Downloads.md), the source code can also be obtained directly from the [repository](../../).
 
-After that you may immediately proceed to the hands-on [Tutorial](Tutorial.md) and make a few quick simulations. If you prefer a more thorough approach, please take a look at the [manual](../master/doc/manual.pdf), which covers all aspects of performing light scattering simulations with `ADDA`.
+After that you may immediately proceed to the hands-on [Tutorial](Tutorial.md) and make a few quick simulations. If you prefer a more thorough approach, please take a look at the [manual](../blob/master/doc/manual.pdf), which covers all aspects of performing light scattering simulations with `ADDA`.
 
 If you need any help with `ADDA` or have a question, not included in the [FAQ](FAQ.md), please [write](mailto:adda-discuss@googlegroups.com) to the [discussion group](http://groups.google.com/group/adda-discuss). Moreover, you are encouraged to use [issue tracker](https://github.com/adda-team/adda/issues) both to report bugs and to propose new features, improvements, etc.
 
