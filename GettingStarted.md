@@ -1,6 +1,6 @@
 If you are not sure, what is `ADDA` and whether it suits your needs, look first at its [Features](Features). If your are still unsure and have questions like "Can I use `ADDA` to ...?", look at the [Frequently asked questions](FAQ).
 
-When you decide to give `ADDA` a try, obtain one of the [packages](PackageDescription). You may either get the source code and [compile](CompilingADDA) it yourself or get compiled executables for your platform (if available). All packages are available from [Downloads](Downloads), the source code can also be obtained directly from the [repository](../../).
+When you decide to give `ADDA` a try, obtain one of the [packages](PackageDescription). You may either get the source code and [compile](CompilingADDA) it yourself or get compiled executables for your platform (if available). All packages are available from [Downloads](Downloads), the source code can also be obtained directly from the [repository](../).
 
 After that you may immediately proceed to the hands-on [Tutorial](Tutorial) and make a few quick simulations. If you prefer a more thorough approach, please take a look at the [manual](../blob/master/doc/manual.pdf), which covers all aspects of performing light scattering simulations with `ADDA`.
 
@@ -11,6 +11,6 @@ The side bar to the left lists all available wiki pages. In addition to those me
 `ADDA` is an open-source project which development relies on the community around it. There are many ways to help:
   * Using `ADDA` and advocating its use through publications and conference presentations.
   * Active participation in the [discussion group](http://groups.google.com/group/adda-discuss), in particular, sharing your experience with other users.
-  * Commenting and improving [wiki pages](../wiki) and other documentation.
+  * Improving [wiki pages](../wiki) and other documentation.
   * Locating bugs and proposing new features for `ADDA`, using the [issue tracker](../issues).
   * [Contributing](InstructionCommitters) and improving the source code.
