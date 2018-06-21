@@ -13,9 +13,9 @@ Here most important changes are listed grouped by releases in reverse chronologi
   * Timing for generation of incident beam was added.
   * Memory usage during prognosis was slightly reduced.
   * Finally removed deprecated options `-Cpr_mat` and `-sg_format ddscat`.
-  * Fixed inaccuracy in `input/scat_params.dat` ([r1159](../commits/a491d22)).
+  * Fixed inaccuracy in `input/scat_params.dat` ([r1159](../commit/a491d22)).
   * A few minor bugs were fixed ([issue 83](../issues/83), [issue 159](../issues/159), [issue 162](../issues/162)).
-  * Several improvements of tests/2exec to accomodate OpenCL and sparse modes, as well as comparison of different FFT implementations ([r1192](../commits/62a90bc), [r1200](../commits/9cd261e), [r1203](../commits/db46515)).
+  * Several improvements of tests/2exec to accomodate OpenCL and sparse modes, as well as comparison of different FFT implementations ([r1192](../commit/62a90bc), [r1200](../commit/9cd261e), [r1203](../commit/db46515)).
   * Added wiki pages: SparseMode, InstallingclAmdFft, CodeDesign ([issue 75](../issues/75)), and CodeStyleGuide ([issue 74](../issues/74)).
   * Added new folder `devtools`. It contains a couple of text files, bash scripts for preparing files for release and other tasks.
   * Added [doxygen](http://www.doxygen.org) config file (`doc/doxy/Doxyfile`) for automatic generation of extensive docs and [GraphViz](http://www.graphviz.org/) files (`doc/gv/`) with schemes describing `ADDA` design (for `svg` files in CodeDesign).
@@ -47,10 +47,10 @@ Here most important changes are listed grouped by releases in reverse chronologi
   * Windows executables for routines from `misc/` are now available, both 32- and 64-bit ([issue 104](../issues/104)).
   * Added automatic tests of `ADDA` executables to `/tests/2exec` ([issue 6](../issues/6)).
   * Minor bugs were fixed ([issue 123](../issues/123), [issue 124](../issues/124), [issue 128](../issues/128), [issue 136](../issues/136), [issue 139](../issues/139), [issue 146](../issues/146)).
-  * Minor bug in handling input shape filename was fixed ([r1141](../commits/ba928e6)).
+  * Minor bug in handling input shape filename was fixed ([r1141](../commit/ba928e6)).
   * Several wiki pages were added: AddingShapeFileFormat, [Awards](Awards), [InstallingMinGW](InstallingMinGW), InstructionCommitters, LargestSimulations, [OpenCL](OpenCL), [Publications](Publications), and [References](References) ([issue 117](../issues/117)).
   * Deprecated command line option `-prognose` was finally removed.
-  * Automatic names for output directory were slightly changed ([r1106](../commits/e6996e2)).
+  * Automatic names for output directory were slightly changed ([r1106](../commit/e6996e2)).
   * Two new development branches (try them at your own risk): weighted discretization ([issue 12](../issues/12)) and sparse (non-FFT) DDA ([issue 98](../issues/98)).
 
 # Ver. 1.0 - 10.09.10 #
@@ -63,7 +63,7 @@ Here most important changes are listed grouped by releases in reverse chronologi
   * [Homepage at Google Code](http://code.google.com/p/a-dda/) was completely rewritten. Now it is is the main official page of `ADDA`.
   * Documentation was significantly reworked. Many sections of the [manual](../blob/master/doc/manual.pdf), not directly related to performing light scattering simulations were moved to wiki pages. A number of other [wiki pages](GettingStarted) were added. `doc/faq` was moved to a wiki page [FAQ](FAQ).
   * Several bugs in granule generator were fixed ([issue 108](../issues/108), [issue 109](../issues/109)).
-  * Fixed bug in calculation of radiative forces ([r972](../commits/17de61a)).
+  * Fixed bug in calculation of radiative forces ([r972](../commit/17de61a)).
   * Minor bugs were fixed ([issue 93](../issues/93), [issue 96](../issues/96), [issue 97](../issues/97), [issue 107](../issues/107),  [issue 110](../issues/110)).
 
 # Ver. 0.79 - 29.05.09 #

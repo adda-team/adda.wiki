@@ -87,7 +87,7 @@ Below is the results for intensity _I_=_S_<sub>11</sub> in the _yz_-plane, showi
 
 To validate the part of `ADDA`, which implements simulation of optical properties of particles near surface, we compared it with a number of other methods.
 
-First test is for Fe prolate spheroid (semi-axes 25nm and 50nm, refractive index 1.35+1.97i) placed on Si substrate (refractive index 4.37+0.08i), illuminated by plane wave from above propagating at 45° relative to the surface normal. Wavelength is 488nm. `ADDA` v.1.3b2 ([r1266](../commits/8881f9c)) was used with a command line
+First test is for Fe prolate spheroid (semi-axes 25nm and 50nm, refractive index 1.35+1.97i) placed on Si substrate (refractive index 4.37+0.08i), illuminated by plane wave from above propagating at 45° relative to the surface normal. Wavelength is 488nm. `ADDA` v.1.3b2 ([r1266](../commit/8881f9c)) was used with a command line
 ```
 adda -shape ellipsoid 1 2 -size 0.05 -lambda 0.488 -surf 0.05 4.37 0.08 -m 1.35 1.97 -grid <nx> -prop 1 0 -1 -ntheta 180
 ```
