@@ -9,21 +9,21 @@ A variety of links to different application examples of `ADDA` and to related co
   * [Python tool](https://github.com/yasokada/pySpherepts_171126) to generate spherical-quadrature points and wrappers/code snippets ([1](https://qiita.com/7of9/items/62151891b11b53857b46), [2](https://qiita.com/7of9/items/5c52189aba265d4c9d09)) to use them for orientation averaging with `ADDA`.
 
 # Tools that operate with `ADDA` input/output #
-Here we do not list tools/workflows that are supplied in [misc/](http://code.google.com/p/a-dda/source/browse/#svn%2Ftrunk%2Fmisc) folder ([short overview](PackageDescription)).
+Here we do not list tools/workflows that are supplied in [misc/](../blob/master/misc/) folder ([short overview](PackageDescription)).
 
   * [LiteBil](http://users.abo.fi/jkniivil/litebil/) allows visualization of `ADDA` and `DDSCAT` shape files.
 
   * The following tools produce shape files for `DDSCAT` that can also be read by `ADDA`:
-    * [DDSCAT File Conversion Tool](http://nanohub.org/resources/ddaconvert) converts `.obj` files to shape files. Similar to [misc/pip](http://a-dda.googlecode.com/svn/trunk/misc/pip/).
+    * [DDSCAT File Conversion Tool](http://nanohub.org/resources/ddaconvert) converts `.obj` files to shape files. Similar to [misc/pip](../blob/master/misc/pip/).
     * [DDA polyhedral targets](http://www.fisica.unam.mx/cecilia/codes.html) - a collection of codes to generate shape files of polyhedra.
     * [DDSCAT-tools](http://github.com/feranick/ddscat-tools) generate a sphere randomly covered by smaller spheres, and a slab with a sphere on top of it.
   * Python scripts to visualize particle shape, colored by x-position, [using Matplotlib](https://qiita.com/7of9/items/0ae5d739dd7276f3e1ca) or [using Povray](https://qiita.com/7of9/items/383dd7ffc630b31db082) (the latter is much faster).
 
 # Other related (DDA) codes #
-  * [DDSCAT](http://code.google.com/p/ddscat/) - popular general-purpose DDA code.
+  * [DDSCAT](http://www.ddscat.org/) - popular general-purpose DDA code.
   * [OpenDDA](http://www.opendda.org/) - highly-optimized DDA code, uses both MPI and OpenMP parallelization.
   * [DDA-GPU](http://github.com/steffen-kiess/dda) - GPU-accelerated (using OpenCL) DDA code. Algorithms are partly based on `ADDA`.
-  * [DDA-SI](http://code.google.com/p/dda-si/) - Matlab DDA code which includes surface interaction (by Sommerfeld integrals), but lacks FFT acceleration.
+  * [DDA-SI](https://scattport.org/index.php/light-scattering-software/volume-integral/list/448-dda-si-home-page) - Matlab DDA code which includes surface interaction (by Sommerfeld integrals), but lacks FFT acceleration.
 
 See also
   * [List of DDA codes at Wikipedia](http://en.wikipedia.org/wiki/Discrete_dipole_approximation_codes).

@@ -41,7 +41,7 @@ adda -size 100 -m 1.31 0.1 -grid 4096 32 8192 -shape box 0.0078125 2
 The size was chosen relatively small (corresponding to very large number of dipoles per wavelength) to keep the simulations fast. However, at least 10 times larger sizes seem feasible with such hardware. In particular, such simulations can be used to study optical properties of effectively infinite inhomogeneous (particulate) slabs.
 
 ## N2. Red blood cell with very fine discretization ##
-This simulation was a part of comparison of two methods for simulation of light scattering, published in K.V. Gilev, E. Eremina, M.A. Yurkin, and V.P. Maltsev, “Comparison of the discrete dipole approximation and the discrete source method for simulation of light scattering by red blood cells,” [Opt. Express 18, 5681-5690 (2010)](http://dx.doi.org/10.1364/OE.18.005681).
+This simulation was a part of comparison of two methods for simulation of light scattering, published in K.V. Gilev, E. Eremina, M.A. Yurkin, and V.P. Maltsev, “Comparison of the discrete dipole approximation and the discrete source method for simulation of light scattering by red blood cells,” [Opt. Express 18, 5681-5690 (2010)](http://doi.org/10.1364/OE.18.005681).
 
 Since both considered methods involve certain numerical errors, there was need for some reference, so that accuracy of the methods can be independently evaluated. Described simulation for very fine discretization was used as such a reference.
 `ADDA` was executed with a command line:
@@ -52,7 +52,7 @@ Moreover, convergence of DDA results with refining discretization was studied to
 
 # Largest processor time #
 ## T1. Sphere with size parameter 130 and refractive index 1.2 ##
-This simulation was performed in frame of a benchmark study: M.A. Yurkin, V.P. Maltsev, and A.G. Hoekstra, “The discrete dipole approximation for simulation of light scattering by particles much larger than the wavelength,” [J. Quant. Spectrosc. Radiat. Transfer 106, 546-557 (2007)](http://dx.doi.org/10.1016/j.jqsrt.2007.01.033). `ADDA` was executed 25 times in a row with a command line:
+This simulation was performed in frame of a benchmark study: M.A. Yurkin, V.P. Maltsev, and A.G. Hoekstra, “The discrete dipole approximation for simulation of light scattering by particles much larger than the wavelength,” [J. Quant. Spectrosc. Radiat. Transfer 106, 546-557 (2007)](http://doi.org/10.1016/j.jqsrt.2007.01.033). `ADDA` was executed 25 times in a row with a command line:
 ```
 adda -m 1.2 0 -size 260 -grid 512 -ntheta 1440 -iter bicgstab -chpoint 17h [-chp_load]
 ```

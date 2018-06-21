@@ -17,7 +17,7 @@
   ```
   LDFLAGS +=-Wl,--unresolved-symbols=ignore-in-shared-libs
   ```
-  in `src/ocl/Makefile`. On Unix it is even better to switch to open-source implementation of `libOpenCL.so` (see [OpenCL#Headers_and_libraries](OpenCL.md#headers-and-libraries))
+  in `src/ocl/Makefile`. On Unix it is even better to switch to open-source implementation of `libOpenCL.so` (see [OpenCL#Headers_and_libraries](OpenCL#headers-and-libraries))
 * Also on Unix `clAmdFft` may need pthread library, which is not linked by default. One way to fix this problem is to uncomment the following line in `src/ocl/Makefile`.
 
   ```
@@ -26,11 +26,11 @@
 
 # Windows #
 
-If you just want to use [ADDA executables for Windows](PackageDescription.md#windows-executables), do not worry about `clAmdFft` at all. An appropriate DLL is included in the corresponding package.
+If you just want to use [ADDA executables for Windows](PackageDescription#windows-executables), do not worry about `clAmdFft` at all. An appropriate DLL is included in the corresponding package.
 
 If you want to compile `adda_ocl` on Windows yourself, proceed further:
 * [Download](http://developer.amd.com/tools/heterogeneous-computing/amd-accelerated-parallel-processing-math-libraries/) the installer of `clAmdFft` for Windows and install it. The default installation directory is `C:\Program Files (x86)\AMD\clAmdFft` or `C:\Program Files\AMD\clAmdFft`.
 * Add `bin64` or `bin32` (depending on the Windows bitness) subdirectory in the installation directory to Windows environmental variable `PATH`
 * Either
   * specify paths to `include` and `bin64` (or `bin32`) subdirectories of the install directory in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA). The compiler will link directly to `*.dll` (instead of `*.lib`).
-  * or copy contents of `include` folder and `clAmdFft.Runtime.dll` of `bin` folder to corresponding `include` and `lib` folders of the [MinGW/MSYS environment](InstallingMinGW.md#advanced-options).
+  * or copy contents of `include` folder and `clAmdFft.Runtime.dll` of `bin` folder to corresponding `include` and `lib` folders of the [MinGW/MSYS environment](InstallingMinGW#advanced-options).

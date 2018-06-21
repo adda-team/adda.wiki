@@ -69,7 +69,7 @@ The procedure is similar to submitting a patch (see above), but you commit the c
   ```
   svn commit -m "<commit log message>"
   ```
-  The larger the commit log message - the better. You may look at [existing logs](http://code.google.com/p/a-dda/source/list) for examples. If the commit fixes a particular issue you may include something like "`Fixes issue <#>.`" in the message. Google Code will then automatically update the issue description ([details](http://code.google.com/p/support/wiki/IssueTracker#Integration_with_version_control)).
+  The larger the commit log message - the better. You may look at [existing logs](../commits) for examples. If the commit fixes a particular issue you may include something like "`Fixes issue <#>.`" in the message. Google Code will then automatically update the issue description ([details](http://code.google.com/p/support/wiki/IssueTracker#Integration_with_version_control)).
 * Update affected documentation (wiki pages) and issues.
 
 You may discover a minor fault (typo) in your code after the commit. Then do not hesitate to correct it immediately and commit again. It is better to have too many (minor) commits than to wait with correction till the next major commit, which makes it possible to forget about the correction at all. It is the final version that matters.
@@ -129,7 +129,7 @@ See [the chapter of Subversion book](http://svnbook.red-bean.com/en/1.6/svn.bran
 
 If you intensively use `ADDA` in your research, you probably have devised some tricks to make this process faster, more convenient, and less error-prone. Or you may have been so desperate to wait for implementation of a particular new `ADDA` feature that you devised a dirty but effective workaround. Either way, if you have something that anyhow enhances `ADDA` functionality, please consider sharing it with other users.
 
-There is a special place in [ADDA package](PackageDescription) for this purpose - [misc/](http://code.google.com/p/a-dda/source/browse/#svn%2Ftrunk%2Fmisc) directory. It is distributed with `ADDA` but is not tightly integrated with the main code. The latter implies two advantages:
+There is a special place in [ADDA package](PackageDescription) for this purpose - [misc/](../blob/master/misc/) directory. It is distributed with `ADDA` but is not tightly integrated with the main code. The latter implies two advantages:
 * Almost anything can be contributed: bash or python scripts, Windows `*.bat` files, source codes in C, Fortran, Matlab, Mathematica, etc., even binary executables.
 * You do not need to worry about the future `ADDA` development and backward compatibility.
 
@@ -159,4 +159,4 @@ However, if you can invest a little bit more time, please consider [becoming the
   ```
 * Update affected documentation (wiki pages) and issues, especially if your tool provides some kind of workaround.
 
-If you want to make any changes afterwards, just follow the [instructions for minor changes](InstructionCommitters.md#committing-minor-changes) while positioned in `misc/<tool_name>/`. Use of `svn update` may still be required before committing a new set of changes, even when changes of other developers (between your commits) does not affect `misc/<tool_name>/` at all.
+If you want to make any changes afterwards, just follow the [instructions for minor changes](#committing-minor-changes) while positioned in `misc/<tool_name>/`. Use of `svn update` may still be required before committing a new set of changes, even when changes of other developers (between your commits) does not affect `misc/<tool_name>/` at all.

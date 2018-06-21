@@ -1,4 +1,4 @@
-The following description is for latest stable version of the released packages, which can be found at [Downloads](Downloads). Alternatively, the most recent (potentially unstable) versions of the constituent files may be extracted directly from the [repository](http://code.google.com/p/a-dda/source/browse/trunk/).
+The following description is for latest stable version of the released packages, which can be found at [Downloads](Downloads). Alternatively, the most recent (potentially unstable) versions of the constituent files may be extracted directly from the [repository](../blob/master/).
 
 
 # Source #
@@ -27,10 +27,10 @@ The following description is for latest stable version of the released packages,
     * `avg_params.dat` – parameters for orientation averaging
     * `scat_params.dat` – parameters for grid of scattering angles
   * `misc/` – additional files, relatively independent from the main part of `ADDA`
-    * `hyperfun/` - tool chain to create shape files for `ADDA` using Hyperfun ([description](http://a-dda.googlecode.com/svn/trunk/misc/hyperfun/README))
-    * `near_field/` - package to calculate near field using internal fields produced by `ADDA` ([description](http://a-dda.googlecode.com/svn/trunk/misc/near_field/nearfield_manual.txt))
-    * `parse_log/` - Mathematica package for parsing `ADDA` log files ([description](http://a-dda.googlecode.com/svn/trunk/misc/parse_log/README))
-    * `pip/` - package "Point in Polyhedron" to transform `.obj` files into shape format readable by `ADDA` ([description](http://a-dda.googlecode.com/svn/trunk/misc/pip/README))
+    * `hyperfun/` - tool chain to create shape files for `ADDA` using Hyperfun ([description](../blob/master/misc/hyperfun/README))
+    * `near_field/` - package to calculate near field using internal fields produced by `ADDA` ([description](../blob/master/misc/near_field/nearfield_manual.txt))
+    * `parse_log/` - Mathematica package for parsing `ADDA` log files ([description](../blob/master/misc/parse_log/README))
+    * `pip/` - package "Point in Polyhedron" to transform `.obj` files into shape format readable by `ADDA` ([description](../blob/master/misc/pip/README))
   * `sample/` – sample output and other files
     * `run000_sphere_g16_m1.5/` – sample output directory
       * `log` - log of sample simulation

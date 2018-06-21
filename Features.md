@@ -42,7 +42,7 @@ Distinctive feature of `ADDA` is the ability to run a _single_ DDA simulation in
 # Easy to use #
   * Powerful command line interface.
   * Internal help system (`-h [...]` command line option).
-  * A lot of information in the [wiki pages](GettingStarted) and [manual](../master/doc/manual.pdf).
+  * A lot of information in the [wiki pages](GettingStarted) and [manual](../blob/master/doc/manual.pdf).
   * Active [discussion group](http://groups.google.com/group/adda-discuss) to help users.
   * Checkpoint system to break and then continue long simulations.
   * Simulation results are saved into separate directory with automatically generated unique name. Thus, multiple parallel runs can be easily performed.
