@@ -101,7 +101,7 @@ A second test is for Ag sphere (radius _R_=50nm, refractive index 0.25+3.14i) pl
 ```
 adda -size 0.1 -lambda 0.488 -surf 0.05 1.5 0 -m 0.25 3.14 -prop 1 0 0.577350 -ntheta 180 -grid 64
 ```
-Shown below are perpendicular and parallel scattering intensities (_S_<sub>11</sub>−_S_<sub>12</sub> and _S_<sub>11</sub>+_S_<sub>12</sub> respectively) in the main scattering plane.
+Shown below are perpendicular and parallel scattering intensities (_S_<sub>11</sub>−*S*<sub>12</sub> and _S_<sub>11</sub>+_S_<sub>12</sub> respectively) in the main scattering plane.
 
 ![Ag sphere on substrate](https://raw.githubusercontent.com/wiki/adda-team/adda/img/Ag_sphere.svg?sanitize=true)
 
