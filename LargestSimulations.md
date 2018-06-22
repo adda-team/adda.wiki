@@ -21,20 +21,20 @@ Currently there are only a very small number of examples. Users are encouraged t
 | Processor time, THz×hours | 8.8    | 0.2    | 1.1    | **90** |
 | Total memory used, GB | 698    | **1093** | 772    | 71     |
 | `ADDA` version | 0.79a2 | **1.2** | 0.79   | 0.75b  |
-| Supercomputer | [MareNostrum](http://www.bsc.es/plantillaA.php?cat_id=5) | [Sisu](http://www.csc.fi/english/research/Computing_services/computing)| [LISA](https://subtrac.sara.nl/userdoc/wiki/lisa/description) | [LISA](https://subtrac.sara.nl/userdoc/wiki/lisa/description) |
+| Supercomputer | [MareNostrum](https://www.bsc.es/marenostrum/marenostrum/technical-information) | [Sisu](https://research.csc.fi/sisu-supercomputer)| [LISA](https://userinfo.surfsara.nl/systems/lisa/description) | [LISA](https://userinfo.surfsara.nl/systems/lisa/description) |
 
 _The values in bold are the largest (the hardest to reach) ones for a particular parameter among all examples_
 
 # Largest size parameter #
 ## X1. Sphere with size parameter 320 and refractive index 1.05 ##
-This was a benchmark simulation, performed to test the performance and extreme capabilities of `ADDA` on [MareNostrum](http://www.bsc.es/plantillaA.php?cat_id=5). `ADDA` was executed with a command line:
+This was a benchmark simulation, performed to test the performance and extreme capabilities of `ADDA` on [MareNostrum](https://www.bsc.es/marenostrum/marenostrum/technical-information). `ADDA` was executed with a command line:
 ```
 adda_mpi -m 1.05 0 -grid 1024 -size 640 -ntheta 1800 -iter bicgstab -eps 4
 ```
 
 # Largest number of dipoles #
 ## N1. Truncated slab ##
-This was a part of a scalability study of `ADDA` on [Sisu](http://www.csc.fi/english/research/Computing_services/computing), performed by Antti Penttila. The overall parallel efficiency for the largest number of cores (4096) was estimated to be 63%, but it was 77% and 83% for 2048 and 512 cores respectively. `ADDA` was executed with a command line:
+This was a part of a scalability study of `ADDA` on [Sisu](https://research.csc.fi/sisu-supercomputer), performed by Antti Penttila. The overall parallel efficiency for the largest number of cores (4096) was estimated to be 63%, but it was 77% and 83% for 2048 and 512 cores respectively. `ADDA` was executed with a command line:
 ```
 adda -size 100 -m 1.31 0.1 -grid 4096 32 8192 -shape box 0.0078125 2 
 ```
@@ -56,4 +56,4 @@ This simulation was performed in frame of a benchmark study: M.A. Yurkin, V.P. M
 ```
 adda -m 1.2 0 -size 260 -grid 512 -ntheta 1440 -iter bicgstab -chpoint 17h [-chp_load]
 ```
-where the last option was used for every incantation except the first one. Use of checkpoint system was necessary, since at that time no single job could use more than 1200 processor-hours on [LISA](https://subtrac.sara.nl/userdoc/wiki/lisa/description).
+where the last option was used for every incantation except the first one. Use of checkpoint system was necessary, since at that time no single job could use more than 1200 processor-hours on [LISA](https://userinfo.surfsara.nl/systems/lisa/description).
