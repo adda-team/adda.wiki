@@ -26,13 +26,13 @@
 [Links](Links)  
 [Acknowledgements](Acknowledgements)
 
-### Developers
+### Contributing
 [Instruction for committers](InstructionCommitters)  
 [Code design & structure](CodeDesign)  
 [Style guide](CodeStyleGuide)  
-[Early development history](EarlyHistory)  
+[Early development history](EarlyHistory)    
 
-**Adding new ...**
+*Adding new ...*
 * [shape](AddingShape)  
 * [format of shape file](AddingShapeFileFormat)  
 * [beam type](AddingBeam)  
