@@ -4,7 +4,7 @@
 
 The simplest way to compile `ADDA` is using the provided `Makefile`. This can be done on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed, which includes but not limited to almost all Unix-type systems. Core parts of `ADDA` are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below).
 
-Position yourself in the `src/` directory of the [ADDA package](PackageDescription) and type "`make seq`", "`make mpi`", or "`make ocl`" to compile the sequential, MPI, or OpenCL version respectively (on some systems, GNU `make` is available under a different name, e.g. `gmake`) . Compiled executables are then `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl` respectively. Full list of possible targets (arguments to `make`) is the following:
+Position yourself in the `src/` directory of the [ADDA package](PackageDescription) and type `make seq`, `make mpi`, or `make ocl` to compile the sequential, MPI, or OpenCL version respectively (on some systems, GNU `make` is available under a different name, e.g. `gmake`) . Compiled executables are then `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl` respectively. Full list of possible targets (arguments to `make`) is the following:
 
 | Target | Description |
 |:-------|:------------|
@@ -41,8 +41,8 @@ Note that multi-word value of `OPTIONS` need to be enclosed in quotes.
 | `COMPILER` | one of    |                 |
 |          | `gnu`     | [GNU compilers](http://www.gnu.org/software/gcc/). The default value. |
 |          | `intel`   | [Intel compilers](http://software.intel.com/en-us/intel-compilers/). There are [problems](../issues/146) with v.11.1. |
-|          | `compaq`  | [Compaq compilers](http://h30097.www3.hp.com/dtk/compaqc_ov.html). Has not been recently tested, hence may need modification of compiler flags. |
-|          | `ibm`     | [IBM compilers](http://www-142.ibm.com/software/products/us/en/subcategory/SW760). Has not been recently tested, hence may need modification of compiler flags. |
+|          | `compaq`  | [Compaq compilers](http://h30266.www3.hpe.com/odl/vax/progtool/cpqc64/5492P.htm). Has not been recently tested, hence may need modification of compiler flags. |
+|          | `ibm`     | [IBM compilers](https://www.ibm.com/us-en/marketplace/ibm-compilers). Has not been recently tested, hence may need modification of compiler flags. |
 |          | `hpux`    | Specific options for HP-UX ia64 environment |
 |          | `other`   | Use this if none of the above works. Need manual specification of compiler flags (see below). |
 | `OPTIONS` | any combination of | |
