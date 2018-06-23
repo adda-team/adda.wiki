@@ -19,22 +19,23 @@
   * Neoklis Kyriazis is the author of NEC2C, from which Sommerfeld integration routines are used.
   * Stefania D'Agostino contributed the first version of the code to calculate dipole decay-rate enhancement.
 
-The above list doesn't include [current contributors](../../people).
+The above list doesn't include [current contributors](https://github.com/orgs/adda-team/people).
 
 # We also thank #
-
   * Bruce T. Draine and Piotr J. Flatau for creating and developing the first publicly available DDA code [DDSCAT](http://www.astro.princeton.edu/~draine/DDSCAT.html). They maintain a high standard, which we try to match, both for highly productive convenient code and clear detailed manual. Parts of the [user guide for DDSCAT 6.1](http://arxiv.org/abs/astro-ph/0409262) were used when writing the [manual](../blob/master/doc/manual.pdf) for `ADDA`.
   * Alexander N. Shvalov for information on [MinGW](http://mingw.org/) and encouraging the authors to produce executables for Windows.
   * Michiel Min for fruitful discussions about the `-anisotr` option and his motivation to implement the FCD formulation.
   * R. Scott Brock for ideas to greatly accelerate computation of the scattered field.
+  * Davide de Kanter for maintaining the wiki page [Publications](Publications)
+  * [Google Code](https://code.google.com/archive/) for hosting ADDA from 2008 to 2015.
   * All `ADDA` users who provided bug reports and suggestions, especially Antti Penttila and Vitezslav Karasek.
 
 # Funding sources #
-
   * The University of Amsterdam (The Netherlands)
   * The Dutch Science Foundation NWO (The Netherlands)
   * The Department of Defense (USA)
   * The NATO Science for Peace program (project 977976, 2002-2006)
-  * European Research Council (ERC) Starting Grant FP7 Project DEDOM (grant 207441, 2008-2013).
-  * Program of the Russian Government "Research and educational personnel of innovative Russia" - contract P2497 (2009-2011) and grant 8752 (2012-2013).
-  * Russian Science Foundation (grant 14-15-00155, 2014-2016)
+  * European Research Council (ERC)  (Starting Grant FP7 [Project DEDOM](https://erc.europa.eu/projects-figures/erc-funded-projects/results?search_api_views_fulltext=dedom), 2008-2013).
+  * Program of the Russian Government "Research and educational personnel of innovative Russia" - contract [P2497](https://4science.ru/project/09-P2497) (2009-2011) and grant [8752](https://4science.ru/project/8752/1) (2012-2013).
+  * Russian Science Foundation - grants [14-15-00155](http://rscf.ru/en/enprjcard?rid=14-15-00155) (2014-2016) and [18-12-00052](http://rscf.ru/en/enprjcard?rid=18-12-00052) (2018-2020)
+  * Russian Foundation for Basic Research - grant 18-01-00502 (2018-2020)
