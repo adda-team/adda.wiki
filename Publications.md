@@ -1,6 +1,4 @@
-Below we list journal papers that use results of simulations using `ADDA`. They are sorted by authors' last names within each year. Those (review) papers, which only mention `ADDA`, are not included. If you know a paper that should be included here please leave a comment below or contact [David de Kanter](mailto:DaviddeKanterUvA@gmail.com). Similar list of papers with full bibliographic data can be found in [Zotero library](http://www.zotero.org/myurkin/items/collectionKey/QF45ITEJ/order/date/sort/desc).
-
-
+Below we list journal papers that use results of simulations using `ADDA`. They are sorted by authors' last names within each year; the latter are listed in reverse chronological order. Those (review) papers, which only mention `ADDA`, are not included. The list is updated in bulk approximately once a year. If you know a missing paper from previous years, please [create and issue](../issues/new). Similar list of papers with full bibliographic data can be found in [Zotero library](http://www.zotero.org/myurkin/items/collectionKey/QF45ITEJ/order/date/sort/desc).
 
 # 2015 (12) #
   1. L. Bi and P. Yang, “Impact of calcification state on the inherent optical properties of Emiliania huxleyi coccoliths and coccolithophores,” [J. Quant. Spectrosc. Radiat. Transfer 155, 10–21 (2015)](http://doi.org/10.1016/j.jqsrt.2014.12.017).
