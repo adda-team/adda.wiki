@@ -98,9 +98,9 @@ Below we describe additional steps to set up the environment on 64-bit Windows 7
 
 * Create folder `C:\MinGW\MSYS\1.0\local\include\CL` and [download](http://www.khronos.org/registry/cl/) into it OpenCL headers (`*.h`) of the version, supported by GPU drivers (e.g., version 1.1 for Nvidia drivers 301.42).
 
-* [Download](http://developer.amd.com/tools/heterogeneous-computing/amd-accelerated-parallel-processing-math-libraries/) the installer of `clAmdFft` for Windows and install it to the default directory.
+* [Download](http://developer.amd.com/tools/heterogeneous-computing/amd-accelerated-parallel-processing-math-libraries/)(_broken_) the installer of `clAmdFft` for Windows and install it to the default directory.
 
-* [Download](http://developer.amd.com/tools/heterogeneous-computing/amd-accelerated-parallel-processing-math-libraries/) the installer of `clAmdBlas` for Windows and install it to the default directory.
+* [Download](http://developer.amd.com/tools/heterogeneous-computing/amd-accelerated-parallel-processing-math-libraries/)(_broken_) the installer of `clAmdBlas` for Windows and install it to the default directory.
 
 * Create symbolic links (with administrative privileges):
 
