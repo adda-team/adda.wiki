@@ -1,19 +1,19 @@
-A variety of links to different application examples of `ADDA` and to related codes.
+A variety of links to different application examples of ADDA and to related codes.
 
 
 
-# Codes that use `ADDA` #
-  * [HoloPy](http://launchpad.net/holopy) can be used as a python wrapper for `ADDA` ([tutorial](http://manoharan.seas.harvard.edu/holopy/users/dda_tutorial.html)).
+# Codes that use ADDA #
+  * [HoloPy](http://launchpad.net/holopy) can be used as a python wrapper for ADDA ([tutorial](http://manoharan.seas.harvard.edu/holopy/users/dda_tutorial.html)).
   * [R wrapper for ADDA](https://github.com/baptiste/adda/wiki/wrapper_primer).
   * [Python wrapper for ADDA](https://github.com/aquilesC/plasmon_adda) to calculate spectra of nanoparticles ([tutorial](https://www.aquicarattino.com/science/plasmon-resonance/)).
-  * [Python tool](https://github.com/yasokada/pySpherepts_171126) to generate spherical-quadrature points and wrappers/code snippets ([1](https://qiita.com/7of9/items/62151891b11b53857b46), [2](https://qiita.com/7of9/items/5c52189aba265d4c9d09)) to use them for orientation averaging with `ADDA`.
+  * [Python tool](https://github.com/yasokada/pySpherepts_171126) to generate spherical-quadrature points and wrappers/code snippets ([1](https://qiita.com/7of9/items/62151891b11b53857b46), [2](https://qiita.com/7of9/items/5c52189aba265d4c9d09)) to use them for orientation averaging with ADDA.
 
-# Tools that operate with `ADDA` input/output #
+# Tools that operate with ADDA input/output #
 Here we do not list tools/workflows that are supplied in [misc/](../blob/master/misc/) folder ([short overview](PackageDescription)).
 
-  * [LiteBil](http://users.abo.fi/jkniivil/litebil/) allows visualization of `ADDA` and `DDSCAT` shape files.
+  * [LiteBil](http://users.abo.fi/jkniivil/litebil/) allows visualization of ADDA and DDSCAT shape files.
 
-  * The following tools produce shape files for `DDSCAT` that can also be read by `ADDA`:
+  * The following tools produce shape files for DDSCAT that can also be read by ADDA:
     * [DDSCAT File Conversion Tool](http://nanohub.org/resources/ddaconvert) converts `.obj` files to shape files. Similar to [misc/pip](../blob/master/misc/pip/).
     * [DDA polyhedral targets](http://www.fisica.unam.mx/cecilia/codes.html) - a collection of codes to generate shape files of polyhedra.
     * [DDSCAT-tools](https://github.com/feranick/ddscat-tools) generate a sphere randomly covered by smaller spheres, and a slab with a sphere on top of it.
@@ -24,7 +24,7 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
   * [DDSCAT](http://www.ddscat.org/) - popular general-purpose DDA code.
   * [DDscat.C++](http://space.univ.kiev.ua/Choliy/DDscatcpp/) - port of DDSCAT into C++.
   * [OpenDDA](http://www.opendda.org/) - highly-optimized DDA code, uses both MPI and OpenMP parallelization.
-  * [DDA-GPU](https://github.com/steffen-kiess/dda) - GPU-accelerated (using OpenCL) DDA code. Algorithms are partly based on `ADDA`.
+  * [DDA-GPU](https://github.com/steffen-kiess/dda) - GPU-accelerated (using OpenCL) DDA code. Algorithms are partly based on ADDA.
   * [DDA-SI](https://scattport.org/index.php/light-scattering-software/volume-integral/list/448-dda-si-home-page) - Matlab DDA code which includes surface interaction (by Sommerfeld integrals), but lacks FFT acceleration.
 
 See also

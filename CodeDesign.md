@@ -1,4 +1,4 @@
-Modern software tools, like [doxygen](http://www.doxygen.org), allow automatic generation of docs, call graphs, etc. from the source. Thus, we supply the corresponding config file - `doc/doxy/Doxyfile`. Executing `doxygen` in `doc/doxy/` should produce a folder `html` with a lot of files. The first file in alphabetical order in this folder (`_a_d_d_amain_8c.html`), will be the head file for docs. We also plan to extend this feature in the future ([issue 165](../issues/165)). `Doxyfile` is set to use `dot` from [GraphViz package](http://www.graphviz.org/) to produce beautiful call and include graphs. Thus, it is recommended to install `GraphViz` before running `doxygen`.
+Modern software tools, like [doxygen](http://www.doxygen.org), allow automatic generation of docs, call graphs, etc. from the source. Thus, we supply the corresponding config file - `doc/doxy/Doxyfile`. Executing `doxygen` in `doc/doxy/` should produce a folder `html` with a lot of files. The first file in alphabetical order in this folder (`_a_d_d_amain_8c.html`), will be the head file for docs. We also plan to extend this feature in the future ([issue 165](../issues/165)). `Doxyfile` is set to use `dot` from [GraphViz package](http://www.graphviz.org/) to produce beautiful call and include graphs. Thus, it is recommended to install GraphViz before running `doxygen`.
 
 ***
 
@@ -50,7 +50,7 @@ In sparse mode, `MatVec` consists in direct calculation of matrix-vector product
 # FFT routines #
 ![FFT routines](https://raw.githubusercontent.com/wiki/adda-team/adda/img/fft.svg?sanitize=true)
 
-FFTs are performed during `initDmatrix` and during each call to `MatVec` (when not in sparse mode). Currently, ADDA may use one of the two CPU implementations: `FFTW3` (`fftw3.h`) or Temperton FFT (`cfft99D.f`), and one of the two GPU (OpenCL) implementations: `clAmdFft` (`clAmdFft.h`) or Apple FFT. `FFTW3` and `clAmdFft` are external packages, requiring separate [installation](CompilingADDA), while other two are supplied in the main `ADDA` package. The particular FFT implementation is chosen at compile time. However, the FFT of interaction matrix (`initDmatrix`) can currently be performed only using a CPU implementation.
+FFTs are performed during `initDmatrix` and during each call to `MatVec` (when not in sparse mode). Currently, ADDA may use one of the two CPU implementations: FFTW3 (`fftw3.h`) or Temperton FFT (`cfft99D.f`), and one of the two GPU (OpenCL) implementations: clAmdFft (`clAmdFft.h`) or Apple FFT. FFTW3 and clAmdFft are external packages, requiring separate [installation](CompilingADDA), while other two are supplied in the main ADDA package. The particular FFT implementation is chosen at compile time. However, the FFT of interaction matrix (`initDmatrix`) can currently be performed only using a CPU implementation.
 
 Overall, the usage of FFT routines is very similar: initialization including creation of "plans" is done once followed by multiple execution of these plans for the fixed setting. There is, however, a certain difference in sophistication of plans between different implementations.
 
@@ -62,7 +62,7 @@ The following describes common auxiliary functions, headers, etc. which are used
   * `debug.c/h` - simple debug functionality, used when compiled with `DEBUGFULL`
   * `function.h` - function attributes
   * `io.c/h` - IO functionality, including working with files and processing of messages and errors
-  * `memory.c/h` - functions to allocate and free memory. When `FFTW3` is used, complex vectors are handled differently for compatibility
+  * `memory.c/h` - functions to allocate and free memory. When FFTW3 is used, complex vectors are handled differently for compatibility
   * `oclcore.c/h` - all OpenCL functionality, uses `oclkernels.cl`
   * `os.h` - determines the operation system
   * `param.h` - handy functions for testing the command line arguments

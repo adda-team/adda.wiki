@@ -4,7 +4,7 @@ Here most important changes are listed grouped by releases in reverse chronologi
 
 # Ver. 1.2 - 08.06.13 #
 
-  * [Sparse mode](SparseMode) is now fully integrated into `ADDA` and significantly improved ([issue 98](../issues/98)). It is designed for very porous particles.
+  * [Sparse mode](SparseMode) is now fully integrated into ADDA and significantly improved ([issue 98](../issues/98)). It is designed for very porous particles.
   * Linked to new OpenCL FFT library from AMD ([clAmdFft](InstallingclAmdFft)), it is now the default one in OpenCL mode ([issue 144](../issues/144)). Speed improvement is a few times depending on the GPU. But there are some limitations ([issue 157](../issues/157)).
   * New iterative solver `BCGS2` - an improved version of `BICGSTAB` ([issue 24](../issues/24)).
   * New command line option argument `-init_field read <filenameY> [<filenameX>]` to initialize an iterative solver by the field read from file ([issue 2](../issues/2)).
@@ -18,19 +18,19 @@ Here most important changes are listed grouped by releases in reverse chronologi
   * Several improvements of tests/2exec to accomodate OpenCL and sparse modes, as well as comparison of different FFT implementations ([r1192](../commit/62a90bc), [r1200](../commit/9cd261e), [r1203](../commit/db46515)).
   * Added wiki pages: SparseMode, InstallingclAmdFft, CodeDesign ([issue 75](../issues/75)), and CodeStyleGuide ([issue 74](../issues/74)).
   * Added new folder `devtools`. It contains a couple of text files, bash scripts for preparing files for release and other tasks.
-  * Added [doxygen](http://www.doxygen.org) config file (`doc/doxy/Doxyfile`) for automatic generation of extensive docs and [GraphViz](http://www.graphviz.org/) files (`doc/gv/`) with schemes describing `ADDA` design (for `svg` files in CodeDesign).
+  * Added [doxygen](http://www.doxygen.org) config file (`doc/doxy/Doxyfile`) for automatic generation of extensive docs and [GraphViz](http://www.graphviz.org/) files (`doc/gv/`) with schemes describing ADDA design (for `svg` files in CodeDesign).
   * Several improvements to `Makefile`:
     * Improved the automatic dependency generation - now it is faster and more robust.
     * Full support for compilation in 32-bit mode on 64-bit OS, using `EXTRA_FLAGS=-m32`, also for `misc/` packages.
-    * New `make` targets: `cleanfull`, `cleanruns`, `cleanrunsseq`, `cleanrunsmpi`, `cleanrunsocl`. They enable cleaning output from `ADDA` runs.
+    * New `make` targets: `cleanfull`, `cleanruns`, `cleanrunsseq`, `cleanrunsmpi`, `cleanrunsocl`. They enable cleaning output from ADDA runs.
 
 # Ver. 1.1 - 05.06.12 #
 
-  * New [OpenCL-based](OpenCL) version of `ADDA` to effectively use GPUs for simulations ([issue 118](../issues/118)).
+  * New [OpenCL-based](OpenCL) version of ADDA to effectively use GPUs for simulations ([issue 118](../issues/118)).
   * Calculation of radiation forces was largely improved, fixing several bugs. Now it is well-tested with only two remaining limitations ([issue 14](../issues/14), [issue 135](../issues/135)). Connected changes:
     * Output files `VisFrp-?.dat` were renamed into `RadForce-?`.
     * Command line option `-Cpr_mat` was renamed into `-Cpr`. The former was marked deprecated.
-  * Three new `misc/` packages. In particular, it greatly simplifies using many common 3D shape formats together with `ADDA` ([issue 34](../issues/34)).
+  * Three new `misc/` packages. In particular, it greatly simplifies using many common 3D shape formats together with ADDA ([issue 34](../issues/34)).
     * [hyperfun](../blob/master/misc/hyperfun/README), contributed by Josef Gasteiger.
     * [pip](../blob/master/misc/pip/README), contributed by Roman Schuh and Thomas Wriedt.
     * [parse\_log](../blob/master/misc/parse_log/README) ([issue 82](../issues/82)).
@@ -42,10 +42,10 @@ Here most important changes are listed grouped by releases in reverse chronologi
   * New iterative solvers: CSYM and QMR2 ([issue 24](../issues/24)).
   * New command line option to choose how to initialize the iterative solver: '`-init_field {auto|zero|inc|wkb}`'. First implementation of the WKB incident field is done ([issue 59](../issues/59)).
   * New command line option `-recalc_resid` to directly recalculate residual at the end of the iterative solver ([issue 25](../issues/25)).
-  * Updated the default build platform to gcc 4 (tested with 4.5.2). Many connected changes, in particular [issue 122](../issues/122). Speed of Windows executables increased by about 10-20%.
-  * `ADDA` executables for 64-bit Windows are now available ([issue 66](../issues/66)).
+  * Updated the default build platform to GCC 4 (tested with 4.5.2). Many connected changes, in particular [issue 122](../issues/122). Speed of Windows executables increased by about 10-20%.
+  * ADDA executables for 64-bit Windows are now available ([issue 66](../issues/66)).
   * Windows executables for routines from `misc/` are now available, both 32- and 64-bit ([issue 104](../issues/104)).
-  * Added automatic tests of `ADDA` executables to `/tests/2exec` ([issue 6](../issues/6)).
+  * Added automatic tests of ADDA executables to `/tests/2exec` ([issue 6](../issues/6)).
   * Minor bugs were fixed ([issue 123](../issues/123), [issue 124](../issues/124), [issue 128](../issues/128), [issue 136](../issues/136), [issue 139](../issues/139), [issue 146](../issues/146)).
   * Minor bug in handling input shape filename was fixed ([r1141](../commit/ba928e6)).
   * Several wiki pages were added: AddingShapeFileFormat, [Awards](Awards), [InstallingMinGW](InstallingMinGW), InstructionCommitters, LargestSimulations, [OpenCL](OpenCL), [Publications](Publications), and [References](References) ([issue 117](../issues/117)).
@@ -54,13 +54,13 @@ Here most important changes are listed grouped by releases in reverse chronologi
   * Two new development branches (try them at your own risk): weighted discretization ([issue 12](../issues/12)) and sparse (non-FFT) DDA ([issue 98](../issues/98)).
 
 # Ver. 1.0 - 10.09.10 #
-  * Fabio Della Sala and Stefania D'Agostino contributed code to calculate near-field with `ADDA` ([misc/near\_field](../blob/master/misc/near_field)). Now it is included in the main package.
+  * Fabio Della Sala and Stefania D'Agostino contributed code to calculate near-field with ADDA ([misc/near\_field](../blob/master/misc/near_field)). Now it is included in the main package.
   * "Integration of Green's tensor" formulation of the DDA was implemented based on the code contributed by Patrick Chaumet and Adel Rahmani (part of [issue 84](../issues/84)).
   * New predefined shapes: `bisphere`, `bicoated`, and `biellipsoid`.
   * New command line option `-scat_matr {muel|ampl|both|none}` to specify which scattering matrix (amplitude and/or Mueller) need to be stored to file ([issue 7](../issues/7)).
   * Calculation of Green's tensor was accelerated by doing all 6 components at once ([issue 58](../issues/58)).
   * The code was refactored (see [current state](PackageDescription)). Makefiles were significantly improved (see [compilation instructions](CompilingADDA)). In particular, [issue 65](../issues/65) and [issue 81](../issues/81) were fixed.
-  * [Homepage at Google Code](http://code.google.com/p/a-dda/) was completely rewritten. Now it is is the main official page of `ADDA`.
+  * [Homepage at Google Code](http://code.google.com/p/a-dda/) was completely rewritten. Now it is is the main official page of ADDA.
   * Documentation was significantly reworked. Many sections of the [manual](../blob/master/doc/manual.pdf), not directly related to performing light scattering simulations were moved to wiki pages. A number of other [wiki pages](GettingStarted) were added. `doc/faq` was moved to a wiki page [FAQ](FAQ).
   * Several bugs in granule generator were fixed ([issue 108](../issues/108), [issue 109](../issues/109)).
   * Fixed bug in calculation of radiative forces ([r972](../commit/17de61a)).
@@ -75,11 +75,11 @@ Here most important changes are listed grouped by releases in reverse chronologi
   * Breakdown detection of iterative solvers was improved.
   * `-prognose` command line option was replaced by `-prognosis` (correct  spelling). The former is still operational but marked as deprecated.
   * The code was transformed to C99 standard without using its parts, which are not yet widely supported by compilers (such as inline and complex). Explicit support of this standard is required during compilation. Some style changes were done, and some work in this direction is still due.
-  * Affiliation of one of the author (Maxim Yurkin) has changed to Institute of Chemical Kinetics & Combustion (Novosibirsk, Russia). Full name of the package was changed from 'Amsterdam DDA' to `ADDA`. This does not change the global strategy of `ADDA` development.
+  * Affiliation of one of the author (Maxim Yurkin) has changed to Institute of Chemical Kinetics & Combustion (Novosibirsk, Russia). Full name of the package was changed from 'Amsterdam DDA' to ADDA. This does not change the global strategy of ADDA development.
   * Code repository has been [moved to Google Code](http://a-dda.googlecode.com). Google groups [adda-announce](http://groups.google.com/group/adda-announce), [adda-discuss](http://groups.google.com/group/adda-discuss) and [adda-develop](http://groups.google.com/group/adda-develop) were created to facilitate interaction with users. This replaces the previous mailing list.
   * Copyright was updated to [GPL 3](http://www.gnu.org/copyleft/gpl.html).
   * To-do list was replaced by [issue tracker](https://code.google.com/archive/p/a-dda/issues).
-  * Additions to the manual: short history of earlier `ADDA` development, description how to add new beam type and new command line options, a small summary of the comparison of the DDA with the FDTD, discussion of difference between two ways to calculate _C_<sub>sca</sub>, possibilities to improve the accuracy of these calculations, and connection between differential cross section and the Mueller matrix.
+  * Additions to the manual: short history of earlier ADDA development, description how to add new beam type and new command line options, a small summary of the comparison of the DDA with the FDTD, discussion of difference between two ways to calculate _C_<sub>sca</sub>, possibilities to improve the accuracy of these calculations, and connection between differential cross section and the Mueller matrix.
   * Information on how to cite the manual was added to its first page. It includes a direct link to the particular version of the manual on Google code.
   * Manual license is now explicitly set to [Creative Commons Attribution 3.0 license](http://creativecommons.org/licenses/by/3.0/).
   * Several minor bugs were fixed.
@@ -90,21 +90,21 @@ Here most important changes are listed grouped by releases in reverse chronologi
 
 # Ver. 0.78 - 19.03.08 #
   * Name of MPI executable is now `adda_mpi`; this allows automatic compilation of both sequential and MPI versions from the same source folder.
-  * Parallel executable for Win32, compiled with MPICH 2, is included in the package.
+  * Parallel executable for Win32, compiled with MPICH2, is included in the package.
   * Filtered coupled dipoles formulation was implemented (both full and quasistatic version). New arguments `fcd` and `fcd_st` for interaction term (`-int` command line option) and `fcd` for polarization term (`-pol` command line option). It greatly improves DDA performance for large refractive indices.
   * To-do list added to the package: `doc/todo.xls` and `todo.pdf`.
   * Hands-on tutorial was added to the manual. It is based on the one carried out during the DDA Workshop in Bremen.
-  * New command line option `'-opt {speed|mem}'` was added. It allows choosing whether `ADDA` will optimize itself for maximum speed or for minimum memory usage.
+  * New command line option `'-opt {speed|mem}'` was added. It allows choosing whether ADDA will optimize itself for maximum speed or for minimum memory usage.
   * Calculation of scattered fields is accelerated by more than 4 times (compiled with `gcc`). Thanks to R. Scott Brock for this idea. This may also significantly accelerate orientation averaging, depending on the problem.
   * New command line option `'-eq_rad <arg>'` was added, it allows one to specify volume-equivalent radius of a scatterer.
   * Shapes `box` and `spherebox` no longer depend on the second and third argument of `-grid` option.
   * Shape `box` now accepts two optional arguments: y/x and z/x aspect ratios, defining a rectangular parallelepiped.
-  * Automatic line wrapping was added for most output to stdout and stderr. `ADDA` tries to get terminal width from `COLUMNS` environmental variables and, if fails, uses the default value.
+  * Automatic line wrapping was added for most output to stdout and stderr. ADDA tries to get terminal width from `COLUMNS` environmental variables and, if fails, uses the default value.
   * Two new shapes were added: `capsule` and `egg`. They were implemented by Daniel Hahn and Richard I. Joseph.
-  * Now, if grid size is auto-initialized from default dpl, `ADDA` ensures that it is not smaller than 16.
-  * Limitation on positiveness of dipole coordinates in shape file was removed. Now `ADDA` automatically determines the minimum box around the particle and centers it as usual.
+  * Now, if grid size is auto-initialized from default dpl, ADDA ensures that it is not smaller than 16.
+  * Limitation on positiveness of dipole coordinates in shape file was removed. Now ADDA automatically determines the minimum box around the particle and centers it as usual.
   * Orientation averaging was optimized. If _α_ is varied in a full range [0°,360°), only one value of _γ_ is simulated for _β_=0° and 180°, saving a few evaluations of internal fields. Thanks to Antti Penttila for this idea.
-  * Limited two-way compatibility with DDSCAT 6.1 geometry format was added. `ADDA` automatically detects DDSCAT format during reading of dipole file. When saving geometry to the file, the format is determined by new command line option `'-sg_format {text|text_ext|ddscat}'`.
+  * Limited two-way compatibility with DDSCAT 6.1 geometry format was added. ADDA automatically detects DDSCAT format during reading of dipole file. When saving geometry to the file, the format is determined by new command line option `'-sg_format {text|text_ext|ddscat}'`.
   * Several minor bugs were fixed.
 
 # Ver. 0.77 - 05.06.07 #
@@ -120,7 +120,7 @@ Here most important changes are listed grouped by releases in reverse chronologi
 
 # Ver. 0.76 - 14.10.06 #
 
-  * Makefiles modified to include Compaq compiler. New variables added to set path for `FFTW3` header and library.
+  * Makefiles modified to include Compaq compiler. New variables added to set path for FFTW3 header and library.
   * New option `-V` added to show version, compiler used, and copyright information.
   * Robustness of memory handling improved.
   * Timing is now produced even when `-prognose` option is used. Communication times are shown only in parallel mode, they are now more accurate.
@@ -133,12 +133,12 @@ Here most important changes are listed grouped by releases in reverse chronologi
   * New chapter in the manual to facilitate adding a new predefined shape.
   * New file `doc/faq` added for frequently asked questions.
   * New option `-store_beam` to save incident electric fields to a file.
-  * Starting from this release `ADDA` executable for 32 bit Windows is available. It is compiled with `MinGW` and distributed with `FFTW3` dynamic link libraries. Thanks to Alexander Shvalov for information on `MinGW`.
+  * Starting from this release ADDA executable for 32 bit Windows is available. It is compiled with MinGW and distributed with FFTW3 dynamic link libraries. Thanks to Alexander Shvalov for information on MinGW.
   * Added support for anisotropic refractive index (option `-anisotr`). Currently it is limited to refractive index tensors that are diagonal in the particle reference frame. Thanks to Michiel Min for fruitful discussions.
 
 # Ver. 0.75 - 24.05.06 #
   * All `system` calls were removed to improve robustness under certain MPI implementations.
-  * Possible size of FFT-grid (and non-weird number of processors) has been extended to full range of `FFTW`. One possible divisor of either 11 or 13 has been added.
+  * Possible size of FFT-grid (and non-weird number of processors) has been extended to full range of FFTW3. One possible divisor of either 11 or 13 has been added.
   * Robustness of makefiles with Intel compilers 8.1 and 9.0 in conjunction with MPICH has been increased.
   * Sample script for Sun Grid Engine has been added: `sample/test.sge`.
   * Different descriptions of Gaussian beam are now fully operational.
@@ -152,7 +152,7 @@ Here most important changes are listed grouped by releases in reverse chronologi
 
 # Ver. 0.74.2 - 05.04.06 #
   * Makefiles has been improved to allow simple usage of Intel compilers.
-  * A section describing `FFTW3` installation has been added to the manual.
+  * A section describing FFTW3 installation has been added to the manual.
 
 # Ver. 0.74 - 29.03.06 #
   * `buggy` beam type has been removed (obsolete).

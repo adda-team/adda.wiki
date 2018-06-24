@@ -1,4 +1,4 @@
-All places in the code, where something should be added, are commented. These comments start with "`TO ADD NEW ITERATIVE SOLVER`" and contain detailed description; the text below is less detailed. Added code should be analogous to iterative solvers already present. The procedure is the following:
+All places in the code, where something should be added, are commented. These comments start with `TO ADD NEW ITERATIVE SOLVER` and contain detailed description; the text below is less detailed. Added code should be analogous to iterative solvers already present. The procedure is the following:
   * Add new iterative-solver descriptor in the file [const.h](../blob/master/src/const.h). Starting descriptor name with `IT_` is recommended, as well as adding a descriptive comment.
   * Add information about the new iterative solver in the file [param.c](../blob/master/src/param.c).
     * Add a short name of the iterative solver, to be used in the command line, to the list inside `{...}` on the line starting with `PAR(iter)` in the constant array `options`.
@@ -51,6 +51,6 @@ ITER_FUNC(_name_)
     * Analogously update the code for freeing those vectors in the function `FreeEverything`.
 
 
-Please refer to section _Iterative Solvers_ of the [manual](../blob/master/doc/manual.pdf) for general overview of how the iterative solvers operate inside `ADDA`.
+Please refer to section _Iterative Solvers_ of the [manual](../blob/master/doc/manual.pdf) for general overview of how the iterative solvers operate inside ADDA.
 
-If you add a new iterative solver to `ADDA` according to the described procedure, please consider [contributing your code](InstructionCommitters) to be incorporated in future releases.
+If you add a new iterative solver to ADDA according to the described procedure, please consider [contributing your code](InstructionCommitters) to be incorporated in future releases.

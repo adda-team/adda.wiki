@@ -1,4 +1,4 @@
-Below we list journal papers that use results of simulations using `ADDA`. They are sorted by authors' last names within each year; the latter are listed in reverse chronological order. Those (review) papers, which only mention `ADDA`, are not included. The list is updated in bulk approximately once a year. If you know a missing paper from previous years, please [create and issue](../issues/new). Similar list of papers with full bibliographic data can be found in [Zotero library](http://www.zotero.org/myurkin/items/collectionKey/QF45ITEJ/order/date/sort/desc).
+Below we list journal papers that use results of simulations using ADDA. They are sorted by authors' last names within each year; the latter are listed in reverse chronological order. Those (review) papers, which only mention ADDA, are not included. The list is updated in bulk approximately once a year. If you know a missing paper from previous years, please [create and issue](../issues/new). Similar list of papers with full bibliographic data can be found in [Zotero library](http://www.zotero.org/myurkin/items/collectionKey/QF45ITEJ/order/date/sort/desc).
 
 # 2015 (12) #
   1. L. Bi and P. Yang, “Impact of calcification state on the inherent optical properties of Emiliania huxleyi coccoliths and coccolithophores,” [J. Quant. Spectrosc. Radiat. Transfer 155, 10–21 (2015)](http://doi.org/10.1016/j.jqsrt.2014.12.017).
@@ -161,7 +161,7 @@ Below we list journal papers that use results of simulations using `ADDA`. They 
   1. M. A. Yurkin, V. P. Maltsev, and A. G. Hoekstra, “Convergence of the discrete dipole approximation. I. Theoretical analysis,” [J. Opt. Soc. Am. A 23, 2578-2591 (2006)](http://doi.org/10.1364/JOSAA.23.002578).
 
 # 2005 and earlier (11) #
-Those papers used [earlier version of the code](EarlyHistory) before the public release of `ADDA`.
+Those papers used [earlier version of the code](EarlyHistory) before the public release of ADDA.
   1. M. A. Yurkin, K. A. Semyanov, P. A. Tarasov, A. V. Chernyshev, A. G. Hoekstra, and V. P. Maltsev, “Experimental and theoretical study of light scattering by individual mature red blood cells with scanning flow cytometry and discrete dipole approximation,” [Appl. Opt. 44, 5249-5256 (2005)](http://doi.org/10.1364/AO.44.005249).
   1. A. G. Hoekstra, M. Frijlink, L. B. F. M. Waters, and P. M. A. Sloot, “Radiation forces in the discrete-dipole approximation,” [J. Opt. Soc. Am. A 18, 1944-1953 (2001)](http://doi.org/10.1364/JOSAA.18.001944).
   1. A. G. Hoekstra, M. D. Grimminck, and P. M. A. Sloot, “Large scale simulations of elastic light scattering by a fast discrete dipole approximation,” [Int. J. Mod. Phys. C 9, 87-102 (1998)](http://doi.org/10.1142/S012918319800008X).

@@ -1,9 +1,9 @@
-`ADDA` is an open-source parallel implementation of the discrete dipole approximation, capable to simulate light scattering by particles of arbitrary shape and composition in a wide range of particle sizes. The following list of features corresponds to [the latest stable version](Downloads) (1.2).
+ADDA is an open-source parallel implementation of the discrete dipole approximation, capable to simulate light scattering by particles of arbitrary shape and composition in a wide range of particle sizes. The following list of features corresponds to [the latest stable version](Downloads) (1.2).
 
 
 
 # Parallel implementation #
-Distinctive feature of `ADDA` is the ability to run a _single_ DDA simulation in parallel on a cluster or supercomputer, using [MPI](http://www.mpi-forum.org/). Computational grid of 1024×1024×1024 dipoles (1 Gdipole) and even larger can be used.
+Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in parallel on a cluster or supercomputer, using [MPI](http://www.mpi-forum.org/). Computational grid of 1024×1024×1024 dipoles (1 Gdipole) and even larger can be used.
   * Very large particle sizes can be handled. For instance, light scattering by a sphere with size parameter 320 (diameter equal to 100 wavelengths) can be accurately simulated (see [Largest Simulations](LargestSimulations)).
   * Very fine discretization can be used when high accuracy or extra reliability is required.
   * Simple sequential execution is also possible, as well as running on a multi-core processors.
@@ -12,7 +12,7 @@ Distinctive feature of `ADDA` is the ability to run a _single_ DDA simulation in
 # Arbitrary particle shape and composition #
   * 16 predefined particle shapes from a sphere to a red blood cell and two touching ellipsoids.
   * Homogeneous axisymmetric shape can be specified by an arbitrary contour in _xz_-plane.
-  * Arbitrary 3D geometry can be specified by a shape file. Apart from its own format `ADDA` understands format of `DDSCAT`. Also converters from common 3D shape formats are available.
+  * Arbitrary 3D geometry can be specified by a shape file. Apart from its own format ADDA understands format of DDSCAT. Also converters from common 3D shape formats are available.
   * Any representation of the particle shape can be automatically refined, replacing each dipole by a cube _n×n×n_ of smaller dipoles.
   * Particle can be highly inhomogeneous, consisting of up to 255 homogeneous domains with different refractive indices.
   * Refractive index of each domain can be anisotropic, specified by a diagonal tensor.
@@ -51,13 +51,13 @@ Distinctive feature of `ADDA` is the ability to run a _single_ DDA simulation in
   * Ready-to-use [executables for Windows](PackageDescription#Windows_executables) are available.
 
 # Reliable #
-  * Tested and trusted by the community. As of summer 2013 it is used by about 60 researchers, who published [more than 100 journal papers](Publications), which somehow used `ADDA`.
+  * Tested and trusted by the community. As of summer 2013 it is used by about 60 researchers, who published [more than 100 journal papers](Publications), which somehow used ADDA.
   * Tested by [comparison with other methods and codes](ComparisonOtherCodes).
   * New releases are tested against the previous ones by automatic testing suites.
   * Open development process, including [issue tracker](../issues) and availability of the [current source](../../), allows pre-release testing.
 
 # Actively developed #
-  * Although `ADDA` is already a mature package, there are large [plans for further development](../issues).
+  * Although ADDA is already a mature package, there are large [plans for further development](../issues).
   * [Development process](../commits) is ongoing albeit irregular. The goal is to make at least one release per year.
   * Number of [contributors](../graphs/contributors) is slowly increasing due to the open nature of GitHub platform. Some have contributed only to [development branches](../branches), that have not yet been incorporated into the master branch.
   * New contributors are [welcome](InstructionCommitters)! In particular, there are extensive instructions, how to make simple changes to the code (e.g. [adding new predefined shape](AddingShape)).

@@ -1,4 +1,4 @@
-All `ADDA` packages released since version 0.73 are available at [external repository](https://drive.google.com/folderview?id=0B-b8kzeJFSENaFRWMXhINHJvMDA#list). Below we provide direct download links for the latest versions.
+All ADDA packages released since version 0.73 are available at [external repository](https://drive.google.com/folderview?id=0B-b8kzeJFSENaFRWMXhINHJvMDA#list). Below we provide direct download links for the latest versions.
 
 # Latest stable version (1.2, 08.06.2013) #
 This version is recommended for general use. See PackageDescription and ReleaseNotes for more information.

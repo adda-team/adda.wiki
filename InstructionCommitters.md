@@ -2,9 +2,9 @@
 
 # Introduction #
 
-The main advantage of the open-source software is that you may not only use it, but also modify it. We provide detailed instructions for modification of some parts of `ADDA` to add additional functionality on separate pages (see the section "Adding new code" of the left-side tab), including, for example, adding [new shapes](AddingShape) and [incident beams](AddingBeam). However, you should not limit your efforts to these parts, if you are not afraid of somewhat larger complexity. You may also want to help the developers and fix some nasty bug in `ADDA`.
+The main advantage of the open-source software is that you may not only use it, but also modify it. We provide detailed instructions for modification of some parts of ADDA to add additional functionality on separate pages (see the section "Adding new code" of the left-side tab), including, for example, adding [new shapes](AddingShape) and [incident beams](AddingBeam). However, you should not limit your efforts to these parts, if you are not afraid of somewhat larger complexity. You may also want to help the developers and fix some nasty bug in ADDA.
 
-In any case, if you add code or change something in `ADDA`, please consider contributing your code to be incorporated in future releases. The rest of this page provides instructions for such contribution. Moreover, it is best to plan your contribution _before_ the coding. In particular, please first search the [issue tracker](../issues) for the corresponding issue. If no suitable issue is found, submit a new one. A careful description of an issue with possible additions or changes from other developers is a key to easy incorporation of the new features into the main `ADDA` code. It is also recommended to study the [structure of the existent code](CodeDesign) to better place your efforts.
+In any case, if you add code or change something in ADDA, please consider contributing your code to be incorporated in future releases. The rest of this page provides instructions for such contribution. Moreover, it is best to plan your contribution _before_ the coding. In particular, please first search the [issue tracker](../issues) for the corresponding issue. If no suitable issue is found, submit a new one. A careful description of an issue with possible additions or changes from other developers is a key to easy incorporation of the new features into the main ADDA code. It is also recommended to study the [structure of the existent code](CodeDesign) to better place your efforts.
 
 Before you contribute your code, please try to make it readable and include enough comments, so the others may understand and modify it. There are many guides on good coding practices (see, e.g., [1](http://www.teamten.com/lawrence/style/notes.html) and [2](https://web.archive.org/web/20090713030558/http://www.ibm.com/developerworks/aix/library/au-hook_duttaC.html)), which to some extent contradict each other. A good idea is to adhere to the [code style](CodeStyleGuide), which is already used throughout the code.
 
@@ -18,7 +18,7 @@ Particular actions required to contribute your code depend on the size and natur
 
 # Submitting a patch #
 
-This way is recommended if your piece of code is relatively simple, addresses a particular issue, and should not interfere with other parts of `ADDA` code. The action plan is the following:
+This way is recommended if your piece of code is relatively simple, addresses a particular issue, and should not interfere with other parts of ADDA code. The action plan is the following:
 * Get the current source
 
   ```
@@ -37,7 +37,7 @@ Developers will evaluate the patch and, if considered suitable, apply it. Your c
 
 # Becoming an official contributor #
 
-This is recommended if you want to submit several patches or implement a complex new feature. To become `ADDA` contributor you need a Google account (you may use Gmail, or tie it to any other e-mail address) and to contact [Maxim Yurkin](mailto:yurkin@gmail.com) describing your plans for new code. Please note that your account name may be visible on some `ADDA` web pages (also you can control it to some extent at [Google Code settings](https://code.google.com/hosting/settings)).
+This is recommended if you want to submit several patches or implement a complex new feature. To become ADDA contributor you need a Google account (you may use Gmail, or tie it to any other e-mail address) and to contact [Maxim Yurkin](mailto:yurkin@gmail.com) describing your plans for new code. Please note that your account name may be visible on some ADDA web pages (also you can control it to some extent at [Google Code settings](https://code.google.com/hosting/settings)).
 
 Next, your account name will be added to the project, and will be included in the [people list](http://code.google.com/p/a-dda/people/list). Please also add a short description of yourself to the right column of this list. You will also be subscribed to the [developers mailing list](http://groups.google.com/group/adda-develop) to be automatically notified of changes to the source code. Being a contributor adds some responsibility since you have access to the source code, issue tracker, and wiki pages. But do not worry - the main idea of the version control system is that anything can be undone. So you can not possibly break anything.
 
@@ -59,7 +59,7 @@ The procedure is similar to submitting a patch (see above), but you commit the c
   ```
   svn add <filename1> <filename2> ...
   ```
-  If you add text source files (typical), also set svn properties. The default values, used throughout the `ADDA` source, can be applied as follows
+  If you add text source files (typical), also set svn properties. The default values, used throughout the ADDA source, can be applied as follows
   ```
   svn propset svn:eol-style native <filename1> <filename2> ...
   svn propset svn:keywords "Author Date Id Revision" <filename1> <filename2> ...
@@ -69,7 +69,7 @@ The procedure is similar to submitting a patch (see above), but you commit the c
   ```
   svn commit -m "<commit log message>"
   ```
-  The larger the commit log message - the better. You may look at [existing logs](../commits) for examples. If the commit fixes a particular issue you may include something like "`Fixes issue <#>.`" in the message. Google Code will then automatically update the issue description ([details](http://code.google.com/p/support/wiki/IssueTracker#Integration_with_version_control)).
+  The larger the commit log message - the better. You may look at [existing logs](../commits) for examples. If the commit fixes a particular issue you may include something like `Fixes issue <#>.` in the message. Google Code will then automatically update the issue description ([details](http://code.google.com/p/support/wiki/IssueTracker#Integration_with_version_control)).
 * Update affected documentation (wiki pages) and issues.
 
 You may discover a minor fault (typo) in your code after the commit. Then do not hesitate to correct it immediately and commit again. It is better to have too many (minor) commits than to wait with correction till the next major commit, which makes it possible to forget about the correction at all. It is the final version that matters.
@@ -127,15 +127,15 @@ See [the chapter of Subversion book](http://svnbook.red-bean.com/en/1.6/svn.bran
 
 # Contributing additional tools, scripts, etc. #
 
-If you intensively use `ADDA` in your research, you probably have devised some tricks to make this process faster, more convenient, and less error-prone. Or you may have been so desperate to wait for implementation of a particular new `ADDA` feature that you devised a dirty but effective workaround. Either way, if you have something that anyhow enhances `ADDA` functionality, please consider sharing it with other users.
+If you intensively use ADDA in your research, you probably have devised some tricks to make this process faster, more convenient, and less error-prone. Or you may have been so desperate to wait for implementation of a particular new ADDA feature that you devised a dirty but effective workaround. Either way, if you have something that anyhow enhances ADDA functionality, please consider sharing it with other users.
 
-There is a special place in [ADDA package](PackageDescription) for this purpose - [misc/](../blob/master/misc/) directory. It is distributed with `ADDA` but is not tightly integrated with the main code. The latter implies two advantages:
+There is a special place in [ADDA package](PackageDescription) for this purpose - [misc/](../blob/master/misc/) directory. It is distributed with ADDA but is not tightly integrated with the main code. The latter implies two advantages:
 * Almost anything can be contributed: bash or python scripts, Windows `*.bat` files, source codes in C, Fortran, Matlab, Mathematica, etc., even binary executables.
-* You do not need to worry about the future `ADDA` development and backward compatibility.
+* You do not need to worry about the future ADDA development and backward compatibility.
 
-Of course, the amount of potential users of your tool depends on its portability (supported operating systems and whether it requires proprietary software to run) and amount of time you invested to polish the tool and its documentation. But even if you contribute the version, which you use yourself, it may benefit other people. The tool does not need to be perfect from the beginning. Moreover, as soon as you put your tool in the `ADDA` repository other people may also improve it.
+Of course, the amount of potential users of your tool depends on its portability (supported operating systems and whether it requires proprietary software to run) and amount of time you invested to polish the tool and its documentation. But even if you contribute the version, which you use yourself, it may benefit other people. The tool does not need to be perfect from the beginning. Moreover, as soon as you put your tool in the ADDA repository other people may also improve it.
 
-The easiest way to contribute your tool is to give it as-is through the [discussion group](http://groups.google.com/group/adda-discuss), [issue tracker](../issues), or contacting [developers](http://code.google.com/p/a-dda/people/list) directly. The developers will place your tool in an appropriate place inside `misc/`. We only ask that you include a short description of the tool, e.g. in a text file. Please also specify examples of usage and a particular version of `ADDA`, with which the tool was used (tested). If you have a relevant publication, in which your tool is described or used, include it in the description and ask others to cite your paper when they use your tool.
+The easiest way to contribute your tool is to give it as-is through the [discussion group](http://groups.google.com/group/adda-discuss), [issue tracker](../issues), or contacting [developers](http://code.google.com/p/a-dda/people/list) directly. The developers will place your tool in an appropriate place inside `misc/`. We only ask that you include a short description of the tool, e.g. in a text file. Please also specify examples of usage and a particular version of ADDA, with which the tool was used (tested). If you have a relevant publication, in which your tool is described or used, include it in the description and ask others to cite your paper when they use your tool.
 
 However, if you can invest a little bit more time, please consider [becoming the official contributor](InstructionCommitters#Becoming_an_official_contributor). After that you can commit your tool directly and make any changes in the future. The additional effort required from you is quite small since you do not need to worry about interaction with other developers (branches, etc.). In other words, you directory inside `misc/` is like a branch itself. The procedure is similar to the one described [above](InstructionCommitters#Committing_minor_changes), the only difference is that all changes are localized inside `misc/` directory.
 * Checkout the current `misc/` directory

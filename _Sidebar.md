@@ -1,9 +1,9 @@
 [Getting started](GettingStarted)  
-[Frequently asked questions](FAQ)    
-[Features](Features)    
+[Frequently asked questions](FAQ)  
+[Features](Features)  
 [Downloads](Downloads)  
 [Description of the packages](PackageDescription)  
-[Release notes](ReleaseNotes)   
+[Release notes](ReleaseNotes)  
 [Tutorial](Tutorial)  
 ### Simulation results
 [Comparison with other codes](ComparisonOtherCodes)  
@@ -11,7 +11,7 @@
 
 ### Compiling and linking
 [Compiling ADDA](CompilingADDA)  
-[Installing FFTW 3](InstallingFFTW3)  
+[Installing FFTW3](InstallingFFTW3)  
 [Installing MPI](InstallingMPI)  
 [Using OpenCL](OpenCL)  
 [Installing clAmdFft](InstallingclAmdFft)  
@@ -30,7 +30,7 @@
 [Instruction for committers](InstructionCommitters)  
 [Code design & structure](CodeDesign)  
 [Style guide](CodeStyleGuide)  
-[Early development history](EarlyHistory)    
+[Early development history](EarlyHistory)  
 
 *Adding new ...*
 * [shape](AddingShape)  
