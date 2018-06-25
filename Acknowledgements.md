@@ -1,8 +1,9 @@
 
 
 # Contributors #
+We do not list here main ADDA contributors recognized by GitHub, i.e. [commit authors](../graphs/contributors), and those who develop separate [branches/forks of ADDA](Links#branchesforks-of-adda) (until they are merged into the `master` branch).
+
   * Clive Temperton is the author of the CFFT99 Fortran routine (1980).
-  * Matteo Frigo and Steven G. Johnson (fftw@fftw.org) are the authors of the FFTW3 package, to which ADDA is linked.
   * Makoto Matsumoto and Takuji Nishimura are the authors of the Mersenne twister random number generator.
   * Michel D. Grimminck implemented the first versions of FFT part of ADDA ([fft.c](../blob/master/src/fft.c)), matrix–vector product ([matvec.c](../blob/master/src/matvec.c)), and most of the non-standard beam types ([GenerateB.c](../blob/master/src/GenerateB.c)). He also contributed to the particle generation routines ([make\_particle.c](../blob/master/src/make_particle.c)).
   * Martin Frijlink implemented the first versions of the MPI part of ADDA ([comm.c](../blob/master/src/comm.c)), 2D Romberg integration ([Romberg.c](../blob/master/src/Romberg.c)), and calculation of the radiation force and scattering quantities obtained by integration ([crosssec.c](../blob/master/src/crosssec.c)).
@@ -19,14 +20,19 @@
   * Neoklis Kyriazis is the author of NEC2C, from which Sommerfeld integration routines are used.
   * Stefania D'Agostino contributed the first version of the code to calculate dipole decay-rate enhancement.
 
-The above list doesn't include [current contributors](https://github.com/orgs/adda-team/people).
+# Dependencies
+While ADDA can be executed alone, it is much more powerful when used together (linked against) the following packages. We thank their authors for their great work.
+* [FFTW3](http://www.fftw.org/)
+* [MPICH](http://www.mpich.org/), [OpenMPI](https://www.open-mpi.org/) (and other MPI implementations)
+* [clFFT](https://github.com/clMathLibraries/clFFT) and [clBLAS](https://github.com/clMathLibraries/clBLAS)
+* [OpenCL standard](https://www.khronos.org/opencl/) and vendor implementations
 
 # We also thank #
   * Bruce T. Draine and Piotr J. Flatau for creating and developing the first publicly available DDA code [DDSCAT](http://www.astro.princeton.edu/~draine/DDSCAT.html). They maintain a high standard, which we try to match, both for highly productive convenient code and clear detailed manual. Parts of the [user guide for DDSCAT 6.1](http://arxiv.org/abs/astro-ph/0409262) were used when writing the [manual](../blob/master/doc/manual.pdf) for ADDA.
   * Alexander N. Shvalov for information on [MinGW](http://mingw.org/) and encouraging the authors to produce executables for Windows.
   * Michiel Min for fruitful discussions about the `-anisotr` option and his motivation to implement the FCD formulation.
   * R. Scott Brock for ideas to greatly accelerate computation of the scattered field.
-  * Davide de Kanter for maintaining the wiki page [Publications](Publications)
+  * Davide de Kanter for maintaining the wiki page [Publications](Publications).
   * [Google Code](https://code.google.com/archive/) for hosting ADDA from 2008 to 2015.
   * All ADDA users who provided bug reports and suggestions, especially Antti Penttila and Vitezslav Karasek.
 
