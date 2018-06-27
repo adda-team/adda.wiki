@@ -1,6 +1,6 @@
+<!-- toc -->
 
-
-# Introduction #
+# Introduction
 
 The main advantage of the open-source software is that you may not only use it, but also modify it. We provide detailed instructions for modification of some parts of ADDA to add additional functionality on separate pages (see the section "Adding new code" of the left-side tab), including, for example, adding [new shapes](AddingShape) and [incident beams](AddingBeam). However, you should not limit your efforts to these parts, if you are not afraid of somewhat larger complexity. You may also want to help the developers and fix some nasty bug in ADDA.
 
@@ -16,18 +16,17 @@ You will need a [Subversion client](http://subversion.apache.org/packages.html) 
 
 Particular actions required to contribute your code depend on the size and nature of the contribution and are described below.
 
-# Submitting a patch #
+# Submitting a patch
 
 This way is recommended if your piece of code is relatively simple, addresses a particular issue, and should not interfere with other parts of ADDA code. The action plan is the following:
-* Get the current source
 
+* Get the current source
   ```
   svn checkout http://a-dda.googlecode.com/svn/trunk/ adda
   ```
 * Implement changes in the code.
 * Test that the code compiles and its behavior has been changed as expected.
 * Create a patch file by positioning in `adda/` and typing
-
   ```
   svn diff > patchfile
   ```
@@ -35,7 +34,7 @@ This way is recommended if your piece of code is relatively simple, addresses a 
 
 Developers will evaluate the patch and, if considered suitable, apply it. Your contribution will be acknowledged by comments in the code and at [Acknowledgements](Acknowledgements).
 
-# Becoming an official contributor #
+# Becoming an official contributor
 
 This is recommended if you want to submit several patches or implement a complex new feature. To become ADDA contributor you need a Google account (you may use Gmail, or tie it to any other e-mail address) and to contact [Maxim Yurkin](mailto:yurkin@gmail.com) describing your plans for new code. Please note that your account name may be visible on some ADDA web pages (also you can control it to some extent at [Google Code settings](https://code.google.com/hosting/settings)).
 
@@ -43,11 +42,10 @@ Next, your account name will be added to the project, and will be included in th
 
 There are no strict rules on how to commit a new code, for instance, whether a large feature should be committed at once or it can be separated into several commits. A reasonable behavior is to commit as often as possible, but so that each commit is operational. In other words, please try to ensure that after each new commit the code at least compiles and its basic functions (unaffected by the new features) work as expected. In the following two possible examples of workflow are described.
 
-## Committing minor changes ##
+## Committing minor changes
 
 The procedure is similar to submitting a patch (see above), but you commit the changes directly to the repository.
 * Checkout the current source
-
   ```
   svn checkout https://a-dda.googlecode.com/svn/trunk/ adda --username <your username>
   ```
@@ -55,7 +53,6 @@ The procedure is similar to submitting a patch (see above), but you commit the c
 * Implement changes in the code.
 * Test that the code compiles and its behavior has been changed as expected.
 * If you have added new files to the source, explicitly add them to version control
-
   ```
   svn add <filename1> <filename2> ...
   ```
@@ -65,7 +62,6 @@ The procedure is similar to submitting a patch (see above), but you commit the c
   svn propset svn:keywords "Author Date Id Revision" <filename1> <filename2> ...
   ```
 * Submit the modifications back into the repository by positioning in `adda/` and typing
-
   ```
   svn commit -m "<commit log message>"
   ```
@@ -80,23 +76,21 @@ svn update
 ```
 while positioned in `adda/`. It will check the repository for any changes introduced by other developers and update your working copy if needed.
 
-## Implementing larger changes ##
+## Implementing larger changes
 
 If you need to implement a large feature, which will modify different parts of the code and probably affect even more parts, a good idea is to separate it into several commits. This will facilitate code review and testing by other developers, providing the new code in manageable chunks. However, the code in between these commits may be hardly operational. To address this problem, it is recommended to make large changes on a separate branch (in contrast to committing changes directly to so-called `trunk` as discussed above). The overall procedure is the following.
-* Create (fork) a new branch from the current source
 
+* Create (fork) a new branch from the current source
   ```
   svn copy -m "Created new branch <branch_name> for <branch description>" \
     https://a-dda.googlecode.com/svn/trunk https://a-dda.googlecode.com/svn/branches/<branch_name>
   ```
 * Checkout the branch to a new location, not to mix it up with the working copy of the trunk
-
   ```
   svn checkout https://a-dda.googlecode.com/svn/branches/<branch_name> adda_branch
   ```
 * Modify the code inside this branch and commit it as often as needed, as described [above](InstructionCommitters#Committing_minor_changes).
 * If during your work the trunk is changed by other developers, you may want to merge their changes into your branch to minimize future conflicts. The best time to do it is after the next commit on the branch, when there are no local changes in your working copy. Positioning in `adda_branch/` type
-
   ```
   svn merge https://a-dda.googlecode.com/svn/trunk
   ```
@@ -107,7 +101,6 @@ If you need to implement a large feature, which will modify different parts of t
 * After you made all changes to the code on the branch perform all tests, you can think of, and wait for other developers to review the new code.
 * Make final merge of possible changes in `trunk` to your branch (see two steps above).
 * Finally, merge your branch back into the trunk, as following. Go back to the working copy of the trunk (or checkout one), e.g. `adda/` update it, and merge changes
-
   ```
   svn update
   svn merge --reintegrate https://a-dda.googlecode.com/svn/branches/<branch_name>
@@ -117,7 +110,6 @@ If you need to implement a large feature, which will modify different parts of t
   svn commit -m "Merge branch <branch_name> back into trunk."
   ```
 * Delete the branch. Note that the history of your branch and corresponding changes will not be lost.
-
   ```
   svn delete https://a-dda.googlecode.com/svn/branches/<branch_name> \
     -m "Remove branch <branch_name>, reintegrated with trunk in r<###>."
@@ -125,11 +117,12 @@ If you need to implement a large feature, which will modify different parts of t
 
 See [the chapter of Subversion book](http://svnbook.red-bean.com/en/1.6/svn.branchmerge.html) for more details on branching and merging.
 
-# Contributing additional tools, scripts, etc. #
+# Contributing additional tools, scripts, etc.
 
 If you intensively use ADDA in your research, you probably have devised some tricks to make this process faster, more convenient, and less error-prone. Or you may have been so desperate to wait for implementation of a particular new ADDA feature that you devised a dirty but effective workaround. Either way, if you have something that anyhow enhances ADDA functionality, please consider sharing it with other users.
 
 There is a special place in [ADDA package](PackageDescription) for this purpose - [misc/](../blob/master/misc/) directory. It is distributed with ADDA but is not tightly integrated with the main code. The latter implies two advantages:
+
 * Almost anything can be contributed: bash or python scripts, Windows `*.bat` files, source codes in C, Fortran, Matlab, Mathematica, etc., even binary executables.
 * You do not need to worry about the future ADDA development and backward compatibility.
 
@@ -138,20 +131,18 @@ Of course, the amount of potential users of your tool depends on its portability
 The easiest way to contribute your tool is to give it as-is through the [discussion group](http://groups.google.com/group/adda-discuss), [issue tracker](../issues), or contacting [developers](http://code.google.com/p/a-dda/people/list) directly. The developers will place your tool in an appropriate place inside `misc/`. We only ask that you include a short description of the tool, e.g. in a text file. Please also specify examples of usage and a particular version of ADDA, with which the tool was used (tested). If you have a relevant publication, in which your tool is described or used, include it in the description and ask others to cite your paper when they use your tool.
 
 However, if you can invest a little bit more time, please consider [becoming the official contributor](InstructionCommitters#Becoming_an_official_contributor). After that you can commit your tool directly and make any changes in the future. The additional effort required from you is quite small since you do not need to worry about interaction with other developers (branches, etc.). In other words, you directory inside `misc/` is like a branch itself. The procedure is similar to the one described [above](InstructionCommitters#Committing_minor_changes), the only difference is that all changes are localized inside `misc/` directory.
-* Checkout the current `misc/` directory
 
+* Checkout the current `misc/` directory
   ```
   svn checkout https://a-dda.googlecode.com/svn/trunk/misc/ --username <your username>
   ```
 * Add a new directory for your tool
-
   ```
   cd misc
   svn mkdir <tool_name>
   ```
 * Copy all the files relevant for your tool into `misc/<tool_name>/`
 * Schedule new files for addition and commit everything (including directory `<tool_name>` itself)
-
   ```
   svn add <filename1> <filename2> ...
   cd ..

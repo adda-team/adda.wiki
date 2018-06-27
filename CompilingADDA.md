@@ -1,6 +1,6 @@
+<!-- toc -->
 
-
-# Introduction #
+# Introduction
 
 The simplest way to compile ADDA is using the provided `Makefile`. This can be done on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed, which includes but not limited to almost all Unix-type systems. Core parts of ADDA are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below).
 
@@ -28,7 +28,7 @@ The OpenCL version of ADDA is designed to use graphic cards (GPUs) to accelerate
 
 ADDA is fully ready for 64-bit mode, which allows it to use practically unlimited memory per single process. Moreover, it will automatically compile as such in a 64-bit operating system.
 
-# Compilation options #
+# Compilation options
 
 The details of compilation are controlled by a number of options (described in a table below), which can be specified by three different methods. First, one may change or uncomment the corresponding lines in the [Makefile](../blob/master/src/Makefile), starting with `name = ...` or `override name += `, where `name` is the option name. These lines are accompanied by a lot of descriptive comments. Second, these options may be set as environmental variables before executing `make`. Third, they may be given as additional command line parameters when invoking `make`, for example
 ```
@@ -78,7 +78,8 @@ If compilation of OpenCL version does not work out-of-box, you may need to modif
 
 When asked to repeat compilation, `make` automatically determines, which source files need to be recompiled. Apart from changes in the source files themselves the logic of `Makefile` also considers the differences in compilation options between current and previous compilation. Thus, it is not necessary to perform any cleaning between the compilations with different options.
 
-# Different platforms #
+# Different platforms
+
 ADDA is intended to be portable to as wide range of platforms as possible. There are only two operating-system-dependent aspects of ADDA: precise timing and file locking. Both are optional (controlled by compilation flags, see above) and should be functional on any Windows or POSIX-compliant (Unix) operating system.
 
 GNU `make` and GNU compiler collection has been ported to a wide variety of platforms (including Windows). This makes it possible to compile ADDA on all of these platforms exactly as described above. If for some reason it doesn't work, one may compile all source files (with maximum possible optimizations) and link them into an executable. In that case adjusting some of compilation options is possible by uncommenting defines in corresponding header files (see comments in the [Makefile](../blob/master/src/Makefile)).

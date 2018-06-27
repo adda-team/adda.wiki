@@ -1,6 +1,8 @@
 Many researchers have used ADDA and compared it with other codes based on the DDA or other light scattering methods. The purpose of this page is to give a few representative examples instead of providing a full overview. Figures on this page are either in vector format (svg) or can be clicked to open a larger image.
 
-# Other DDA codes #
+<!-- toc -->
+
+# Other DDA codes
 
 Comparison of four different DDA codes, including ADDA 0.7a and [DDSCAT 6.1](http://www.astro.princeton.edu/~draine/DDSCAT.6.1.html), was performed by Penttila et al. [[1](#references)] for simulation of different wavelength-sized particles both in single orientation and averaged over all orientations. Here we present a brief summary and a few sample results from this paper. ADDA is faster than other codes by a factor of 2.3 to 16 and it is the least memory consuming code. Results of simulations of light scattering by a sphere in a fixed orientation are shown in the following figure. All scatterers considered in this section have volume-equivalent size parameter 5.1 and refractive index 1.313. SIRRI and ZDD denote codes by Simulintu Oy in Finland and Zubko and Shkuratov respectively. All codes result in almost identical relative error of _S_<sub>11</sub>(_θ_), as compared with the Mie theory, showing that the codes use the same formulation of DDA, except SIRRI that is slightly different.
 
@@ -20,7 +22,7 @@ Therefore, we may conclude that ADDA is clearly superior for particles in single
 
 Finally, the described comparison is already outdated. Both ADDA and DDSCAT have undergone significant improvement since that time. Moreover, a new code [OpenDDA](http://www.opendda.org/) have been released, claiming superior computational efficiency.
 
-# Multiple multipole program (Gaussian beam) #
+# Multiple multipole program (Gaussian beam)
 
 To validate the part of ADDA, which simulates scattering by a Gaussian beam, we conducted a simple test and compared results with that of the [multiple multipole program](http://www.scattport.org/index.php/programs-menu/generalized-multipole-menu/49-3d-mmp). The latter were provided by Roman Schuh and Thomas Wriedt. Sphere with size parameter 5 and refractive index 1.5 is illuminated with a Gaussian beam with wavelength 1 µm, width 2 µm, and position of the beam center (1,1,1) µm. The beam propagates along the _z_-axis. We calculated _S_<sub>11</sub>(_θ_) in the _yz_-plane, scattering angle _θ_ was considered from the _z_-axis to the _y_-axis. We used 64 dipoles per diameter of the sphere. ADDA 0.76 was used with a command line:
 ```
@@ -30,7 +32,7 @@ The results are shown in the following figure, indicating perfect agreement betw
 
 ![DDA vs. MMP](https://raw.githubusercontent.com/wiki/adda-team/adda/img/mmp_dda.svg?sanitize=true)
 
-# Null-field method with discrete sources (anisotropic material) #
+# Null-field method with discrete sources (anisotropic material)
 
 Schmidt and Wriedt [[2](#references)] extended the null-field method with discrete sources ([NFM-DS](http://www.scattport.org/index.php/programs-menu/t-matrix-codes-menu/239-nfm-ds)) to anisotropic scatterers and verified their code by comparison with ADDA and DDSCAT. The following figure shows one particular example for ellipsoid with semi-axes _ka_=2, _kb_=3, _kc_=4 (_k_ is the wavenumber) and refractive index _m<sub>x</sub>_=1.5, _m<sub>y</sub>_=_m<sub>z</sub>_=1.1. Incident wave propagates along the _z_-axis and _S_<sub>11</sub> is calculated in _xz_-plane. NFM-DS data was provided by Vladimir Schmidt. ADDA 0.79 was run with the following command line.
 ```
@@ -40,7 +42,7 @@ where the last option (`-orient`) was used for convenience to make the first two
 
 ![DDA vs. NFM-DS](https://raw.githubusercontent.com/wiki/adda-team/adda/img/nfmds_dda.svg?sanitize=true)
 
-# Finite difference time domain method #
+# Finite difference time domain method
 
 A systematic comparison of the DDA and the finite difference time domain (FDTD) method was performed for large dielectric scatterers by Yurkin et al. [[3](#references)]. Here we summarize these results. Simulations were performed for spheres with size parameter _x_ from 20 to 80 and refractive index _m_ from 1.02 to 2 (all _m_ also had a fixed negligible imaginary part). Since both methods are potentially exact if infinite discretization is employed, a certain accuracy was required – relative error of _Q_<sub>ext</sub> less than 1% and the root-mean-square relative error of _S_<sub>11</sub> over the whole range of _θ_ less than 25%. Then simulation times were compared. ADDA v.0.76 was used as DDA implementation, and FDTD implementation was developed in the Biomedical Laser Laboratory at East Carolina University, based on the algorithms described by Yang and Liou with numerical dispersion correction (see [[3](#references)] for details).
 
@@ -48,7 +50,7 @@ The main conclusion is summarized in the following figure, where a ratio of comp
 
 ![DDA vs. FDTD](https://raw.githubusercontent.com/wiki/adda-team/adda/img/fdtd_dda.svg?sanitize=true)
 
-# Pseudo-spectral time domain method #
+# Pseudo-spectral time domain method
 
 A systematic comparison of the DDA and the pseudo-spectral time domain (PSTD) method was performed for large dielectric scatterers by Liu et al. [[4](#references)]. Here we summarize these results. Overall method of comparison was analogous to [that for the FDTD](ComparisonOtherCodes#Comparison_with_the_finite_difference_time_domain_method). Simulations were performed for spheres with size parameter _x_ from 10 to 100 and refractive index _m_ from 1.2 to 2. The following accuracy was required – relative error of _Q_<sub>ext</sub> less than 1% and the root-mean-square relative error of _S_<sub>11</sub> over the whole range of _θ_ less than 25%. Then simulation times were compared. ADDA v.0.79 with the default settings was used as DDA implementation, and PSTD implementation was developed in the Department of Atmospheric Sciences of Texas A&M University (see [[4](#references)] for details).
 
@@ -60,13 +62,13 @@ Although these conclusions depend on particular scattering quantity and on the i
 
 In particular, a more recent paper [[5](#references)] considered refractive index of ice in a wide spectral range (including absorbing ones). It was shown that absorption improves the performance of both methods, however, the DDA especially benefits from it. For strongly absorbing ice (Im(_m_)>0.1) the DDA is about twice faster than the PSTD for all tested size parameters (up to 100).
 
-# Improved geometric optics method #
+# Improved geometric optics method
 
 Bi et al. compared ADDA with the improved geometric optics method (IGOM) for simulation of randomly-oriented ellipsoids [[6](#references)] and hexahedra [[7](#references)]. The accuracy of the ADDA was assumed good enough (unfortunately, the details of the DDA simulations were not specified), while accuracy of IGOM is tested against it. A particular example from [[7](#references)] is shown in the following figure, depicting integrated scattering properties of randomly oriented nonsymmetric hexahedra versus the size parameter. One can see that both methods agree in intermediate size parameter range, thus effectively closing the gap between geometric-optics and wave-optics methods. However, the deviations for angle-resolved light scattering properties ,e.g. _S_<sub>11</sub>, can still be significant (see [[7](#references)] for details).
 
 [![DDA vs. IGOM](img/igom_dda_small.png)](img/igom_dda_large.png)
 
-# Tsym for cubes #
+# Tsym for cubes
 
 ADDA was compared with Tsym, a T-matrix code employing discrete symmetries of the scatterer, for a number of cubes with _kD_=0.1 and 8 (_k_ is the wavenumber, _D_ is the cube edge) and refractive index _m_=1.6+0.01i, 0.1+i, and 10+10i [[8](#references)], pushing the accuracy of both codes to the limit. Here we present only the results for one case - _kD_=8 and _m_=1.6+0.01i. The cube is in fixed orientation with edges along the axes. ADDA v.0.78.2 was used with default settings, except for the FCD formulation and 10<sup>−10</sup> convergence threshold for the iterative solver. The command line was the following:
 ```
@@ -83,7 +85,7 @@ Below is the results for intensity _I_=_S_<sub>11</sub> in the _yz_-plane, showi
 
 ![DDA vs. Tsym](https://raw.githubusercontent.com/wiki/adda-team/adda/img/tsym_dda.svg?sanitize=true)
 
-# Particles near surface #
+# Particles near surface
 
 To validate the part of ADDA, which implements simulation of optical properties of particles near surface, we compared it with a number of other methods.
 
@@ -107,7 +109,8 @@ Shown below are perpendicular and parallel scattering intensities (_S_<sub>11</s
 
 Reference T-matrix results were provided by Vladimir Schmidt (calculated using [NFM-DS](http://www.scattport.org/index.php/programs-menu/t-matrix-codes-menu/239-nfm-ds)) and coincide with that in Fig.4.10 of [[10](#references)]. The former raw results were multiplied by a factor _π_(_kR_)<sup>2</sup>/_m_<sub>s</sub>, where _k_ is the free-space wavenumber.
 
-# Decay rate enhancements #
+# Decay rate enhancements
+
 The test data for this section were provided by Stefania D'Agostino. The goal is to validate the part of ADDA, related to the point-dipole incident field, by comparing it with exact electromagnetic theory (EET) for a silver sphere (diameter 10 nm). EET is described in [[11](#references)], and the data were calculated with the [online applet](http://erbium.amolf.nl/). The refractive index of silver is from Palik [[12](#references)] with linear interpolation. First, the decay-rate enhancements (total as well as radiative and non-radiative parts) at the wavelength of 354nm were calculated as a function of dipole distance from sphere surface for parallel and perpendicular orientations of the dipole with respect to sphere surface. ADDA v.1.3b4 was used with a command line
 ```
 adda -beam dipole 0 0 <z> -prop <ori> -size 10 -lambda 354 -m 0.20959 1.43592 -sym enf -grid 160
@@ -126,7 +129,8 @@ where `<nx>` is either 80 or 160, `<lam>` is the wavelength (in nm), and `<mre>`
 
 The agreement with EET becomes better with refining discretization. Moreover, if we use the simplest Richardson-type extrapolation of the DDA results to zero dipole size (see [[9](#references)] for justification), i.e. 2×(result for _n<sub>x</sub>_=160) − (result for _n<sub>x</sub>_=80), the agreement (green vs. blue line in the figure) is almost perfect (mostly within the line width).
 
-# Inhomogeneous anisotropic sphere #
+# Inhomogeneous anisotropic sphere
+
 A new method was developed to simulate light scattering by spheres with radially varying anisotropic dielectric permittivity [[14](#references)]. It solves the electric-field volume-integral equation using Dini-type spherical basis functions. It was compared with ADDA for a sphere with size parameter _ka_=_π_ and the following diagonal permittivity tensor: _ε<sub>xx</sub>_(_r_) = _ε<sub>yy</sub>_(_r_) = 4/[1+(_r_/_a_)<sup>2</sup>], _ε<sub>zz</sub>_(_r_) = [4−(_r_/_a_)<sup>2</sup>].
 
 For DDA simulations the sphere was divided into _n_<sub>L</sub> 1-dipole-wide layers, each having a constant permittivity equal to its value at the layer middle. ADDA 1.3b4 was modified (recompiled) to support up to 192 different values of refractive index (up to 64 anisotropic layers). The command line is like
@@ -139,18 +143,19 @@ where both shape file and the list of different refractive indices was generated
 
 The agreement improves with increasing the number of layers. Moreover, if we use the simplest Richardson-type extrapolation of the DDA results to zero layer (dipole) size (see [[9](#references)] for justification), i.e. 2×(result for _n<sub>L</sub>_=64) − (result for _n<sub>L</sub>_=32), the agreement (green vs. blue line in the figure) is almost perfect (mostly within the line width).
 
-# References #
-  1. A. Penttila, E. Zubko, K. Lumme, K. Muinonen, M. A. Yurkin, B. T. Draine, J. Rahola, A. G. Hoekstra, and Y. Shkuratov, “Comparison between discrete dipole implementations and exact techniques,” [J. Quant. Spectrosc. Radiat. Transfer 106, 417-436 (2007)](http://doi.org/10.1016/j.jqsrt.2007.01.026).
-  2. V. Schmidt and T. Wriedt, “T-matrix method for biaxial anisotropic particles,” [J. Quant. Spectrosc. Radiat. Transfer 110, 1392-1397 (2009)](http://doi.org/10.1016/j.jqsrt.2009.01.025).
-  3. M. A. Yurkin, A. G. Hoekstra, R. S. Brock, and J. Q. Lu, “Systematic comparison of the discrete dipole approximation and the finite difference time domain method for large dielectric scatterers,” [Opt. Express 15, 17902-17911 (2007)](http://doi.org/10.1364/OE.15.017902).
-  4. C. Liu, L. Bi, R. L. Panetta, P. Yang, and M. A. Yurkin, “Comparison between the pseudo-spectral time domain method and the discrete dipole approximation for light scattering simulations,” [Opt. Express 20, 16763–16776 (2012)](http://doi.org/10.1364/OE.20.016763).
-  5. D. I. Podowitz, C. Liu, P. Yang, and M. A. Yurkin, “Comparison of the pseudo-spectral time domain method and the discrete dipole approximation for light scattering by ice spheres,” [J. Quant. Spectrosc. Radiat. Transfer 146, 402–409 (2014)](http://doi.org/10.1016/j.jqsrt.2014.02.032).
-  6. L. Bi, P. Yang, G. W. Kattawar, and R. Kahn, “Single-scattering properties of triaxial ellipsoidal particles for a size parameter range from the Rayleigh to geometric-optics regimes,” [Appl. Opt. 48, 114-126 (2009)](http://doi.org/10.1364/AO.48.000114).
-  7. L. Bi, P. Yang, G. W. Kattawar, and R. Kahn, “Modeling optical properties of mineral aerosol particles by using nonsymmetric hexahedra,” [Appl. Opt. 49, 334-342 (2010)](http://doi.org/10.1364/AO.49.000334).
-  8. M. A. Yurkin and M. Kahnert, “Light scattering by a cube: accuracy limits of the discrete dipole approximation and the T-matrix method,” [J. Quant. Spectrosc. Radiat. Transfer 123, 176–183 (2013)](http://doi.org/10.1016/j.jqsrt.2012.10.001).
-  9. M. A. Yurkin, V. P. Maltsev, and A. G. Hoekstra, “Convergence of the discrete dipole approximation. II. An extrapolation technique to increase the accuracy,” [J. Opt. Soc. Am. A 23, 2592–2601 (2006)](http://doi.org/10.1364/JOSAA.23.002592).
-  10. A. Doicu, R. Schuh, and T. Wriedt, “Scattering by particles on or near a plane surface,” in _Light Scattering Reviews 3_, A. A. Kokhanovsky, Ed., [pp. 109–130, Springer, Berlin (2008)](http://link.springer.com/chapter/10.1007/978-3-540-48546-9_4).
-  11. H. Mertens, A. Koenderink, and A. Polman, “Plasmon-enhanced luminescence near noble-metal nanospheres: Comparison of exact theory and an improved Gersten and Nitzan model,” [Phys. Rev. B 76, 115123 (2007)](http://doi.org/10.1103/PhysRevB.76.115123).
-  12. D. W. Lynch and W. R. Hunter, “Comments on the optical constants of metals and an introduction to the data for several metals,” in _Handbook of Optical Constants of Solids_, E. D. Palik, Ed., pp. 275–267, Academic Press, San Diego (1985).
-  13. S. D’Agostino, F. Della Sala, and L. C. Andreani, “Dipole-excited surface plasmons in metallic nanoparticles: Engineering decay dynamics within the discrete-dipole approximation,” [Phys. Rev. B 87, 205413 (2013)](http://doi.org/10.1103/PhysRevB.87.205413).
-  14. G. P. Zouros and G. C. Kokkorakis, “Electromagnetic scattering by an inhomogeneous gyroelectric sphere using volume integral equation and orthogonal Dini-type basis functions,” [IEEE Trans. Antennas Propag. 63, 2665–2676 (2015)](http://doi.org/10.1109/TAP.2015.2415851).
+# References
+
+1. A. Penttila, E. Zubko, K. Lumme, K. Muinonen, M. A. Yurkin, B. T. Draine, J. Rahola, A. G. Hoekstra, and Y. Shkuratov, “Comparison between discrete dipole implementations and exact techniques,” [J. Quant. Spectrosc. Radiat. Transfer 106, 417-436 (2007)](http://doi.org/10.1016/j.jqsrt.2007.01.026).
+2. V. Schmidt and T. Wriedt, “T-matrix method for biaxial anisotropic particles,” [J. Quant. Spectrosc. Radiat. Transfer 110, 1392-1397 (2009)](http://doi.org/10.1016/j.jqsrt.2009.01.025).
+3. M. A. Yurkin, A. G. Hoekstra, R. S. Brock, and J. Q. Lu, “Systematic comparison of the discrete dipole approximation and the finite difference time domain method for large dielectric scatterers,” [Opt. Express 15, 17902-17911 (2007)](http://doi.org/10.1364/OE.15.017902).
+4. C. Liu, L. Bi, R. L. Panetta, P. Yang, and M. A. Yurkin, “Comparison between the pseudo-spectral time domain method and the discrete dipole approximation for light scattering simulations,” [Opt. Express 20, 16763–16776 (2012)](http://doi.org/10.1364/OE.20.016763).
+5. D. I. Podowitz, C. Liu, P. Yang, and M. A. Yurkin, “Comparison of the pseudo-spectral time domain method and the discrete dipole approximation for light scattering by ice spheres,” [J. Quant. Spectrosc. Radiat. Transfer 146, 402–409 (2014)](http://doi.org/10.1016/j.jqsrt.2014.02.032).
+6. L. Bi, P. Yang, G. W. Kattawar, and R. Kahn, “Single-scattering properties of triaxial ellipsoidal particles for a size parameter range from the Rayleigh to geometric-optics regimes,” [Appl. Opt. 48, 114-126 (2009)](http://doi.org/10.1364/AO.48.000114).
+7. L. Bi, P. Yang, G. W. Kattawar, and R. Kahn, “Modeling optical properties of mineral aerosol particles by using nonsymmetric hexahedra,” [Appl. Opt. 49, 334-342 (2010)](http://doi.org/10.1364/AO.49.000334).
+8. M. A. Yurkin and M. Kahnert, “Light scattering by a cube: accuracy limits of the discrete dipole approximation and the T-matrix method,” [J. Quant. Spectrosc. Radiat. Transfer 123, 176–183 (2013)](http://doi.org/10.1016/j.jqsrt.2012.10.001).
+9. M. A. Yurkin, V. P. Maltsev, and A. G. Hoekstra, “Convergence of the discrete dipole approximation. II. An extrapolation technique to increase the accuracy,” [J. Opt. Soc. Am. A 23, 2592–2601 (2006)](http://doi.org/10.1364/JOSAA.23.002592).
+10. A. Doicu, R. Schuh, and T. Wriedt, “Scattering by particles on or near a plane surface,” in _Light Scattering Reviews 3_, A. A. Kokhanovsky, Ed., [pp. 109–130, Springer, Berlin (2008)](http://link.springer.com/chapter/10.1007/978-3-540-48546-9_4).
+11. H. Mertens, A. Koenderink, and A. Polman, “Plasmon-enhanced luminescence near noble-metal nanospheres: Comparison of exact theory and an improved Gersten and Nitzan model,” [Phys. Rev. B 76, 115123 (2007)](http://doi.org/10.1103/PhysRevB.76.115123).
+12. D. W. Lynch and W. R. Hunter, “Comments on the optical constants of metals and an introduction to the data for several metals,” in _Handbook of Optical Constants of Solids_, E. D. Palik, Ed., pp. 275–267, Academic Press, San Diego (1985).
+13. S. D’Agostino, F. Della Sala, and L. C. Andreani, “Dipole-excited surface plasmons in metallic nanoparticles: Engineering decay dynamics within the discrete-dipole approximation,” [Phys. Rev. B 87, 205413 (2013)](http://doi.org/10.1103/PhysRevB.87.205413).
+14. G. P. Zouros and G. C. Kokkorakis, “Electromagnetic scattering by an inhomogeneous gyroelectric sphere using volume integral equation and orthogonal Dini-type basis functions,” [IEEE Trans. Antennas Propag. 63, 2665–2676 (2015)](http://doi.org/10.1109/TAP.2015.2415851).

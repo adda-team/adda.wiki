@@ -9,8 +9,9 @@ If you need any help with ADDA or have a question, not included in the [FAQ](FAQ
 The side bar to the left lists all available wiki pages. In addition to those mentioned above, there are [release notes](ReleaseNotes), [comparison with other codes](ComparisonOtherCodes), [collection of largest simulations](LargestSimulations), [useful links](Links), [acknowledgements](Acknowledgements), and [early history of ADDA](EarlyHistory). There are also [detailed instructions](InstructionCommitters), how to add new code to ADDA to enhance its functionality for your particular needs. We also maintain a [list of papers that use ADDA](Publications) and a comprehensive [list of references, relevant to different parts of ADDA](References).
 
 ADDA is an open-source project which development relies on the community around it. There are many ways to help:
-  * Using ADDA and advocating its use through publications and conference presentations.
-  * Active participation in the [discussion group](http://groups.google.com/group/adda-discuss), in particular, sharing your experience with other users.
-  * Improving [wiki pages](../wiki) and other documentation.
-  * Locating bugs and proposing new features for ADDA, using the [issue tracker](../issues).
-  * [Contributing](InstructionCommitters) and improving the source code.
+
+* Using ADDA and advocating its use through publications and conference presentations.
+* Active participation in the [discussion group](http://groups.google.com/group/adda-discuss), in particular, sharing your experience with other users.
+* Improving [wiki pages](../wiki) and other documentation.
+* Locating bugs and proposing new features for ADDA, using the [issue tracker](../issues).
+* [Contributing](InstructionCommitters) and improving the source code.
