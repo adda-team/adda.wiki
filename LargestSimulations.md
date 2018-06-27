@@ -2,6 +2,17 @@ The aim of this page is to give a feeling of how large light scattering simulati
 
 <!-- toc -->
 
+- [Overview](#overview)
+- [Largest size parameter](#largest-size-parameter)
+  * [X1. Sphere with size parameter 320 and refractive index 1.05](#x1-sphere-with-size-parameter-320-and-refractive-index-105)
+- [Largest number of dipoles](#largest-number-of-dipoles)
+  * [N1. Truncated slab](#n1-truncated-slab)
+  * [N2. Red blood cell with very fine discretization](#n2-red-blood-cell-with-very-fine-discretization)
+- [Largest processor time](#largest-processor-time)
+  * [T1. Sphere with size parameter 130 and refractive index 1.2](#t1-sphere-with-size-parameter-130-and-refractive-index-12)
+
+<!-- tocstop -->
+
 # Overview
 
 Currently there are only a very small number of examples. Users are encouraged to submit new examples based on their own work/experience. This can be done either by a comment to this wiki page or contacting the [maintainer of this page](mailto:yurkin@gmail.com) directly. Before proceeding to the description of particular examples, we present a summary table.

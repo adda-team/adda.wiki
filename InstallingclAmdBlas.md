@@ -2,6 +2,11 @@ clAmdBlas library provides the optimized way to perform linear-algebra operation
 
 <!-- toc -->
 
+- [Unix](#unix)
+- [Windows](#windows)
+
+<!-- tocstop -->
+
 # Unix
 
 * [Download](http://developer.amd.com/tools-and-sdks/opencl-zone/opencl-libraries/amd-accelerated-parallel-processing-math-libraries/)(_broken_) the package of clAmdBlas for Linux and install it. The default installation directory is `/opt/clAmdBlas-<version>`. It is also possible to specify any other directory, for example, inside the home directory of a particular user.

@@ -2,6 +2,15 @@ A variety of links to different application examples of ADDA and to related code
 
 <!-- toc -->
 
+- [Codes that use ADDA](#codes-that-use-adda)
+- [Tools that operate with ADDA input/output](#tools-that-operate-with-adda-inputoutput)
+- [Branches/forks of ADDA](#branchesforks-of-adda)
+- [Other related (DDA) codes](#other-related-dda-codes)
+- [University courses](#university-courses)
+- [Media](#media)
+
+<!-- tocstop -->
+
 # Codes that use ADDA
 
 * [HoloPy](http://launchpad.net/holopy) can be used as a python wrapper for ADDA ([tutorial](http://manoharan.seas.harvard.edu/holopy/users/dda_tutorial.html)).

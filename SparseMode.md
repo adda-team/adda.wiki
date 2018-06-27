@@ -1,4 +1,13 @@
+
+
 <!-- toc -->
+
+- [Introduction](#introduction)
+- [Compiling ADDA in sparse mode](#compiling-adda-in-sparse-mode)
+- [Running ADDA in sparse mode](#running-adda-in-sparse-mode)
+- [Current limitations](#current-limitations)
+
+<!-- tocstop -->
 
 # Introduction
 

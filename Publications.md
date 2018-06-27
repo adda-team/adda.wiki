@@ -2,6 +2,20 @@ Below we list journal papers that use results of simulations using ADDA. They ar
 
 <!-- toc -->
 
+- [2015 (12)](#2015-12)
+- [2014 (25)](#2014-25)
+- [2013 (30)](#2013-30)
+- [2012 (15)](#2012-15)
+- [2011 (21)](#2011-21)
+- [2010 (11)](#2010-11)
+- [2009 (11)](#2009-11)
+- [2008 (7)](#2008-7)
+- [2007 (5)](#2007-5)
+- [2006 (3)](#2006-3)
+- [2005 and earlier (11)](#2005-and-earlier-11)
+
+<!-- tocstop -->
+
 # 2015 (12)
 
 1. L. Bi and P. Yang, “Impact of calcification state on the inherent optical properties of Emiliania huxleyi coccoliths and coccolithophores,” [J. Quant. Spectrosc. Radiat. Transfer 155, 10–21 (2015)](http://doi.org/10.1016/j.jqsrt.2014.12.017).

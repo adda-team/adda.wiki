@@ -2,6 +2,24 @@ This list is far from being complete, therefore please send your questions to [a
 
 <!-- toc -->
 
+- [General](#general)
+  * [What is the official name of the code?](#what-is-the-official-name-of-the-code)
+  * [I am new to ADDA and want to simulate ... What should I start with?](#i-am-new-to-adda-and-want-to-simulate--what-should-i-start-with)
+  * [Do you have GUI/wrapper for ADDA? Can ADDA plot its results?](#do-you-have-guiwrapper-for-adda-can-adda-plot-its-results)
+  * [I run ADDA and get strange output (different from my expectations). What should I do?](#i-run-adda-and-get-strange-output-different-from-my-expectations-what-should-i-do)
+  * [I have found a bug in ADDA. What should I do?](#i-have-found-a-bug-in-adda-what-should-i-do)
+- [Defining scattering problem](#defining-scattering-problem)
+  * [How to simulate light scattering by a particle which shape can not be described by any of the ADDA predefined shapes?](#how-to-simulate-light-scattering-by-a-particle-which-shape-can-not-be-described-by-any-of-the-adda-predefined-shapes)
+  * [How to visualize shape files of ADDA?](#how-to-visualize-shape-files-of-adda)
+  * [How to simulate light scattering by a particle embedded in a homogeneous non-absorbing medium?](#how-to-simulate-light-scattering-by-a-particle-embedded-in-a-homogeneous-non-absorbing-medium)
+  * [How to calculate scattering by a particle near or inside the infinite plane-parallel plane substrate?](#how-to-calculate-scattering-by-a-particle-near-or-inside-the-infinite-plane-parallel-plane-substrate)
+- [Calculated quantities](#calculated-quantities)
+  * [How is the Mueller matrix, produced by ADDA, defined and/or normalized?](#how-is-the-mueller-matrix-produced-by-adda-defined-andor-normalized)
+  * [How to calculate near-field using ADDA?](#how-to-calculate-near-field-using-adda)
+  * [How to calculate the wavelength spectrum of extinction/scattering/etc.?](#how-to-calculate-the-wavelength-spectrum-of-extinctionscatteringetc)
+
+<!-- tocstop -->
+
 # General
 
 ## What is the official name of the code?

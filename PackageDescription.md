@@ -2,6 +2,11 @@ The following description is for latest stable version of the released packages,
 
 <!-- toc -->
 
+- [Source](#source)
+- [Windows executables](#windows-executables)
+
+<!-- tocstop -->
+
 # Source
 
 `adda_1.2.zip`

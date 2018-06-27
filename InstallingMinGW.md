@@ -1,4 +1,14 @@
+
+
 <!-- toc -->
+
+- [Basic installation](#basic-installation)
+  * [32-bit Windows](#32-bit-windows)
+  * [64-bit Windows](#64-bit-windows)
+- [Advanced options](#advanced-options)
+- [Multilib configuration on Windows](#multilib-configuration-on-windows)
+
+<!-- tocstop -->
 
 # Basic installation
 

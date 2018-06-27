@@ -2,6 +2,13 @@ This style description aims to help different parts of ADDA look similar. Most o
 
 <!-- toc -->
 
+- [C sources and headers](#c-sources-and-headers)
+  * [File structure](#file-structure)
+  * [Format](#format)
+- [Makefiles and other (shell) scripts](#makefiles-and-other-shell-scripts)
+
+<!-- tocstop -->
+
 # C sources and headers
 
 ## File structure

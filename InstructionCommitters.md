@@ -1,4 +1,15 @@
+
+
 <!-- toc -->
+
+- [Introduction](#introduction)
+- [Submitting a patch](#submitting-a-patch)
+- [Becoming an official contributor](#becoming-an-official-contributor)
+  * [Committing minor changes](#committing-minor-changes)
+  * [Implementing larger changes](#implementing-larger-changes)
+- [Contributing additional tools, scripts, etc.](#contributing-additional-tools-scripts-etc)
+
+<!-- tocstop -->
 
 # Introduction
 
@@ -10,7 +21,11 @@ Before you contribute your code, please try to make it readable and include enou
 
 By contributing the code, you naturally accept that it will be distributed under [GPL 3 license](http://www.gnu.org/licenses/gpl.html). Additionally, please put a copyright notice in header of each new source file (which you created yourself). You can find example of such notice in any existing source file. 
 
-## !!! The following is outdated, since it was based on Subversion interaction with the Google Code. On GitHub contributing is supposed to be much easier. But the detailed instructions are not ready yet. Still you can use the following as philosophical guidelines and combine it with general GitHub help. ##
+---
+
+**!!! The following is outdated, since it was based on Subversion interaction with the Google Code. On GitHub contributing is supposed to be much easier. But the detailed instructions are not ready yet. Still you can use the following as philosophical guidelines and combine it with general GitHub help.**
+
+---
 
 You will need a [Subversion client](http://subversion.apache.org/packages.html) to work with the code repository. The instructions below are given for a command-line client, but using GUI client is also possible. See also [Subversion FAQ for Google Code](http://code.google.com/p/support/wiki/SubversionFAQ) and [Subversion book](http://svnbook.red-bean.com/index.en.html).
 

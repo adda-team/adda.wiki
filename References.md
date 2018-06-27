@@ -2,6 +2,49 @@ Development of ADDA is mostly performed in the framework of scientific projects.
 
 <!-- toc -->
 
+- [General description](#general-description)
+- [Specific aspects](#specific-aspects)
+  * [OpenCL (GPU-accelerated) version](#opencl-gpu-accelerated-version)
+  * [Sparse (non-FFT) mode](#sparse-non-fft-mode)
+  * [Different implemented DDA formulations](#different-implemented-dda-formulations)
+    + [Filtered coupled dipoles (FCD)](#filtered-coupled-dipoles-fcd)
+    + [Integration of Green's tensor (IGT)](#integration-of-greens-tensor-igt)
+  * [Particles much larger than the wavelength](#particles-much-larger-than-the-wavelength)
+  * [Gold nanoparticles](#gold-nanoparticles)
+  * [Surface mode](#surface-mode)
+  * [Rectangular dipoles](#rectangular-dipoles)
+  * [Shapes](#shapes)
+    + [Axisymmetric](#axisymmetric)
+    + [Bisphere](#bisphere)
+    + [Capsule](#capsule)
+    + [Сhebyshev particle](#%D1%81hebyshev-particle)
+    + [Coated spheres](#coated-spheres)
+    + [Cylinder](#cylinder)
+    + [Cube (box)](#cube-box)
+    + [Egg](#egg)
+    + [Ellipsoid](#ellipsoid)
+    + [Red blood cell (RBC)](#red-blood-cell-rbc)
+    + [Granule generator](#granule-generator)
+  * [Calculated quantities](#calculated-quantities)
+    + [Radiation forces](#radiation-forces)
+    + [Internal fields](#internal-fields)
+    + [Mueller matrix integrated over the azimuthal angle](#mueller-matrix-integrated-over-the-azimuthal-angle)
+    + [Decay rate (emission) enhancement](#decay-rate-emission-enhancement)
+  * [Comparisons](#comparisons)
+    + [with other DDA codes](#with-other-dda-codes)
+    + [with other light-scattering methods](#with-other-light-scattering-methods)
+- [Additional packages](#additional-packages)
+  * [hyperfun](#hyperfun)
+  * [near\_field](#near_field)
+  * [pip](#pip)
+- [General DDA theory](#general-dda-theory)
+  * [Review of the DDA theory](#review-of-the-dda-theory)
+  * [Convergence of the DDA](#convergence-of-the-dda)
+  * [Extrapolation technique](#extrapolation-technique)
+  * [Symmetry tests for the DDA results](#symmetry-tests-for-the-dda-results)
+
+<!-- tocstop -->
+
 # General description
 
 M. A. Yurkin and A. G. Hoekstra,“The discrete-dipole-approximation code ADDA: capabilities and known limitations,” [J. Quant. Spectrosc. Radiat. 112, 2234–2247 (2011)](http://doi.org/10.1016/j.jqsrt.2011.01.031).

@@ -46,4 +46,4 @@
 * [iterative solver](AddingIterativeSolver)  
 * [interaction formulation](AddingInteraction)  
 * [reflection formulation](AddingReflection)  
-* [polarizability formulation](AddingPolarizability)  
+* [polarizability formulation](AddingPolarizability)

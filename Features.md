@@ -2,6 +2,17 @@ ADDA is an open-source parallel implementation of the discrete dipole approximat
 
 <!-- toc -->
 
+- [Parallel implementation](#parallel-implementation)
+- [Arbitrary particle shape and composition](#arbitrary-particle-shape-and-composition)
+- [Full control over scattering geometry](#full-control-over-scattering-geometry)
+- [A wide variety of calculated quantities](#a-wide-variety-of-calculated-quantities)
+- [Fast and accurate](#fast-and-accurate)
+- [Easy to use](#easy-to-use)
+- [Reliable](#reliable)
+- [Actively developed](#actively-developed)
+
+<!-- tocstop -->
+
 # Parallel implementation
 
 Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in parallel on a cluster or supercomputer, using [MPI](http://www.mpi-forum.org/). Computational grid of 1024×1024×1024 dipoles (1 Gdipole) and even larger can be used.

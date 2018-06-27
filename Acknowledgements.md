@@ -1,4 +1,13 @@
+
+
 <!-- toc -->
+
+- [Contributors](#contributors)
+- [Dependencies](#dependencies)
+- [We also thank](#we-also-thank)
+- [Funding sources](#funding-sources)
+
+<!-- tocstop -->
 
 # Contributors
 

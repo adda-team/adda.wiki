@@ -2,6 +2,11 @@ The following guidelines are bases on FFTW version 3.2.2.
 
 <!-- toc -->
 
+- [Unix](#unix)
+- [Windows](#windows)
+
+<!-- tocstop -->
+
 # Unix
 
 The installation of [FFTW3](http://www.fftw.org) on any Unix system is straightforward and therefore is _highly recommended_, since it greatly improves the performance of ADDA. The easiest is to [install FFTW3 for the entire system](http://www.fftw.org/fftw3_doc/Installation-on-Unix.html), using `root` account. Moreover, it is available as a standard package in many Unix/Linux distributions (be sure to also install development package, which includes headers).

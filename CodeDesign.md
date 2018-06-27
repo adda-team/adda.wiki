@@ -11,6 +11,17 @@ The description is illustrated by schemes created with `dot`. Bold red lines den
 
 <!-- toc -->
 
+- [main](#main)
+- [Calculator](#calculator)
+- [calculate\_one\_orientation](#calculate_one_orientation)
+- [CalculateE](#calculatee)
+- [IterativeSolver](#iterativesolver)
+- [MatVec](#matvec)
+- [FFT routines](#fft-routines)
+- [Auxiliary functions](#auxiliary-functions)
+
+<!-- tocstop -->
+
 # main
 
 ![main](https://raw.githubusercontent.com/wiki/adda-team/adda/img/main.svg?sanitize=true)

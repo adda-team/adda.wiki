@@ -2,6 +2,20 @@ Many researchers have used ADDA and compared it with other codes based on the DD
 
 <!-- toc -->
 
+- [Other DDA codes](#other-dda-codes)
+- [Multiple multipole program (Gaussian beam)](#multiple-multipole-program-gaussian-beam)
+- [Null-field method with discrete sources (anisotropic material)](#null-field-method-with-discrete-sources-anisotropic-material)
+- [Finite difference time domain method](#finite-difference-time-domain-method)
+- [Pseudo-spectral time domain method](#pseudo-spectral-time-domain-method)
+- [Improved geometric optics method](#improved-geometric-optics-method)
+- [Tsym for cubes](#tsym-for-cubes)
+- [Particles near surface](#particles-near-surface)
+- [Decay rate enhancements](#decay-rate-enhancements)
+- [Inhomogeneous anisotropic sphere](#inhomogeneous-anisotropic-sphere)
+- [References](#references)
+
+<!-- tocstop -->
+
 # Other DDA codes
 
 Comparison of four different DDA codes, including ADDA 0.7a and [DDSCAT 6.1](http://www.astro.princeton.edu/~draine/DDSCAT.6.1.html), was performed by Penttila et al. [[1](#references)] for simulation of different wavelength-sized particles both in single orientation and averaged over all orientations. Here we present a brief summary and a few sample results from this paper. ADDA is faster than other codes by a factor of 2.3 to 16 and it is the least memory consuming code. Results of simulations of light scattering by a sphere in a fixed orientation are shown in the following figure. All scatterers considered in this section have volume-equivalent size parameter 5.1 and refractive index 1.313. SIRRI and ZDD denote codes by Simulintu Oy in Finland and Zubko and Shkuratov respectively. All codes result in almost identical relative error of _S_<sub>11</sub>(_θ_), as compared with the Mie theory, showing that the codes use the same formulation of DDA, except SIRRI that is slightly different.

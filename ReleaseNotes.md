@@ -2,6 +2,21 @@ Here most important changes are listed grouped by releases in reverse chronologi
 
 <!-- toc -->
 
+- [Ver. 1.2 - 08.06.13](#ver-12---080613)
+- [Ver. 1.1 - 05.06.12](#ver-11---050612)
+- [Ver. 1.0 - 10.09.10](#ver-10---100910)
+- [Ver. 0.79 - 29.05.09](#ver-079---290509)
+- [Ver. 0.78.2 - 11.04.08](#ver-0782---110408)
+- [Ver. 0.78 - 19.03.08](#ver-078---190308)
+- [Ver. 0.77 - 05.06.07](#ver-077---050607)
+- [Ver. 0.76 - 14.10.06](#ver-076---141006)
+- [Ver. 0.75 - 24.05.06](#ver-075---240506)
+- [Ver. 0.74.2 - 05.04.06](#ver-0742---050406)
+- [Ver. 0.74 - 29.03.06](#ver-074---290306)
+- [Ver. 0.73 - 02.03.06](#ver-073---020306)
+
+<!-- tocstop -->
+
 # Ver. 1.2 - 08.06.13
 
 * [Sparse mode](SparseMode) is now fully integrated into ADDA and significantly improved ([issue 98](../issues/98)). It is designed for very porous particles.

@@ -1,0 +1,17 @@
+#!/bin/bash
+# Updates/generates the table of contents in markdown (wiki) files
+# The first argument specifies the file(s) to process. If not given, all .md files in current folder are processed
+# Keeps the files with Windows EOLs if run from MSYS (since markdown-toc changes EOL in some lines)
+#
+# Uses markdown-toc module inside Node.js, assumes that the module is installed globally, which is done by
+# npm install -g markdown-toc
+# Installation of Node.js including npm is straightforward from https://nodejs.org/en/download/
+ 
+files=${1:-*.md}
+for f in $files; do
+  #echo $f
+  markdown-toc -i $f
+  if [ $OSTYPE == "msys" ]; then
+    unix2dos $f
+  fi
+done

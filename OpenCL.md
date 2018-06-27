@@ -2,6 +2,14 @@
 
 <!-- toc -->
 
+- [Setup of the environment](#setup-of-the-environment)
+  * [Recent GPU driver](#recent-gpu-driver)
+  * [Headers and libraries](#headers-and-libraries)
+  * [Include and library paths](#include-and-library-paths)
+- [Implementation](#implementation)
+
+<!-- tocstop -->
+
 # Setup of the environment
 
 ## Recent GPU driver
