@@ -1,3 +1,5 @@
 <img src='img/HPC_cup.jpg' align='right'>
-<ul><li>2010 - Laureate of Russian contest <a href='http://ru.intel.com/business/community/index.php?act=abouthpc2010'>"Impossible became possible: real applications for HPC"</a> (organized by Intel).<br>
-<blockquote><code>ADDA</code> was a central part of project "Simulation of interaction of electromagnetic waves with particles of arbitrary shape and internal structure", which received an <a href='http://www.rusnanoforum.ru/Document.aspx/Download/29255'>honorary mention</a> (ranking from 11 to 20 out of 82 participants) and a cup. (links are in Russian)
+
+* 2010 - Laureate of Russian contest ["Impossible became possible: real applications for HPC"](http://ru.intel.com/business/community/index.php?act=abouthpc2010) (organized by Intel).
+
+  > ADDA was a central part of project "Simulation of interaction of electromagnetic waves with particles of arbitrary shape and internal structure", which received an [honorary mention](http://www.rusnanoforum.ru/Document.aspx/Download/29255) (ranking from 11 to 20 out of 82 participants) and a cup. (links are in Russian)
