@@ -17,7 +17,7 @@ Development of ADDA is mostly performed in the framework of scientific projects.
     + [Axisymmetric](#axisymmetric)
     + [Bisphere](#bisphere)
     + [Capsule](#capsule)
-    + [Сhebyshev particle](#%D1%81hebyshev-particle)
+    + [Chebyshev particle](#chebyshev-particle)
     + [Coated spheres](#coated-spheres)
     + [Cylinder](#cylinder)
     + [Cube (box)](#cube-box)
@@ -101,7 +101,7 @@ K. Schmidt, M. A. Yurkin, and M. Kahnert, “A case study on the reciprocity in 
 
 D. V. Hahn, D. Limsui, R. I. Joseph, K. C. Baldwin, N. T. Boggs, A. K. Carr, C. C. Carter, T. S. Han, and M. E. Thomas, “Shape characteristics of biological spores,” [SPIE Proc. 6954, 69540W (2008)](http://doi.org/10.1117/12.777637).
 
-### Сhebyshev particle
+### Chebyshev particle
 
 K. Schmidt, M. A. Yurkin, and M. Kahnert, “A case study on the reciprocity in light scattering computations,” [Opt. Express 20, 23253–23274 (2012)](http://doi.org/10.1364/OE.20.023253).
 
