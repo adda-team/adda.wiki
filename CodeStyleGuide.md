@@ -6,6 +6,12 @@ This style description aims to help different parts of ADDA look similar. Most o
   * [File structure](#file-structure)
   * [Format](#format)
 - [Makefiles and other (shell) scripts](#makefiles-and-other-shell-scripts)
+- [Wiki pages (Markdown)](#wiki-pages-markdown)
+  * [Basics](#basics)
+  * [Advanced](#advanced)
+  * [Markdown usage in issues](#markdown-usage-in-issues)
+  * [Markdown files in the source tree](#markdown-files-in-the-source-tree)
+  * [Tools for Windows](#tools-for-windows)
 
 <!-- tocstop -->
 
@@ -97,3 +103,57 @@ Most of the above format settings are available as [configuration file](files/ec
     exit 1
   fi
   ```
+
+# Wiki pages (Markdown)
+
+## Basics
+
+* Follow the standard guides, e.g., [this](https://guides.github.com/features/mastering-markdown/) and [this](https://daringfireball.net/projects/markdown/syntax#backslash), and/or use visual editors.
+* Indentation is done with two spaces.
+* No manual line wrapping is used.
+* Inline-code format `` `...` `` is not used for code names, like ADDA and FFTW3 (since they look ugly at GitHub, especially when appear often). But this format is used for command lines (tools).
+* Any two paragraphs are separated by two lines except the elements in a list. However, the code block separators `` ``` `` can count as such blank line.
+* Other wiki pages are linked by relative links without the extension `.md`, such as `[Visible text](WikiName)`.
+* Similarly, relative links are used for issues and source files.
+  ```markdown
+  [issue 123](../issues/123)
+  [src/const.h](../blob/master/src/const.h)
+  ```
+* Note that this relative links do not show properly in the preview (when editing wikis online). The latter would add `/wiki` in the middle that would disapper after the edit is finalized.
+* New wiki page should also be specified in a proper section of the [sidebar](_Sidebar).
+* Publications in the text or in the reference lists are formatted using the same format, see ,e.g., [Publications](Publications).
+
+## Advanced
+
+* If the page is longer than one screen and contains headings, it typically contains a table of contents (TOC). Unfortunately, Markdown does not support automatic TOC generation. However, we provide a special script [update-toc](update-toc) for that (read carefully the comments inside). Use it both for adding new pages and for editing existing one (if the headings are added or modified).
+* Bulk editing of wiki pages is best done locally after cloning the separate Git repository `adda.wiki.git` (see below the sidebar). This way you will also have direct access to the script [update-toc](update-toc).
+* Git is also needed to add auxiliary files (referred to from the wiki pages). For that use existing directory structure, i.e. put images into `img/` and other files into `files/`.
+* For the [sidebar](_Sidebar) (only) the focus is strictly on the final look (to fit a lot of information into a limited space), even at the expense of readability of the plain text. For instance, line breaks (trailing two spaces) are used extensively.
+
+## Markdown usage in issues
+
+* The guidelines are the same, but all those details are redundant for short descriptions/comments.
+* Relative links are used for references to other issues (with special syntax), wikis, and source files.
+  ```markdown
+  #123
+  [wiki page](../wiki/WikiName)
+  [src/const.h](../blob/master/src/const.h)
+  ```
+
+## Markdown files in the source tree
+
+This is relevant for [README.md](../blob/master/README.md) in the repository root and other folders (i.e. not wikis). The same general guidelines apply except for links. _Relative_ links are used for other source files, but _absolute_ - for wikis and issues.
+```markdown
+[manual](doc/manual.pdf)
+[wiki page](https://github.com/adda-team/adda/wiki/WikiName)
+[issue 123](https://github.com/adda-team/adda/issues/123)
+```
+The reason for that is the wide use of forks and local clones in Git. Those copy only the source files and neither issues nor wikis. Thus, it is natural for all forked files to refer to the issues and wikis of the parent (upstream) repository. By contrast, wikis and issues are typically not forked/cloned, thus relative links from them will always point to the same locations in the main repository.
+
+## Tools for Windows
+
+Apart from editing wiki pages online at GitHub, there exist a wide variety of tools to do it efficiently offline. In the following one toolchain for Windows is described. It is especially handy for bulk editing, e.g., search-and-replace in all wikis.
+
+* Install [Notepad++](https://notepad-plus-plus.org/)
+* Install plugin [MarkdownViewerPlusPlus](https://github.com/nea/MarkdownViewerPlusPlus) to render Markdown files inside the editor.
+* Install [schema](https://github.com/Edditoria/markdown-plus-plus) for syntax highlighting. It is not perfect but still useful.
