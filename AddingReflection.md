@@ -11,7 +11,7 @@ All places in the code, where something should be added, are commented. These co
 * Main part of the code should be added to [interaction.c](../blob/master/src/interaction.c).
   * Add functions that actually perform the calculation of the reflection term, according to the new formulae. At the end you need to have two functions according to the declarations `ReflTerm_int` and `ReflTerm_real` in [interaction.h](../blob/master/src/interaction.h). There are two ways to proceed:
     * either (_recommended_) create one main function with the following declaration
-      ```
+      ```c
       static inline void ReflTerm_<name>(double qvec[static 3],doublecomplex result[static 6],const bool unitsGrid)
       ```
       which works for real input vector and accepts additional bool argument, specifying the units. After the function definition you specify `WRAPPERS_REFL(InterTerm_<name>)`, which automatically produces wrappers compatible with declarations in [interaction.h](../blob/master/src/interaction.h).
