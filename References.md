@@ -186,7 +186,7 @@ D’Agostino S., Pompa P.P., Chiuri R., Phaneuf R.J., Britti D.G., Rinaldi R., C
 
 ## pip
 
-Schuh R. Arbitrary particle shape modeling in DDSCAT and validation of simulation results, in _Proceedings of the DDA-Workshop_, T. Wriedt and A. G. Hoekstra, Eds., [pp. 22–24](http://diogenes.iwt.uni-bremen.de/vt/laser/papers/DDA-Workshop-final-proceedings.pdf) (2007).
+Schuh R. Arbitrary particle shape modeling in DDSCAT and validation of simulation results, in _Proceedings of the DDA-Workshop_, ed. Wriedt T. and Hoekstra A.G., [pp. 22–24](https://pdfs.semanticscholar.org/0db5/4bdd468a5daaa389e21485eacc5a481f8c8e.pdf) (2007).
 
 # General DDA theory
 

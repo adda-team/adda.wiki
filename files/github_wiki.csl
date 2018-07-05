@@ -10,7 +10,7 @@
     </author>
     <category citation-format="numeric"/>
     <category field="physics"/>
-    <updated>2018-06-29T20:22:16+00:00</updated>
+    <updated>2018-07-05T20:22:16+00:00</updated>
     <summary>Designed to create bibiliographic entries for wiki pages on GitHub. Based on my style for personal website, but with numbers in bibliography replaced by 1. (without increments), typeface formatting replaced with wiki symbols, and more elaborate DOI linking. The latter is the following: for journal papers the "J.Name 34, 13-45" is linked, for others only page range is linked or (if page range is not present) the title is linked.</summary>
     <rights>This work is licensed under a Creative Commons Attribution-Share Alike 3.0 Unported License http://creativecommons.org/licenses/by-sa/3.0/</rights>
   </info>
@@ -50,7 +50,7 @@
   <macro name="editor">
     <names variable="editor">
       <label form="short" suffix=" "/>
-      <name initialize-with="." delimiter=", " and="text"/>
+      <name sort-separator=" " initialize-with="." name-as-sort-order="all" delimiter=", " and="text"/>
     </names>
   </macro>
   <macro name="author">
