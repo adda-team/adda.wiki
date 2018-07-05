@@ -28,6 +28,7 @@ Development of ADDA is mostly performed in the framework of scientific projects.
   * [Calculated quantities](#calculated-quantities)
     + [Radiation forces](#radiation-forces)
     + [Internal fields](#internal-fields)
+    + [Near fields](#near-fields)
     + [Mueller matrix integrated over the azimuthal angle](#mueller-matrix-integrated-over-the-azimuthal-angle)
     + [Decay rate (emission) enhancement](#decay-rate-emission-enhancement)
   * [Comparisons](#comparisons)
@@ -47,152 +48,160 @@ Development of ADDA is mostly performed in the framework of scientific projects.
 
 # General description
 
-M. A. Yurkin and A. G. Hoekstra,“The discrete-dipole-approximation code ADDA: capabilities and known limitations,” [J. Quant. Spectrosc. Radiat. 112, 2234–2247 (2011)](http://doi.org/10.1016/j.jqsrt.2011.01.031).
+Yurkin M.A. and Hoekstra A.G. The discrete-dipole-approximation code ADDA: capabilities and known limitations, [_J. Quant. Spectrosc. Radiat. Transfer_ **112**, 2234–2247](http://doi.org/10.1016/j.jqsrt.2011.01.031) (2011).
 
 # Specific aspects
 
 ## OpenCL (GPU-accelerated) version
 
-M. Huntemann, G. Heygster, and G. Hong, “Discrete dipole approximation simulations on GPUs using OpenCL - Application on cloud ice particles,” [J. Comput. Sci. 2, 262–271 (2011)](http://doi.org/10.1016/j.jocs.2011.05.011).
+Huntemann M., Heygster G., and Hong G. Discrete dipole approximation simulations on GPUs using OpenCL – Application on cloud ice particles, [_J. Comput. Sci._ **2**, 262–271](http://doi.org/10.1016/j.jocs.2011.05.011) (2011).
 
 ## Sparse (non-FFT) mode
 
-J. Leinonen, D. Moisseev, and T. Nousiainen, “Linking snowflake microstructure to multi-frequency radar observations,” [J. Geophys. Res.: Atmos. 118, 3259–3270 (2013)](http://doi.org/10.1002/jgrd.50163).
+Leinonen J., Moisseev D., and Nousiainen T. Linking snowflake microstructure to multi-frequency radar observations, [_J. Geophys. Res.: Atmos._ **118**, 3259–3270](http://doi.org/10.1002/jgrd.50163) (2013).
 
 ## Different implemented DDA formulations
 
 ### Filtered coupled dipoles (FCD)
 
-* N. B. Piller and O. J. F. Martin, “Increasing the performance of the coupled-dipole approximation: A spectral approach,” [IEEE Trans. Antennas Propag. 46, 1126–1137 (1998)](http://doi.org/10.1109/8.718567).
-* M. A. Yurkin, M. Min, and A. G. Hoekstra, “Application of the discrete dipole approximation to very large refractive indices: Filtered coupled dipoles revived,” [Phys. Rev. E 82, 036703 (2010)](http://doi.org/10.1103/PhysRevE.82.036703).
+* Piller N.B. and Martin O.J.F. Increasing the performance of the coupled-dipole approximation: A spectral approach, [_IEEE Trans. Antennas Propag._ **46**, 1126–1137](http://doi.org/10.1109/8.718567) (1998).
+* Yurkin M.A., Min M., and Hoekstra A.G. Application of the discrete dipole approximation to very large refractive indices: Filtered coupled dipoles revived, [_Phys. Rev. E_ **82**, 036703](http://doi.org/10.1103/PhysRevE.82.036703) (2010).
 
 ### Integration of Green's tensor (IGT)
 
-* P. C. Chaumet, A. Sentenac, and A. Rahmani, “Coupled dipole method for scatterers with large permittivity,” [Phys. Rev. E 70, 036606 (2004)](http://doi.org/10.1103/PhysRevE.70.036606).
-* D. A. Smunev, P. C. Chaumet, and M. A. Yurkin, “Rectangular dipoles in the discrete dipole approximation,” [J. Quant. Spectrosc. Radiat. Transfer 156, 67–79 (2015)](http://doi.org/10.1016/j.jqsrt.2015.01.019).
+* Chaumet P.C., Sentenac A., and Rahmani A. Coupled dipole method for scatterers with large permittivity, [_Phys. Rev. E_ **70**, 036606](http://doi.org/10.1103/PhysRevE.70.036606) (2004).
+* Smunev D.A., Chaumet P.C., and Yurkin M.A. Rectangular dipoles in the discrete dipole approximation, [_J. Quant. Spectrosc. Radiat. Transfer_ **156**, 67–79](http://doi.org/10.1016/j.jqsrt.2015.01.019) (2015).
 
 ## Particles much larger than the wavelength
 
-M. A. Yurkin, V. P. Maltsev, and A. G. Hoekstra, “The discrete dipole approximation for simulation of light scattering by particles much larger than the wavelength,” [J. Quant. Spectrosc. Radiat. Transfer 106, 546–557 (2007)](http://doi.org/10.1016/j.jqsrt.2007.01.033).
+Yurkin M.A., Maltsev V.P., and Hoekstra A.G. The discrete dipole approximation for simulation of light scattering by particles much larger than the wavelength, [_J. Quant. Spectrosc. Radiat. Transfer_ **106**, 546–557](http://doi.org/10.1016/j.jqsrt.2007.01.033) (2007).
 
 ## Gold nanoparticles
 
-M. A. Yurkin, D. de Kanter, and A. G. Hoekstra, “Accuracy of the discrete dipole approximation for simulation of optical properties of gold nanoparticles,” [J. Nanophoton. 4, 041585 (2010)](http://doi.org/10.1117/1.3335329).
+Yurkin M.A., de Kanter D., and Hoekstra A.G. Accuracy of the discrete dipole approximation for simulation of optical properties of gold nanoparticles, [_J. Nanophoton._ **4**, 041585](http://doi.org/10.1117/1.3335329) (2010).
 
 ## Surface mode
 
-M. A. Yurkin and M. Huntemann, “Rigorous and fast discrete dipole approximation for particles near a plane interface,” [J. Phys. Chem. C 119, 29088–29094 (2015)](http://doi.org/10.1021/acs.jpcc.5b09271).
+Yurkin M.A. and Huntemann M. Rigorous and fast discrete dipole approximation for particles near a plane interface, [_J. Phys. Chem. C_ **119**, 29088–29094](http://doi.org/10.1021/acs.jpcc.5b09271) (2015).
 
 ## Rectangular dipoles
 
-D. A. Smunev, P. C. Chaumet, and M. A. Yurkin, “Rectangular dipoles in the discrete dipole approximation,” [J. Quant. Spectrosc. Radiat. Transfer 156, 67–79 (2015)](http://doi.org/10.1016/j.jqsrt.2015.01.019).
+Smunev D.A., Chaumet P.C., and Yurkin M.A. Rectangular dipoles in the discrete dipole approximation, [_J. Quant. Spectrosc. Radiat. Transfer_ **156**, 67–79](http://doi.org/10.1016/j.jqsrt.2015.01.019) (2015).
 
 ## Shapes
 
 ### Axisymmetric
 
-K. V. Gilev, E. Eremina, M. A. Yurkin, and V. P. Maltsev, “Comparison of the discrete dipole approximation and the discrete source method for simulation of light scattering by red blood cells,” [Opt. Express 18, 5681–5690 (2010)](http://doi.org/10.1364/OE.18.005681).
+Gilev K.V., Eremina E., Yurkin M.A., and Maltsev V.P. Comparison of the discrete dipole approximation and the discrete source method for simulation of light scattering by red blood cells, [_Opt. Express_ **18**, 5681–5690](http://doi.org/10.1364/OE.18.005681) (2010).
 
 ### Bisphere
 
-K. Schmidt, M. A. Yurkin, and M. Kahnert, “A case study on the reciprocity in light scattering computations,” [Opt. Express 20, 23253–23274 (2012)](http://doi.org/10.1364/OE.20.023253).
+Schmidt K., Yurkin M.A., and Kahnert M. A case study on the reciprocity in light scattering computations, [_Opt. Express_ **20**, 23253–23274](http://doi.org/10.1364/OE.20.023253) (2012).
 
 ### Capsule
 
-D. V. Hahn, D. Limsui, R. I. Joseph, K. C. Baldwin, N. T. Boggs, A. K. Carr, C. C. Carter, T. S. Han, and M. E. Thomas, “Shape characteristics of biological spores,” [SPIE Proc. 6954, 69540W (2008)](http://doi.org/10.1117/12.777637).
+Hahn D.V., Limsui D., Joseph R.I., Baldwin K.C., Boggs N.T., Carr A.K., Carter C.C., Han T.S., and Thomas M.E. Shape characteristics of biological spores, [_SPIE Proceedings_ **6954**, 69540W](http://doi.org/10.1117/12.777637).
 
 ### Chebyshev particle
 
-K. Schmidt, M. A. Yurkin, and M. Kahnert, “A case study on the reciprocity in light scattering computations,” [Opt. Express 20, 23253–23274 (2012)](http://doi.org/10.1364/OE.20.023253).
+Schmidt K., Yurkin M.A., and Kahnert M. A case study on the reciprocity in light scattering computations, [_Opt. Express_ **20**, 23253–23274](http://doi.org/10.1364/OE.20.023253) (2012).
 
 ### Coated spheres
 
-J. Tyynelä, T. Nousiainen, S. Göke, and K. Muinonen, “Modeling C-band single scattering properties of hydrometeors using discrete-dipole approximation and T-matrix method,” [J. Quant. Spectrosc. Radiat. Transfer 110, 1654–1664 (2009)](http://doi.org/10.1016/j.jqsrt.2009.02.020).
+Tyynelä J., Nousiainen T., Göke S., and Muinonen K. Modeling C-band single scattering properties of hydrometeors using discrete-dipole approximation and T-matrix method, [_J. Quant. Spectrosc. Radiat. Transfer_ **110**, 1654–1664](http://doi.org/10.1016/j.jqsrt.2009.02.020) (2009).
 
 ### Cylinder
 
-* K. Schmidt, M. A. Yurkin, and M. Kahnert, “A case study on the reciprocity in light scattering computations,” [Opt. Express 20, 23253–23274 (2012)](http://doi.org/10.1364/OE.20.023253).
-* L. Bi, P. Yang, and G. W. Kattawar, “Edge-effect contribution to the extinction of light by dielectric disks and cylindrical particles,” [Appl. Opt. 49, 4641–4646 (2010)](http://doi.org/10.1364/AO.49.004641).
+* Schmidt K., Yurkin M.A., and Kahnert M. A case study on the reciprocity in light scattering computations, [_Opt. Express_ **20**, 23253–23274](http://doi.org/10.1364/OE.20.023253) (2012).
+* Bi L., Yang P., and Kattawar G.W. Edge-effect contribution to the extinction of light by dielectric disks and cylindrical particles, [_Appl. Opt._ **49**, 4641–4646](http://doi.org/10.1364/AO.49.004641) (2010).
 
 ### Cube (box)
 
-M. A. Yurkin and M. Kahnert, “Light scattering by a cube: accuracy limits of the discrete dipole approximation and the T-matrix method,” [J. Quant. Spectrosc. Radiat. Transfer 123, 176–183 (2013)](http://doi.org/10.1016/j.jqsrt.2012.10.001).
+Yurkin M.A. and Kahnert M. Light scattering by a cube: accuracy limits of the discrete dipole approximation and the T-matrix method, [_J. Quant. Spectrosc. Radiat. Transfer_ **123**, 176–183](http://doi.org/10.1016/j.jqsrt.2012.10.001) (2013).
 
 ### Egg
 
-D. V. Hahn, D. Limsui, R. I. Joseph, K. C. Baldwin, N. T. Boggs, A. K. Carr, C. C. Carter, T. S. Han, and M. E. Thomas, “Shape characteristics of biological spores,” [SPIE Proc. 6954, 69540W (2008)](http://doi.org/10.1117/12.777637).
+Hahn D.V., Limsui D., Joseph R.I., Baldwin K.C., Boggs N.T., Carr A.K., Carter C.C., Han T.S., and Thomas M.E. Shape characteristics of biological spores, [_SPIE Proceedings_ **6954**, 69540W](http://doi.org/10.1117/12.777637).
 
 ### Ellipsoid
 
-L. Bi, P. Yang, G. W. Kattawar, and R. Kahn, “Single-scattering properties of triaxial ellipsoidal particles for a size parameter range from the Rayleigh to geometric-optics regimes,” [Appl. Opt. 48, 114–126 (2009)](http://doi.org/10.1364/AO.48.000114).
+Bi L., Yang P., Kattawar G.W., and Kahn R. Single-scattering properties of triaxial ellipsoidal particles for a size parameter range from the Rayleigh to geometric-optics regimes, [_Appl. Opt._ **48**, 114–126](http://doi.org/10.1364/AO.48.000114) (2009).
 
 ### Red blood cell (RBC)
 
-M. A. Yurkin, “Discrete dipole simulations of light scattering by blood cells,” [PhD thesis, University of Amsterdam (2007)](http://www.science.uva.nl/research/scs/papers/archive/Yurkin2007c.pdf).
+Yurkin M.A. [_Discrete dipole simulations of light scattering by blood cells_](http://www.science.uva.nl/research/scs/papers/archive/Yurkin2007c.pdf), PhD thesis, University of Amsterdam (2007).
 
 ### Granule generator
 
-M. A. Yurkin, K. A. Semyanov, V. P. Maltsev, and A. G. Hoekstra, “Discrimination of granulocyte subtypes from light scattering: theoretical analysis using a granulated sphere model,” [Opt. Express 15, 16561–16580 (2007)](http://doi.org/10.1364/OE.15.016561).
+Yurkin M.A., Semyanov K.A., Maltsev V.P., and Hoekstra A.G. Discrimination of granulocyte subtypes from light scattering: theoretical analysis using a granulated sphere model, [_Opt. Express_ **15**, 16561–16580](http://doi.org/10.1364/OE.15.016561) (2007).
 
 ## Calculated quantities
 
 ### Radiation forces
 
-A. G. Hoekstra, M. Frijlink, L. B. F. M. Waters, and P. M. A. Sloot, “Radiation forces in the discrete-dipole approximation,” [J. Opt. Soc. Am. A 18, 1944–1953 (2001)](http://doi.org/10.1364/JOSAA.18.001944).
+Hoekstra A.G., Frijlink M., Waters L.B.F.M., and Sloot P.M.A. Radiation forces in the discrete-dipole approximation, [_J. Opt. Soc. Am. A_ **18**, 1944–1953](http://doi.org/10.1364/JOSAA.18.001944) (2001).
 
 ### Internal fields
 
-A. G. Hoekstra, J. Rahola, and P. M. A. Sloot, “Accuracy of internal fields in volume integral equation simulations of light scattering,” [Appl. Opt. 37, 8482–8497 (1998)](http://doi.org/10.1364/AO.37.008482).
+Hoekstra A.G., Rahola J., and Sloot P.M.A. Accuracy of internal fields in volume integral equation simulations of light scattering, [_Appl. Opt._ **37**, 8482–8497](http://doi.org/10.1364/AO.37.008482) (1998).
+
+### Near fields
+
+If you use [near\_field](../blob/master/misc/near_field) package see [corresponding section](#near_field) below. Alternatively, the workaround with box filled with dummy dipoles is described in
+
+Yurkin M.A. and Huntemann M. Rigorous and fast discrete dipole approximation for particles near a plane interface, [_J. Phys. Chem. C_ **119**, 29088–29094](http://doi.org/10.1021/acs.jpcc.5b09271) (2015).
 
 ### Mueller matrix integrated over the azimuthal angle
 
-M. A. Yurkin, “Symmetry relations for the Mueller scattering matrix integrated over the azimuthal angle,” [J. Quant. Spectrosc. Radiat. Transfer 131, 82–87 (2013)](http://doi.org/10.1016/j.jqsrt.2012.11.023).
+Yurkin M.A. Symmetry relations for the Mueller scattering matrix integrated over the azimuthal angle, [_J. Quant. Spectrosc. Radiat. Transfer_ **131**, 82–87](http://doi.org/10.1016/j.jqsrt.2012.11.023) (2013).
 
 ### Decay rate (emission) enhancement
 
-S. D’Agostino, F. D. Sala, and L. C. Andreani, “Dipole decay rates engineering via silver nanocones,” [Plasmonics 8, 1079–1086 (2013)](http://doi.org/10.1007/s11468-013-9512-3).
+D’Agostino S., Della Sala F., and Andreani L.C. Dipole decay rates engineering via silver nanocones, [_Plasmonics_ **8**, 1079–1086](http://doi.org/10.1007/s11468-013-9512-3) (2013).
 
 ## Comparisons
 
 ### with other DDA codes
 
-A. Penttila, E. Zubko, K. Lumme, K. Muinonen, M. A. Yurkin, B. T. Draine, J. Rahola, A. G. Hoekstra, and Y. Shkuratov, “Comparison between discrete dipole implementations and exact techniques,” [J. Quant. Spectrosc. Radiat. Transfer 106, 417–436 (2007)](http://doi.org/10.1016/j.jqsrt.2007.01.026).
+Penttila A., Zubko E., Lumme K., Muinonen K., Yurkin M.A., Draine B.T., Rahola J., Hoekstra A.G., and Shkuratov Y. Comparison between discrete dipole implementations and exact techniques, [_J. Quant. Spectrosc. Radiat. Transfer_ **106**, 417–436](http://doi.org/10.1016/j.jqsrt.2007.01.026) (2007).
 
 ### with other light-scattering methods
 
-* M. A. Yurkin, A. G. Hoekstra, R. S. Brock, and J. Q. Lu, “Systematic comparison of the discrete dipole approximation and the finite difference time domain method for large dielectric scatterers,” [Opt. Express 15, 17902–17911 (2007)](http://doi.org/10.1364/OE.15.017902).
-* K. V. Gilev, E. Eremina, M. A. Yurkin, and V. P. Maltsev, “Comparison of the discrete dipole approximation and the discrete source method for simulation of light scattering by red blood cells,” [Opt. Express 18, 5681–5690 (2010)](http://doi.org/10.1364/OE.18.005681).
-* C. Liu, L. Bi, R. L. Panetta, P. Yang, and M. A. Yurkin, “Comparison between the pseudo-spectral time domain method and the discrete dipole approximation for light scattering simulations,” [Opt. Express 20, 16763–16776 (2012)](http://doi.org/10.1364/OE.20.016763).
-* M. A. Yurkin and M. Kahnert, “Light scattering by a cube: accuracy limits of the discrete dipole approximation and the T-matrix method,” [J. Quant. Spectrosc. Radiat. Transfer 123, 176–183 (2013)](http://doi.org/10.1016/j.jqsrt.2012.10.001).
+* Yurkin M.A., Hoekstra A.G., Brock R.S., and Lu J.Q. Systematic comparison of the discrete dipole approximation and the finite difference time domain method for large dielectric scatterers, [_Opt. Express_ **15**, 17902–17911](http://doi.org/10.1364/OE.15.017902) (2007).
+* Gilev K.V., Eremina E., Yurkin M.A., and Maltsev V.P. Comparison of the discrete dipole approximation and the discrete source method for simulation of light scattering by red blood cells, [_Opt. Express_ **18**, 5681–5690](http://doi.org/10.1364/OE.18.005681) (2010).
+* Liu C., Bi L., Panetta R.L., Yang P., and Yurkin M.A. Comparison between the pseudo-spectral time domain method and the discrete dipole approximation for light scattering simulations, [_Opt. Express_ **20**, 16763–16776](http://doi.org/10.1364/OE.20.016763) (2012).
+* Yurkin M.A. and Kahnert M. Light scattering by a cube: accuracy limits of the discrete dipole approximation and the T-matrix method, [_J. Quant. Spectrosc. Radiat. Transfer_ **123**, 176–183](http://doi.org/10.1016/j.jqsrt.2012.10.001) (2013).
+* Podowitz D.I., Liu C., Yang P., and Yurkin M.A. Comparison of the pseudo-spectral time domain method and the discrete dipole approximation for light scattering by ice spheres, [_J. Quant. Spectrosc. Radiat. Transfer_ **146**, 402–409](http://doi.org/10.1016/j.jqsrt.2014.02.032) (2014)
+* Räbinä J., Mönkölä S., Rossi T., Penttilä A., and Muinonen K. Comparison of discrete exterior calculus and discrete-dipole approximation for electromagnetic scattering, [_J. Quant. Spectrosc. Radiat. Transfer_ **146**, 417–423](http://doi.org/10.1016/j.jqsrt.2014.02.011) (2014).
 
 # Additional packages
 
 ## hyperfun
 
-J. Gasteiger, M. Wiegner, S. Groß, V. Freudenthaler, C. Toledano, M. Tesche, and K. Kandler, “Modelling lidar-relevant optical properties of complex mineral dust aerosols,” [Tellus B 63, 725–741 (2011)](http://doi.org/10.1111/j.1600-0889.2011.00559.x).
+Gasteiger J., Wiegner M., Groß S., Freudenthaler V., Toledano C., Tesche M., and Kandler K. Modelling lidar-relevant optical properties of complex mineral dust aerosols, [_Tellus B_ **63**, 725–741](http://doi.org/10.1111/j.1600-0889.2011.00559.x) (2011).
 
 ## near\_field
 
-S. D'Agostino, P. P. Pompa, R. Chiuri, R. J. Phaneuf, D. G. Britti, R. Rinaldi, R. Cingolani, and F. Della Sala, “Enhanced fluorescence by metal nanospheres on metal substrates,” [Opt. Lett. 34, 2381–2383 (2009)](http://doi.org/10.1364/OL.34.002381).
+D’Agostino S., Pompa P.P., Chiuri R., Phaneuf R.J., Britti D.G., Rinaldi R., Cingolani R., and Della Sala F. Enhanced fluorescence by metal nanospheres on metal substrates, [_Opt. Lett._ **34**, 2381–2383](http://doi.org/10.1364/OL.34.002381) (2009).
 
 ## pip
 
-R. Schuh, “Arbitrary particle shape modeling in DDSCAT and validation of simulation results,” in [Proceedings of the DDA-Workshop](http://diogenes.iwt.uni-bremen.de/vt/laser/papers/DDA-Workshop-final-proceedings.pdf), T. Wriedt and A. G. Hoekstra, Eds., pp. 22–24, Bremen, Germany (2007).
+Schuh R. Arbitrary particle shape modeling in DDSCAT and validation of simulation results, in _Proceedings of the DDA-Workshop_, T. Wriedt and A. G. Hoekstra, Eds., [pp. 22–24](http://diogenes.iwt.uni-bremen.de/vt/laser/papers/DDA-Workshop-final-proceedings.pdf) (2007).
 
 # General DDA theory
 
 ## Review of the DDA theory
 
-M. A. Yurkin and A. G. Hoekstra, “The discrete dipole approximation: an overview and recent developments,” [J. Quant. Spectrosc. Radiat. Transfer 106, 558–589 (2007)](http://doi.org/10.1016/j.jqsrt.2007.01.034).
+Yurkin M.A. and Hoekstra A.G. The discrete dipole approximation: an overview and recent developments, [_J. Quant. Spectrosc. Radiat. Transfer_ **106**, 558–589](http://doi.org/10.1016/j.jqsrt.2007.01.034) (2007).
 
 ## Convergence of the DDA
 
-M. A. Yurkin, V. P. Maltsev, and A. G. Hoekstra, “Convergence of the discrete dipole approximation. I. Theoretical analysis,” [J. Opt. Soc. Am. A 23, 2578–2591 (2006)](http://doi.org/10.1364/JOSAA.23.002578).
+Yurkin M.A., Maltsev V.P., and Hoekstra A.G. Convergence of the discrete dipole approximation. I. Theoretical analysis, [_J. Opt. Soc. Am. A_ **23**, 2578–2591](http://doi.org/10.1364/JOSAA.23.002578) (2006).
 
 ## Extrapolation technique
 
-M. A. Yurkin, V. P. Maltsev, and A. G. Hoekstra, “Convergence of the discrete dipole approximation. II. An extrapolation technique to increase the accuracy,” [J. Opt. Soc. Am. A 23, 2592–2601 (2006)](http://doi.org/10.1364/JOSAA.23.002592).
+Yurkin M.A., Maltsev V.P., and Hoekstra A.G. Convergence of the discrete dipole approximation. II. An extrapolation technique to increase the accuracy, [_J. Opt. Soc. Am. A_ **23**, 2592–2601](http://doi.org/10.1364/JOSAA.23.002592) (2006).
 
 ## Symmetry tests for the DDA results
 
-K. Schmidt, M. A. Yurkin, and M. Kahnert, “A case study on the reciprocity in light scattering computations,” [Opt. Express 20, 23253–23274 (2012)](http://doi.org/10.1364/OE.20.023253).
+Schmidt K., Yurkin M.A., and Kahnert M. A case study on the reciprocity in light scattering computations, [_Opt. Express_ **20**, 23253–23274](http://doi.org/10.1364/OE.20.023253) (2012).

@@ -63,7 +63,7 @@ The structure of the `main` function is rather complicated but can be divided in
 ![MatVec](https://raw.githubusercontent.com/wiki/adda-team/adda/img/matvec.svg?sanitize=true)
 
 `MatVec` contains two independent execution routes: for FFT and sparse versions. FFT route consists of forward 3D FFT of input vector (denoted by argument -1), element-wise product of the vector with the Fourier-transform of the interaction matrix (see `initDmatrix` above), and backward 3D FFT (denoted by argument +1). These FFTs are decomposed into 1D FFTs (see
-[FFT routines](#fft-routines)) with appropriate transpose operations. See ([Huntemann 2011](http://doi.org/10.1016/j.jocs.2011.05.011)) for more detailed description of this algorithm. MPI mode requires additional all-to-all communications (`BlockTranspose`).
+[FFT routines](#fft-routines)) with appropriate transpose operations. See ([Huntemann et al. 2011](http://doi.org/10.1016/j.jocs.2011.05.011)) for more detailed description of this algorithm. MPI mode requires additional all-to-all communications (`BlockTranspose`).
 
 In sparse mode, `MatVec` consists in direct calculation of matrix-vector product (`AijProd`) with the elements of the interaction matrix being computed on the go. In MPI mode preliminary collection of the argument vector is performed (`AllGather`).
 

@@ -121,7 +121,7 @@ Most of the above format settings are available as [configuration file](files/ec
   ```
 * Note that this relative links do not show properly in the preview (when editing wikis online). The latter would add `/wiki` in the middle that would disapper after the edit is finalized.
 * New wiki page should also be specified in a proper section of the [sidebar](_Sidebar).
-* Publications in the text or in the reference lists are formatted using the same format, see ,e.g., [Publications](Publications).
+* Publications in the text or in the reference lists are formatted using the same format, see ,e.g., [Publications](Publications) and [Comparison with other codes](ComparisonOtherCodes). We also provide [citation style](files/github_wiki.csl) in open format [CSL](https://citationstyles.org/).
 
 ## Advanced
 

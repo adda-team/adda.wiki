@@ -44,6 +44,6 @@ If you obtain headers and libraries in a package (on Unix), the latter should al
 # Implementation
 
 In general the whole matrix-vector multiplication is done on the GPU.
-For details and benchmarks see [J. Comput. Sci. 2, 262-271 (2011)](http://doi.org/10.1016/j.jocs.2011.05.011). Currently, ADDA on high-end gaming GPUs outperform that on high-end processors at least several times (sometimes by a factor of 10 or more). And this factor is significantly limited by relatively slow double-precision computations on current gaming GPUs and very modest performance of OpenCL FFT routines (compared to sophisticated FFTW3). Recently, we switched (in the default mode) to [clAmdFft](InstallingclAmdFft), which further increased speed a few times.
+For details and benchmarks see ([Huntemann et al. 2011](http://doi.org/10.1016/j.jocs.2011.05.011)). Currently, ADDA on high-end gaming GPUs outperform that on high-end processors at least several times (sometimes by a factor of 10 or more). And this factor is significantly limited by relatively slow double-precision computations on current gaming GPUs and very modest performance of OpenCL FFT routines (compared to sophisticated FFTW3). Recently, we switched (in the default mode) to [clAmdFft](InstallingclAmdFft), which further increased speed a few times.
 
 Although OpenCL version of ADDA is fully operational, there are a number of [limitations](../labels/OpenCL). In particular, the maximum problem size is limited by the available GPU memory, more specifically, by its part available to ADDA.
