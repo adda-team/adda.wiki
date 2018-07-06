@@ -1,4 +1,4 @@
-Here most important changes are listed grouped by releases in reverse chronological order. Full history with all hardly significant details can be found in [doc/history](../blob/master/doc/history). Very early history starting from 1990 is [documented separately](EarlyHistory). Packages of versions starting from 0.73 are available in [Downloads](Downloads), while earlier versions can be extracted from the [Releases](../releases).
+Here most important changes are listed grouped by releases in reverse chronological order. Full history with all hardly significant details can be found in [doc/history](../blob/master/doc/history). Very early history starting from 1990 is [documented separately](EarlyHistory). Packages of versions starting from 0.73 are available in [Downloads](Downloads), while earlier versions can be extracted from the [tags](../tags?after=v0.73).
 
 <!-- toc -->
 
