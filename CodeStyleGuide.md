@@ -10,7 +10,8 @@ This style description aims to help different parts of ADDA look similar. Most o
   * [Basics](#basics)
   * [Advanced](#advanced)
   * [Markdown usage in issues](#markdown-usage-in-issues)
-  * [Markdown files in the source tree](#markdown-files-in-the-source-tree)
+  * [Markdown usage in release notes](#markdown-usage-in-release-notes)
+  * [Markdown files in the main repository](#markdown-files-in-the-main-repository)
   * [Tools for Windows](#tools-for-windows)
 
 <!-- tocstop -->
@@ -114,9 +115,10 @@ Most of the above format settings are available as [configuration file](files/ec
 * Inline-code format `` `...` `` is not used for code names, like ADDA and FFTW3 (since they look ugly at GitHub, especially when appear often). But this format is used for command lines (tools).
 * Any two paragraphs are separated by two lines except the elements in a list. However, the code block separators `` ``` `` can count as such blank line.
 * Other wiki pages are linked by relative links without the extension `.md`, such as `[Visible text](WikiName)`.
-* Similarly, relative links are used for issues, source files, and releases.
+* Similarly, relative links are used for issues, commits (truncate hash to 7 symbols), source files, and releases.
   ```markdown
   [#123](../issues/123)
+  [8fbc055](../commit/8fbc055)
   [src/const.h](../blob/master/src/const.h)
   [ADDA v1.2](../releases/tag/v1.2)
   ```
@@ -133,9 +135,10 @@ Most of the above format settings are available as [configuration file](files/ec
 
 ## Markdown usage in issues
 
-The guidelines are the same, but all those details are redundant for short descriptions/comments. The following relative links are used for references to other issues (with special syntax), wikis, source files, and releases.
+The guidelines are the same, but all those details are redundant for short descriptions/comments. Issues and commits are _auto-linked_, while the relative links are used for wikis, source files, and releases.
 ```markdown
 #123
+8fbc055
 [wiki page](../wiki/WikiName)
 [src/const.h](../blob/master/src/const.h)
 [ADDA v1.2](../releases/tag/v1.2)
@@ -146,21 +149,23 @@ The guidelines are the same, but all those details are redundant for short descr
 This is relevant for release notes, found at GitHub-powered [releases](../releases). The guidelines are the same as for issues, but _one extra_ `../` is used in relative links to wikis, source files, and other releases.
 ```markdown
 #123
+8fbc055
 [wiki page](../../wiki/WikiName)
 [src/const.h](../../blob/master/src/const.h)
 [ADDA 1.2](../../releases/tag/v1.2)
 ```
 
-## Markdown files in the source tree
+## Markdown files in the main repository
 
-This is relevant for [README.md](../blob/master/README.md) in the repository root and other folders (i.e. not wikis). The same general guidelines apply except for links. _Relative_ links are used for other source files, but _absolute_ - for wikis, issues, and releases.
+This is relevant for [README.md](../blob/master/README.md) in the repository root and other folders (i.e. not wikis). The same general guidelines apply except for links. _Relative_ links are used for other source files, but _absolute_ - for issues, commits, wikis, and releases.
 ```markdown
 [manual](doc/manual.pdf)
-[wiki page](https://github.com/adda-team/adda/wiki/WikiName)
 [#123](https://github.com/adda-team/adda/issues/123)
+[8fbc055](../commit/8fbc055)
+[wiki page](https://github.com/adda-team/adda/wiki/WikiName)
 [ADDA 1.2](https://github.com/adda-team/releases/tag/v1.2)
 ```
-The reason for that is the wide use of forks and local clones in Git. Those copy only the source files and neither issues nor wikis (tags are also copied, but not release notes). Thus, it is natural for all forked files to refer to the issues and wikis of the parent (upstream) repository. By contrast, wikis, issues, and release notes are typically not forked/cloned, thus relative links from them will always point to the same locations in the main repository.
+The reason for that is the wide use of forks and local clones in Git. Those copy only the source files and neither issues nor wikis (tags are also copied, but not release notes). Thus, it is natural for all forked files to refer to the issues, wikis, and releases of the parent (upstream) repository. Commits are, in principle, forked, but absolute links will help for local clones. By contrast, wikis, issues, and release notes are typically not forked/cloned, thus relative links from them will always point to the same locations in the main repository.
 
 ## Tools for Windows
 
