@@ -1,4 +1,4 @@
-This style description aims to help different parts of ADDA look similar. Most of the below "rules" are just conventions, each being one of several equivalent options. Still, adhering to one of such options seems beneficial. This style is based on the current state of the code, which is a result of hard-to-track evolution. Moreover, it may change in the future. The style is rather short, so it is recommended to use existing files as examples. #210
+This style description aims to help different parts of ADDA look similar. Most of the below "rules" are just conventions, each being one of several equivalent options. Still, adhering to one of such options seems beneficial. This style is based on the current state of the code, which is a result of hard-to-track evolution. Moreover, it may change in the future. The style is rather short, so it is recommended to use existing files as examples.
 
 <!-- toc -->
 
@@ -133,7 +133,7 @@ Most of the above format settings are available as [configuration file](files/ec
 
 ## Markdown usage in issues
 
-The guidelines are the same, but all those details are redundant for short descriptions/comments. The following relative links are used for references to other issues (with special syntax), wikis, and source files.
+The guidelines are the same, but all those details are redundant for short descriptions/comments. The following relative links are used for references to other issues (with special syntax), wikis, source files, and releases.
 ```markdown
 #123
 [wiki page](../wiki/WikiName)
@@ -143,15 +143,14 @@ The guidelines are the same, but all those details are redundant for short descr
 
 ## Markdown usage in release notes
 
-This is relevant for release notes, found at GitHub-powered [releases](../releases). The guidelines are the same as for wikis, but _one extra_ `../` is used in relative links to everyting else.
+This is relevant for release notes, found at GitHub-powered [releases](../releases). The guidelines are the same as for issues, but _one extra_ `../` is used in relative links to wikis, source files, and other releases.
 ```markdown
-[#123](../../issues/123)
+#123
 [wiki page](../../wiki/WikiName)
 [src/const.h](../../blob/master/src/const.h)
 [ADDA 1.2](../../releases/tag/v1.2)
 ```
 
-  
 ## Markdown files in the source tree
 
 This is relevant for [README.md](../blob/master/README.md) in the repository root and other folders (i.e. not wikis). The same general guidelines apply except for links. _Relative_ links are used for other source files, but _absolute_ - for wikis, issues, and releases.
