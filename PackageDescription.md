@@ -1,4 +1,8 @@
-The following description is for latest stable version of the released packages, which can be found at [Downloads](Downloads). Alternatively, the most recent (potentially unstable) versions of the constituent files may be extracted directly from the [repository](../).
+**!!! The following description is based on the [version 1.2](../releases/tag/v1.2) and is not expected to be updated until the next release**
+
+***
+
+Alternatively, the most recent (potentially unstable) versions of the constituent files may be extracted directly from the [repository](../).
 
 <!-- toc -->
 

@@ -34,11 +34,11 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
 
 The following are works in progress with varying degree of completeness. Use them at your own risk and refer to corresponding developers for further information. Due to the nature of project-driven scientific software, some of them stay dormant for years, but we still hope to merge them into the `master` repository someday.
 
-* Simulations of electron-energy-loss spectroscopy (EELS) - [branch eels](../tree/eels), [issue 129](../issues/129).
+* Simulations of electron-energy-loss spectroscopy (EELS) - [branch eels](../tree/eels), [#129](../issues/129).
 * Improved (potentially) FCD formulation - [branch ifcd](../tree/ifcd) .
-* Rectangular dipoles - [branch rectangular_dipoles](../tree/rectangular_dipoles), [issue 196](../issues/196), currently developed at the [fork](https://github.com/dsmunev/adda). Merge expected during 2018.
+* Rectangular dipoles - [branch rectangular_dipoles](../tree/rectangular_dipoles), [#196](../issues/196), currently developed at the [fork](https://github.com/dsmunev/adda). Merge expected during 2018.
 * OpenCL acceleration for the Sparse mode - [branch sparse_ocl](../tree/sparse_ocl).
-* Weighted discretization - [branch wd](../tree/wd), [issue 12](../issues/12).
+* Weighted discretization - [branch wd](../tree/wd), [#12](../issues/12).
 * NetCDF support and front-end - described in [report](https://www.archer.ac.uk/community/eCSE/eCSE07-12/eCSE_Final_Report.pdf), partly reflected at the [fork](https://github.com/cirrusUH/adda).
 
 # Other related (DDA) codes

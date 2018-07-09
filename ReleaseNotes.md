@@ -19,19 +19,19 @@ Here most important changes are listed grouped by releases in reverse chronologi
 
 # Ver. 1.2 - 08.06.13
 
-* [Sparse mode](SparseMode) is now fully integrated into ADDA and significantly improved ([issue 98](../issues/98)). It is designed for very porous particles.
-* Linked to new OpenCL FFT library from AMD ([clAmdFft](InstallingclAmdFft)), it is now the default one in OpenCL mode ([issue 144](../issues/144)). Speed improvement is a few times depending on the GPU. But there are some limitations ([issue 157](../issues/157)).
-* New iterative solver `BCGS2` - an improved version of `BICGSTAB` ([issue 24](../issues/24)).
-* New command line option argument `-init_field read <filenameY> [<filenameX>]` to initialize an iterative solver by the field read from file ([issue 2](../issues/2)).
+* [Sparse mode](SparseMode) is now fully integrated into ADDA and significantly improved ([#98](../issues/98)). It is designed for very porous particles.
+* Linked to new OpenCL FFT library from AMD ([clAmdFft](InstallingclAmdFft)), it is now the default one in OpenCL mode ([#144](../issues/144)). Speed improvement is a few times depending on the GPU. But there are some limitations ([#157](../issues/157)).
+* New iterative solver `BCGS2` - an improved version of `BICGSTAB` ([#24](../issues/24)).
+* New command line option argument `-init_field read <filenameY> [<filenameX>]` to initialize an iterative solver by the field read from file ([#2](../issues/2)).
 * Behavior of WKB initial field was slightly improved. Before WKB result was assigned to **E**<sub>exc</sub>, now it is assigned to **E** (similar to the behavior of `-init_field read`).
-* Subversion revision number was added to the output of `-V` command line option ([issue 125](../issues/125)).
+* Subversion revision number was added to the output of `-V` command line option ([#125](../issues/125)).
 * Timing for generation of incident beam was added.
 * Memory usage during prognosis was slightly reduced.
 * Finally removed deprecated options `-Cpr_mat` and `-sg_format ddscat`.
 * Fixed inaccuracy in `input/scat_params.dat` ([r1159](../commit/a491d22)).
-* A few minor bugs were fixed ([issue 83](../issues/83), [issue 159](../issues/159), [issue 162](../issues/162)).
+* A few minor bugs were fixed ([#83](../issues/83), [#159](../issues/159), [#162](../issues/162)).
 * Several improvements of tests/2exec to accomodate OpenCL and sparse modes, as well as comparison of different FFT implementations ([r1192](../commit/62a90bc), [r1200](../commit/9cd261e), [r1203](../commit/db46515)).
-* Added wiki pages: SparseMode, InstallingclAmdFft, CodeDesign ([issue 75](../issues/75)), and CodeStyleGuide ([issue 74](../issues/74)).
+* Added wiki pages: SparseMode, InstallingclAmdFft, CodeDesign ([#75](../issues/75)), and CodeStyleGuide ([#74](../issues/74)).
 * Added new folder `devtools`. It contains a couple of text files, bash scripts for preparing files for release and other tasks.
 * Added [doxygen](http://www.doxygen.org) config file (`doc/doxy/Doxyfile`) for automatic generation of extensive docs and [GraphViz](http://www.graphviz.org/) files (`doc/gv/`) with schemes describing ADDA design (for `svg` files in CodeDesign).
 * Several improvements to `Makefile`:
@@ -41,46 +41,46 @@ Here most important changes are listed grouped by releases in reverse chronologi
 
 # Ver. 1.1 - 05.06.12
 
-* New [OpenCL-based](OpenCL) version of ADDA to effectively use GPUs for simulations ([issue 118](../issues/118)).
-* Calculation of radiation forces was largely improved, fixing several bugs. Now it is well-tested with only two remaining limitations ([issue 14](../issues/14), [issue 135](../issues/135)). Connected changes:
+* New [OpenCL-based](OpenCL) version of ADDA to effectively use GPUs for simulations ([#118](../issues/118)).
+* Calculation of radiation forces was largely improved, fixing several bugs. Now it is well-tested with only two remaining limitations ([#14](../issues/14), [#135](../issues/135)). Connected changes:
   * Output files `VisFrp-?.dat` were renamed into `RadForce-?`.
   * Command line option `-Cpr_mat` was renamed into `-Cpr`. The former was marked deprecated.
-* Three new `misc/` packages. In particular, it greatly simplifies using many common 3D shape formats together with ADDA ([issue 34](../issues/34)).
+* Three new `misc/` packages. In particular, it greatly simplifies using many common 3D shape formats together with ADDA ([#34](../issues/34)).
   * [hyperfun](../blob/master/misc/hyperfun/README), contributed by Josef Gasteiger.
   * [pip](../blob/master/misc/pip/README), contributed by Roman Schuh and Thomas Wriedt.
-  * [parse\_log](../blob/master/misc/parse_log/README) ([issue 82](../issues/82)).
-* Added support for `DDSCAT7` shape format, the previous one was labeled `DDSCAT6`. Command line option '`-sg_format ...`' was updated accordingly ([issue 105](../issues/105)).
+  * [parse\_log](../blob/master/misc/parse_log/README) ([#82](../issues/82)).
+* Added support for `DDSCAT7` shape format, the previous one was labeled `DDSCAT6`. Command line option '`-sg_format ...`' was updated accordingly ([#105](../issues/105)).
 * New predefined shapes: `chebyshev`, `plate`, and `prism`.
-* New command line option to read incident beam from file '`-beam read <filenameY> [<filenameX>]`' ([issue 2](../issues/2)).
-* New polarizability formulations: DGF and LAK ([issue 13](../issues/13)).
-* New formulation IGT\_SO, which is a much faster version of IGT. It applies to polarizability, interaction term, and scattering quantities ([issue 84](../issues/84)).
-* New iterative solvers: CSYM and QMR2 ([issue 24](../issues/24)).
-* New command line option to choose how to initialize the iterative solver: '`-init_field {auto|zero|inc|wkb}`'. First implementation of the WKB incident field is done ([issue 59](../issues/59)).
-* New command line option `-recalc_resid` to directly recalculate residual at the end of the iterative solver ([issue 25](../issues/25)).
-* Updated the default build platform to GCC 4 (tested with 4.5.2). Many connected changes, in particular [issue 122](../issues/122). Speed of Windows executables increased by about 10-20%.
-* ADDA executables for 64-bit Windows are now available ([issue 66](../issues/66)).
-* Windows executables for routines from `misc/` are now available, both 32- and 64-bit ([issue 104](../issues/104)).
-* Added automatic tests of ADDA executables to `/tests/2exec` ([issue 6](../issues/6)).
-* Minor bugs were fixed ([issue 123](../issues/123), [issue 124](../issues/124), [issue 128](../issues/128), [issue 136](../issues/136), [issue 139](../issues/139), [issue 146](../issues/146)).
+* New command line option to read incident beam from file '`-beam read <filenameY> [<filenameX>]`' ([#2](../issues/2)).
+* New polarizability formulations: DGF and LAK ([#13](../issues/13)).
+* New formulation IGT\_SO, which is a much faster version of IGT. It applies to polarizability, interaction term, and scattering quantities ([#84](../issues/84)).
+* New iterative solvers: CSYM and QMR2 ([#24](../issues/24)).
+* New command line option to choose how to initialize the iterative solver: '`-init_field {auto|zero|inc|wkb}`'. First implementation of the WKB incident field is done ([#59](../issues/59)).
+* New command line option `-recalc_resid` to directly recalculate residual at the end of the iterative solver ([#25](../issues/25)).
+* Updated the default build platform to GCC 4 (tested with 4.5.2). Many connected changes, in particular [#122](../issues/122). Speed of Windows executables increased by about 10-20%.
+* ADDA executables for 64-bit Windows are now available ([#66](../issues/66)).
+* Windows executables for routines from `misc/` are now available, both 32- and 64-bit ([#104](../issues/104)).
+* Added automatic tests of ADDA executables to `/tests/2exec` ([#6](../issues/6)).
+* Minor bugs were fixed ([#123](../issues/123), [#124](../issues/124), [#128](../issues/128), [#136](../issues/136), [#139](../issues/139), [#146](../issues/146)).
 * Minor bug in handling input shape filename was fixed ([r1141](../commit/ba928e6)).
-* Several wiki pages were added: AddingShapeFileFormat, [Awards](Awards), [InstallingMinGW](InstallingMinGW), InstructionCommitters, LargestSimulations, [OpenCL](OpenCL), [Publications](Publications), and [References](References) ([issue 117](../issues/117)).
+* Several wiki pages were added: AddingShapeFileFormat, [Awards](Awards), [InstallingMinGW](InstallingMinGW), InstructionCommitters, LargestSimulations, [OpenCL](OpenCL), [Publications](Publications), and [References](References) ([#117](../issues/117)).
 * Deprecated command line option `-prognose` was finally removed.
 * Automatic names for output directory were slightly changed ([r1106](../commit/e6996e2)).
-* Two new development branches (try them at your own risk): weighted discretization ([issue 12](../issues/12)) and sparse (non-FFT) DDA ([issue 98](../issues/98)).
+* Two new development branches (try them at your own risk): weighted discretization ([#12](../issues/12)) and sparse (non-FFT) DDA ([#98](../issues/98)).
 
 # Ver. 1.0 - 10.09.10
 
 * Fabio Della Sala and Stefania D'Agostino contributed code to calculate near-field with ADDA ([misc/near\_field](../blob/master/misc/near_field)). Now it is included in the main package.
-* "Integration of Green's tensor" formulation of the DDA was implemented based on the code contributed by Patrick Chaumet and Adel Rahmani (part of [issue 84](../issues/84)).
+* "Integration of Green's tensor" formulation of the DDA was implemented based on the code contributed by Patrick Chaumet and Adel Rahmani (part of [#84](../issues/84)).
 * New predefined shapes: `bisphere`, `bicoated`, and `biellipsoid`.
-* New command line option `-scat_matr {muel|ampl|both|none}` to specify which scattering matrix (amplitude and/or Mueller) need to be stored to file ([issue 7](../issues/7)).
-* Calculation of Green's tensor was accelerated by doing all 6 components at once ([issue 58](../issues/58)).
-* The code was refactored (see [current state](PackageDescription)). Makefiles were significantly improved (see [compilation instructions](CompilingADDA)). In particular, [issue 65](../issues/65) and [issue 81](../issues/81) were fixed.
+* New command line option `-scat_matr {muel|ampl|both|none}` to specify which scattering matrix (amplitude and/or Mueller) need to be stored to file ([#7](../issues/7)).
+* Calculation of Green's tensor was accelerated by doing all 6 components at once ([#58](../issues/58)).
+* The code was refactored (see [current state](PackageDescription)). Makefiles were significantly improved (see [compilation instructions](CompilingADDA)). In particular, [#65](../issues/65) and [#81](../issues/81) were fixed.
 * [Homepage at Google Code](http://code.google.com/p/a-dda/) was completely rewritten. Now it is is the main official page of ADDA.
 * Documentation was significantly reworked. Many sections of the [manual](../blob/master/doc/manual.pdf), not directly related to performing light scattering simulations were moved to wiki pages. A number of other [wiki pages](GettingStarted) were added. `doc/faq` was moved to a wiki page [FAQ](FAQ).
-* Several bugs in granule generator were fixed ([issue 108](../issues/108), [issue 109](../issues/109)).
+* Several bugs in granule generator were fixed ([#108](../issues/108), [#109](../issues/109)).
 * Fixed bug in calculation of radiative forces ([r972](../commit/17de61a)).
-* Minor bugs were fixed ([issue 93](../issues/93), [issue 96](../issues/96), [issue 97](../issues/97), [issue 107](../issues/107),  [issue 110](../issues/110)).
+* Minor bugs were fixed ([#93](../issues/93), [#96](../issues/96), [#97](../issues/97), [#107](../issues/107),  [#110](../issues/110)).
 
 # Ver. 0.79 - 29.05.09
 

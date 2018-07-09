@@ -1,4 +1,4 @@
-**!!! clAmdFft (used by ADDA v.1.3b4) is no more available for download. However, [the most recent source of ADDA](../) is already using its predecessor [clFFT](https://github.com/clMathLibraries/clFFT). Unfortunately, we have not yet completed the detailed procedure for its installation, but it should be similar to the one described below. See also [issue 204](../issues/204).**
+**!!! clAmdFft (used by ADDA v.1.3b4) is no more available for download. However, [the most recent source of ADDA](../) is already using its predecessor [clFFT](https://github.com/clMathLibraries/clFFT). Unfortunately, we have not yet completed the detailed procedure for its installation, but it should be similar to the one described below. See also [#204](../issues/204).**
 
 ---
 

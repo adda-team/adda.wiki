@@ -1,11 +1,11 @@
-Modern software tools, like [doxygen](http://www.doxygen.org), allow automatic generation of docs, call graphs, etc. from the source. Thus, we supply the corresponding config file - `doc/doxy/Doxyfile`. Executing `doxygen` in `doc/doxy/` should produce a folder `html` with a lot of files. The first file in alphabetical order in this folder (`_a_d_d_amain_8c.html`), will be the head file for docs. We also plan to extend this feature in the future ([issue 165](../issues/165)). `Doxyfile` is set to use `dot` from [GraphViz package](http://www.graphviz.org/) to produce beautiful call and include graphs. Thus, it is recommended to install GraphViz before running `doxygen`.
+Modern software tools, like [doxygen](http://www.doxygen.org), allow automatic generation of docs, call graphs, etc. from the source. Thus, we supply the corresponding config file - `doc/doxy/Doxyfile`. Executing `doxygen` in `doc/doxy/` should produce a folder `html` with a lot of files. The first file in alphabetical order in this folder (`_a_d_d_amain_8c.html`), will be the head file for docs. We also plan to extend this feature in the future ([#165](../issues/165)). `Doxyfile` is set to use `dot` from [GraphViz package](http://www.graphviz.org/) to produce beautiful call and include graphs. Thus, it is recommended to install GraphViz before running `doxygen`.
 
 The description is illustrated by schemes created with `dot`. Bold red lines denote the main execution flow corresponding to sequential execution of functions, while blue lines correspond to the call dependence (i.e. one function is called during the execution of another one). Dashed lines denote alternative routes and calls, e.g. those that are relevant only for MPI or OpenCL versions. Different functions are denoted by white boxes, grouped by source (or header) files. Gold box denote the main (enclosing) function for the corresponding block, while cyan box denote a function which is described extensively on another (usually next) scheme. The sources for these schemes are available as `.gv` files in `doc/gv`.
 
 
 ***
 
-**!!! The following code description is based on the [version 1.2](../releases/tag/rel_1.2) and is not expected to be updated until the next release**
+**!!! The following code description is based on the [version 1.2](../releases/tag/v1.2) and is not expected to be updated until the next release**
 
 ***
 

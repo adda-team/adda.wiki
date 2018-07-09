@@ -114,12 +114,13 @@ Most of the above format settings are available as [configuration file](files/ec
 * Inline-code format `` `...` `` is not used for code names, like ADDA and FFTW3 (since they look ugly at GitHub, especially when appear often). But this format is used for command lines (tools).
 * Any two paragraphs are separated by two lines except the elements in a list. However, the code block separators `` ``` `` can count as such blank line.
 * Other wiki pages are linked by relative links without the extension `.md`, such as `[Visible text](WikiName)`.
-* Similarly, relative links are used for issues and source files.
+* Similarly, relative links are used for issues, source files, and releases.
   ```markdown
-  [issue 123](../issues/123)
+  [#123](../issues/123)
   [src/const.h](../blob/master/src/const.h)
+  [ADDA v1.2](../releases/tag/v1.2)
   ```
-* Note that this relative links do not show properly in the preview (when editing wikis online). The latter would add `/wiki` in the middle that would disapper after the edit is finalized.
+* Note that these relative links do not appear properly in the preview (when editing wikis online). The latter would add `/wiki` in the middle that would disapper after the edit is finalized.
 * New wiki page should also be specified in a proper section of the [sidebar](_Sidebar).
 * Publications in the text or in the reference lists are formatted using the same format, see ,e.g., [Publications](Publications) and [Comparison with other codes](ComparisonOtherCodes). We also provide [citation style](files/github_wiki.csl) in open format [CSL](https://citationstyles.org/).
 
@@ -132,23 +133,35 @@ Most of the above format settings are available as [configuration file](files/ec
 
 ## Markdown usage in issues
 
-* The guidelines are the same, but all those details are redundant for short descriptions/comments.
-* Relative links are used for references to other issues (with special syntax), wikis, and source files.
-  ```markdown
-  #123
-  [wiki page](../wiki/WikiName)
-  [src/const.h](../blob/master/src/const.h)
-  ```
+The guidelines are the same, but all those details are redundant for short descriptions/comments. The following relative links are used for references to other issues (with special syntax), wikis, and source files.
+```markdown
+#123
+[wiki page](../wiki/WikiName)
+[src/const.h](../blob/master/src/const.h)
+[ADDA v1.2](../releases/tag/v1.2)
+```
 
+## Markdown usage in release notes
+
+This is relevant for release notes, found at GitHub-powered [releases](../releases). The guidelines are the same as for wikis, but _one extra_ `../` is used in relative links to everyting else.
+```markdown
+[#123](../../issues/123)
+[wiki page](../../wiki/WikiName)
+[src/const.h](../../blob/master/src/const.h)
+[ADDA 1.2](../../releases/tag/v1.2)
+```
+
+  
 ## Markdown files in the source tree
 
-This is relevant for [README.md](../blob/master/README.md) in the repository root and other folders (i.e. not wikis). The same general guidelines apply except for links. _Relative_ links are used for other source files, but _absolute_ - for wikis and issues.
+This is relevant for [README.md](../blob/master/README.md) in the repository root and other folders (i.e. not wikis). The same general guidelines apply except for links. _Relative_ links are used for other source files, but _absolute_ - for wikis, issues, and releases.
 ```markdown
 [manual](doc/manual.pdf)
 [wiki page](https://github.com/adda-team/adda/wiki/WikiName)
-[issue 123](https://github.com/adda-team/adda/issues/123)
+[#123](https://github.com/adda-team/adda/issues/123)
+[ADDA 1.2](https://github.com/adda-team/releases/tag/v1.2)
 ```
-The reason for that is the wide use of forks and local clones in Git. Those copy only the source files and neither issues nor wikis. Thus, it is natural for all forked files to refer to the issues and wikis of the parent (upstream) repository. By contrast, wikis and issues are typically not forked/cloned, thus relative links from them will always point to the same locations in the main repository.
+The reason for that is the wide use of forks and local clones in Git. Those copy only the source files and neither issues nor wikis (tags are also copied, but not release notes). Thus, it is natural for all forked files to refer to the issues and wikis of the parent (upstream) repository. By contrast, wikis, issues, and release notes are typically not forked/cloned, thus relative links from them will always point to the same locations in the main repository.
 
 ## Tools for Windows
 

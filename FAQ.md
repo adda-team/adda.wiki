@@ -83,11 +83,11 @@ It is defined as in Bohren & Huffman "Absorption and scattering of Light by Smal
 
 ## How to calculate near-field using ADDA?
 
-We are currently working to implement this feature in a convenient manner ([issue 10](../issues/10)). For now there are two possible workarounds:
+We are currently working to implement this feature in a convenient manner ([#10](../issues/10)). For now there are two possible workarounds:
 
 * (Recommended)  You may save dipole polarizations to file by ADDA and then use auxiliary package `misc/near_field` (see [description](../blob/master/misc/near_field/nearfield_manual.txt)).
 * Or you may extend the computational box with "dummy" dipoles located at points where you wish to calculate near-field. Saving the internal fields by ADDA will then produce the desired result, but at expense of extra computational time. Please see the section _Near-field_ of the [manual](../blob/master/doc/manual.pdf) for details.
 
 ## How to calculate the wavelength spectrum of extinction/scattering/etc.?
 
-Currently there is no automatic way to do it, although we plan to implement it ([issue 35](../issues/35)). Currently one may either perform separate simulation for each value of wavelength, or semi-automate this process by some kind of script or wrapper. The latter options are discussed in comments to [issue 35](../issues/35).
+Currently there is no automatic way to do it, although we plan to implement it ([#35](../issues/35)). Currently one may either perform separate simulation for each value of wavelength, or semi-automate this process by some kind of script or wrapper. The latter options are discussed in comments to [#35](../issues/35).
