@@ -1,4 +1,4 @@
-ADDA is an open-source parallel implementation of the discrete dipole approximation, capable to simulate light scattering by particles of arbitrary shape and composition in a wide range of particle sizes. The following list of features corresponds to [the latest stable version](Downloads) (1.2).
+ADDA is an open-source parallel implementation of the discrete dipole approximation, capable to simulate light scattering by particles of arbitrary shape and composition in a wide range of particle sizes. The following list of features corresponds to [the latest stable version](../releases/tag/v1.2) (1.2).
 
 <!-- toc -->
 
@@ -60,7 +60,7 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 
 * Powerful command line interface.
 * Internal help system (`-h [...]` command line option).
-* A lot of information in the [wiki pages](GettingStarted) and [manual](../blob/master/doc/manual.pdf).
+* A lot of information in the [wiki pages](Home) and [manual](../blob/master/doc/manual.pdf).
 * Active [discussion group](http://groups.google.com/group/adda-discuss) to help users.
 * Checkpoint system to break and then continue long simulations.
 * Simulation results are saved into separate directory with automatically generated unique name. Thus, multiple parallel runs can be easily performed.

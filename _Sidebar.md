@@ -1,9 +1,7 @@
-[Getting started](GettingStarted)  
+[Home (Getting started)](Home)  
 [Frequently asked questions](FAQ)  
 [Features](Features)  
-[Downloads](Downloads)  
 [Description of the packages](PackageDescription)  
-[Release notes](ReleaseNotes)  
 [Tutorial](Tutorial)  
 
 ### Simulation results

@@ -28,7 +28,7 @@ It is ADDA.
 
 ## I am new to ADDA and want to simulate ... What should I start with?
 
-* Read [GettingStarted](GettingStarted) and other pages it links to.
+* Read [Home](Home) and other pages it links to.
 * In particular, go through the [Tutorial](Tutorial) to understand basic ADDA functionality.
 * Scan through the [manual](../blob/master/doc/manual.pdf) to understand where to get more details if needed.
 
