@@ -1,10 +1,10 @@
-ADDA is an open-source parallel implementation of the discrete dipole approximation, capable to simulate light scattering by particles of arbitrary shape and composition in a wide range of particle sizes. The following list of features corresponds to [the latest stable version](../releases/tag/v1.2) (1.2).
+ADDA is an open-source parallel implementation of the discrete dipole approximation, capable to simulate light scattering by particles of arbitrary shape and composition in a wide range of particle sizes. The following list of features corresponds to [the latest stable version](../releases/latest).
 
 <!-- toc -->
 
 - [Parallel implementation](#parallel-implementation)
 - [Arbitrary particle shape and composition](#arbitrary-particle-shape-and-composition)
-- [Full control over scattering geometry](#full-control-over-scattering-geometry)
+- [Full control over scattering geometry/environment](#full-control-over-scattering-geometryenvironment)
 - [A wide variety of calculated quantities](#a-wide-variety-of-calculated-quantities)
 - [Fast and accurate](#fast-and-accurate)
 - [Easy to use](#easy-to-use)
@@ -31,13 +31,14 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 * Particle can be highly inhomogeneous, consisting of up to 255 homogeneous domains with different refractive indices.
 * Refractive index of each domain can be anisotropic, specified by a diagonal tensor.
 * Spherical granules can be automatically added to any of the particle domains (randomly uniformly distributed).
+
+# Full control over scattering geometry/environment
+
 * Outer medium can be either vacuum or non-absorbing homogeneous one.
-
-# Full control over scattering geometry
-
+* The particle can also be placed near a plane substrate.
 * Orientation of the particle and/or direction of the incident beam can be varied.
 * Orientation averaging is possible (performed by an efficient algorithm based on Romberg integration).
-* Incident beam can be a plane wave, a (tightly-focused) Gaussian beam, or arbitrary one read from file.
+* Incident beam can be a plane wave, a (tightly-focused) Gaussian beam, field of a point dipole, or arbitrary one read from file.
 
 # A wide variety of calculated quantities
 
@@ -46,10 +47,11 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 * Angle-resolved amplitude and Mueller matrices. The latter can be automatically integrated over azimuthal angle.
 * Radiation forces - both total and for each single dipole.
 * Electric fields in and near the particle.
+* Emission (decay-rate) enhancements for point emitters near the particle (radiative and non-radiative parts).
 
 # Fast and accurate
 
-* A large linear system is solved by an iterative solver. Matrix-vector product is computed using FFT-convolution method, based on the regular spacing of dipoles. Thus, simulation time is, to some extent, an order of number of dipoles.
+* A large linear system is solved by an iterative solver. Matrix-vector product is computed using FFT-convolution method, based on the regular spacing of dipoles. Thus, simulation time is an order of number of dipoles (even for particles near substrate).
 * By default [FFTW3 package](http://www.fftw.org/) is used to perform FFT, which automatically adapts to a particular hardware. A fall-back FFT implementation, not requiring any separate package installation, is also available.
 * Seven Krylov-subspace-type iterative solvers are available, four of them directly employ the complex-symmetric structure of the interaction matrix.
 * Modern DDA formulations, namely filtered coupled dipoles and integration of Green's tensor, are available. They may grossly outperform standard formulations (e.g. lattice dispersion relation) in certain cases.
@@ -70,10 +72,10 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 
 # Reliable
 
-* Tested and trusted by the community. As of summer 2013 it is used by about 60 researchers, who published [more than 100 journal papers](Publications), which somehow used ADDA.
+* Tested and trusted by the community. By end of 2016 it was used in [more than 200 journal papers](Publications).
 * Tested by [comparison with other methods and codes](ComparisonOtherCodes).
 * New releases are tested against the previous ones by automatic testing suites.
-* Open development process, including [issue tracker](../issues) and availability of the [current source](../../), allows pre-release testing.
+* Open development process, including [issue tracker](../issues) and availability of the [current source](../), allows pre-release testing.
 
 # Actively developed
 
