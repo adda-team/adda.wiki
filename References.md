@@ -40,6 +40,7 @@ Development of ADDA is mostly performed in the framework of scientific projects.
   * [pip](#pip)
 - [General DDA theory](#general-dda-theory)
   * [Review of the DDA theory](#review-of-the-dda-theory)
+  * [Underlying volume-integral equation](#underlying-volume-integral-equation)
   * [Convergence of the DDA](#convergence-of-the-dda)
   * [Extrapolation technique](#extrapolation-technique)
   * [Symmetry tests for the DDA results](#symmetry-tests-for-the-dda-results)
@@ -193,6 +194,10 @@ Schuh R. Arbitrary particle shape modeling in DDSCAT and validation of simulatio
 ## Review of the DDA theory
 
 Yurkin M.A. and Hoekstra A.G. The discrete dipole approximation: an overview and recent developments, [_J. Quant. Spectrosc. Radiat. Transfer_ **106**, 558–589](http://doi.org/10.1016/j.jqsrt.2007.01.034) (2007).
+
+## Underlying volume-integral equation
+
+Yurkin M.A. and Mishchenko M.I. Volume integral equation for electromagnetic scattering: Rigorous derivation and analysis for a set of multilayered particles with piecewise-smooth boundaries in a passive host medium, [_Phys. Rev. A_ **97**, 043824](http://doi.org/10.1103/physreva.97.043824) (2018).
 
 ## Convergence of the DDA
 
