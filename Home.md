@@ -1,3 +1,5 @@
+<img src='https://raw.githubusercontent.com/wiki/adda-team/adda/img/adda.svg?sanitize=true' align='left'>
+
 Welcome to ADDA wikis!
 
 If you are not sure, what is ADDA and whether it suits your needs, look first at its [Features](Features). If your are still unsure and have questions like "Can I use ADDA to ...?", look at the [Frequently asked questions](FAQ).
