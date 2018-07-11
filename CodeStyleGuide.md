@@ -122,14 +122,14 @@ Most of the above format settings are available as [configuration file](files/ec
   [src/const.h](../blob/master/src/const.h)
   [ADDA v1.2](../releases/tag/v1.2)
   ```
-* Note that these relative links do not appear properly in the preview (when editing wikis online). The latter would add `/wiki` in the middle that would disapper after the edit is finalized.
+* Note that these relative links do not appear properly in the preview (when editing wikis online). The latter would add `/<WikiName>` in the middle that would disappear after the edit is finalized.
 * New wiki page should also be specified in a proper section of the [sidebar](_Sidebar).
 * Publications in the text or in the reference lists are formatted using the same format, see ,e.g., [Publications](Publications) and [Comparison with other codes](ComparisonOtherCodes). We also provide [citation style](files/github_wiki.csl) in open format [CSL](https://citationstyles.org/).
 
 ## Advanced
 
 * If the page is longer than one screen and contains headings, it typically contains a table of contents (TOC). Unfortunately, Markdown does not support automatic TOC generation. However, we provide a special script [update-toc](update-toc) for that (read carefully the comments inside). Use it both for adding new pages and for editing existing one (if the headings are added or modified).
-* Bulk editing of wiki pages is best done locally after cloning the separate Git repository `adda.wiki.git` (see below the sidebar). This way you will also have direct access to the script [update-toc](update-toc).
+* Bulk editing of wiki pages is best done locally after cloning the separate Git repository `adda.wiki.git` (see below the sidebar to the right). This way you will also have direct access to the script [update-toc](update-toc).
 * Git is also needed to add auxiliary files (referred to from the wiki pages). For that use existing directory structure, i.e. put images into `img/` and other files into `files/`.
 * For the [sidebar](_Sidebar) (only) the focus is strictly on the final look (to fit a lot of information into a limited space), even at the expense of readability of the plain text. For instance, line breaks (trailing two spaces) are used extensively.
 
