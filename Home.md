@@ -1,4 +1,4 @@
-<img src='https://raw.githubusercontent.com/wiki/adda-team/adda/img/adda.svg?sanitize=true' align='left'>
+<img src='https://raw.githubusercontent.com/wiki/adda-team/adda/img/adda.svg?sanitize=true' align='right'>
 
 Welcome to ADDA wikis!
 
