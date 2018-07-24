@@ -34,7 +34,7 @@ It is ADDA.
 
 ## Do you have GUI/wrapper for ADDA? Can ADDA plot its results?
 
-Development of ADDA is focused on its core functionality (that is efficient and large-scale simulations of interaction of electromagnetic waves with particles). Any kind of pre- and post-processing can be implemented by scripts or independent programs without changing the core code. Some examples can be found in [misc/](../tree/master/misc) folder ([short overview](PackageDescription)). Also a few [wrappers](Links#Codes_that_use_ADDA) are available.
+Development of ADDA is focused on its core functionality (that is efficient and large-scale simulations of interaction of electromagnetic waves with particles). Any kind of pre- and post-processing can be implemented by scripts or independent programs without changing the core code. Some examples can be found in [misc/](../tree/master/misc) folder ([short overview](PackageDescription)). Also a few [wrappers](Links#codes-that-use-adda) are available.
 
 ## I run ADDA and get strange output (different from my expectations). What should I do?
 

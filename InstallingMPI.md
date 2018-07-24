@@ -58,8 +58,8 @@ MPICH2 [Installer's Guide](http://www.mcs.anl.gov/research/projects/mpich2/docum
 * First time you run `mpiexec` you may be prompted for Windows account name and password, which will be used to run MPI processes. These data is then stored encrypted in Windows registry. MPICH2 can not use an account with empty password. So if that is the case for your account, you need to either add a password (you may then also [turn-on automatic login](http://www.howtogeek.com/howto/windows-vista/make-windows-vista-log-on-automatically/)) or create a new account specially to be used by MPICH2.
 * Moreover, you will be once prompted by the Windows firewall, whether to allow `mpiexec` and `smpd` to access network. If you plan to run ADDA only on a single PC, you may block them. Otherwise, you should unblock them. You may also get similar prompts for the parallel program itself, e.g., `adda_mpi`.
 
-The above actions are necessary to use precompiled `adda_mpi`, included in [Windows packages](PackageDescription#Windows_executables). If you want to compile MPI version of ADDA yourself, then additionally
+The above actions are necessary to use precompiled `adda_mpi`, included in [Windows packages](PackageDescription#windows-executables). If you want to compile MPI version of ADDA yourself, then additionally
 
 * Since Windows package of MPICH2 does not contain compiler wrapper `mpicc`, either
-  * follow the [advanced instructions](InstallingMinGW#Advanced_options) of setting up the MinGW/MSYS environment.
+  * follow the [advanced instructions](InstallingMinGW#advanced-options) of setting up the MinGW/MSYS environment.
   * or specify paths to `include` and `lib` subdirectories of MPICH2 directory in file `src/mpi/Makefile`, as described in [CompilingADDA](CompilingADDA).

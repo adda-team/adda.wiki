@@ -20,7 +20,7 @@ clAmdBlas library provides the optimized way to perform linear-algebra operation
 
 # Windows
 
-If you just want to use [ADDA executables for Windows](PackageDescription#Windows_executables), do not worry about clAmdBlas at all. An appropriate DLL will be included in the corresponding package (once the executable will be linked to it).
+If you just want to use [ADDA executables for Windows](PackageDescription#windows-executables), do not worry about clAmdBlas at all. An appropriate DLL will be included in the corresponding package (once the executable will be linked to it).
 
 If you want to compile `adda_ocl` on Windows yourself, proceed further:
 
@@ -28,4 +28,4 @@ If you want to compile `adda_ocl` on Windows yourself, proceed further:
 * Add `bin64` or `bin32` (depending on the Windows bitness) subdirectory in the installation directory to Windows environmental variable `PATH`
 * Either
   * specify paths to `include` and `bin64` (or `bin32`) subdirectories of the install directory in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA). The compiler will link directly to `*.dll` (instead of `*.lib`).
-  * or copy contents of `include` folder and `clAmdBlas.dll` of `bin` folder to corresponding `include` and `lib` folders of the [MinGW/MSYS environment](InstallingMinGW#Advanced_options).
+  * or copy contents of `include` folder and `clAmdBlas.dll` of `bin` folder to corresponding `include` and `lib` folders of the [MinGW/MSYS environment](InstallingMinGW#advanced-options).

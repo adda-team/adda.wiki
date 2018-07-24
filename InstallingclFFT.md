@@ -26,7 +26,7 @@ If you just want to use [ADDA executables for Windows](PackageDescription#window
 If you want to compile `adda_ocl` on Windows yourself, proceed further:
 
 * Download and unzip the [latest release](https://github.com/clMathLibraries/clFFT/releases) for Windows.
-* If you are setting up the MinGW/MSYS environment with [advanced instructions](InstallingMinGW#Advanced_options) follow those instructions.  
+* If you are setting up the MinGW/MSYS environment with [advanced instructions](InstallingMinGW#advanced-options) follow those instructions.  
 * Alternatively, do the following:
   * specify paths to `include` and `bin` subdirectories of the install directory in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA). 
   * To avoid need to move DLLs together with ADDA executables add `bin` subdirectory to environmental variable `PATH`

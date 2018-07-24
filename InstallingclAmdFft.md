@@ -25,7 +25,7 @@ clAmdFft library provides the default way to perform the FFTs in OpenCL version 
   ```
   LDFLAGS +=-Wl,--unresolved-symbols=ignore-in-shared-libs
   ```
-  in `src/ocl/Makefile`. On Unix it is even better to switch to open-source implementation of `libOpenCL.so` (see [OpenCL#Headers_and_libraries](OpenCL#headers-and-libraries))
+  in `src/ocl/Makefile`. On Unix it is even better to switch to open-source implementation of `libOpenCL.so` (see [OpenCL#unix](OpenCL#unix))
 
 * Also on Unix clAmdFft may need pthread library, which is not linked by default. One way to fix this problem is to uncomment the following line in `src/ocl/Makefile`.
   ```
