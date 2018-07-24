@@ -3,77 +3,84 @@
 <!-- toc -->
 
 - [Basic installation](#basic-installation)
-  * [32-bit Windows](#32-bit-windows)
-  * [64-bit Windows](#64-bit-windows)
 - [Advanced options](#advanced-options)
-- [Multilib configuration on Windows](#multilib-configuration-on-windows)
+- [Notes on 32-bit Windows](#notes-on-32-bit-windows)
 
 <!-- tocstop -->
 
 # Basic installation
 
-To be able to compile ADDA on Windows you need to install MSYS and MinGW.
+To be able to compile ADDA on Windows you need to install MinGW-w64 and MSYS. Using Visual Studio or other compilers should be possible, but we do not have experience with that.
 
-[MSYS](http://www.mingw.org/wiki/MSYS) is a collection of 32-bit Unix system utils, such as `make`, which work fine with both 32- and 64-bit Windows. To install it do the following (based on [MinGW instructions](http://mingw.org/wiki/Getting_Started)):
-* Download the latest version of the [mingw-get](http://sourceforge.net/projects/mingw/files/Installer/mingw-get/) installer and extract the files to the `C:\MinGW` folder. Other paths can also be used.
-* Open command prompt and run
-  ```
-  cd C:\MinGW\bin
-  mingw-get install msys-base msys-coreutils-ext
-  ```
-  The latter part of MSYS (`msys-coreutils-ext`) is not required for ADDA compilation, but may be needed for executing Bash scripts, e.g. `tests/2exec/comp2exec`.
+* Dowload and run [MinGW-w64 installer](https://sourceforge.net/projects/mingw-w64/files/latest/download).
+* It will propose the latest version and other default options. **Important**, change `Architecture` to `x86_64` to compile native 64-bit application (see [below](#notes-on-32-bit-windows) for 32-bit options). Choice of `Threads` and `Exceptions` does not seem important for ADDA, but will affect the DLLs to be distributed together with ADDA executable. The default choice (`posix` and `seh`, respectively) is used for [releases](../releases) since version 1.4.
+* It will propose the default installation folder inside `C:\Program Files\mingw-w64`. We recommend to remove `Program Files\` from this path, so the installation will be in `C:\mingw-w64`.
+* Further installation will proceed automatically and should install all necessary compiler components, including `gfortran` and `gdb`.
 
-* Add `C:\MinGW\MSYS\1.0\bin` to Windows environmental variable `PATH`.
+[MSYS](http://www.mingw.org/wiki/MSYS) is a collection of 32-bit Unix system utils, such as `make` and `awk`, which work fine with both 32- and 64-bit Windows. To install it we recommend the second option from [MinGW-w64 instructions](https://sourceforge.net/p/mingw-w64/wiki2/MSYS/):
 
-Unfortunately the original [MinGW project](http://www.mingw.org) currently targets only 32-bit Windows. Therefore installation instructions for 32- and 64-bit are different.
+* Download the latest full MSYS package (zip archive) from [this repository](https://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/MSYS%20%2832-bit%29/). Currently, it is the one [dated 23.11.2011](https://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/MSYS%20%2832-bit%29/MSYS-20111123.zip/download) and is not expected to be updated.
+* Extract the archive into `C:\`, then everything will be located in `C:\msys\`
+* Instructions include running `C:\msys\postinstall\pi.bat`, but that does not seem necessary.
 
-## 32-bit Windows
+Finally, setup the environment:
 
-Continuing along the [MinGW instructions](http://mingw.org/wiki/Getting_Started) use the `mingw-get` described above:
+* Add `C:\msys\bin` and corresponding mingw-w64 folder, e.g. `C:\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin`, to Windows environmental variable `PATH`.
 
-* Open command prompt and run
-  ```
-  cd C:\MinGW\bin
-  mingw-get install gcc fortran c++
-  ```
-* Add `C:\MinGW\bin` and to Windows environmental variable `PATH`.
+Now you are ready to compile ADDA from a console. The only drawback of the concise procedure, described above, is that you need to manually specify include and library paths for external packages, such as [FFTW3](InstallingFFTW3), in makefiles. 
 
-## 64-bit Windows
-
-A 64-bit alternative to the MinGW is [MinGW-w64 project](http://mingw-w64.sourceforge.net/). To make installation easier it is recommended to use [TDM-GCC interface](http://tdm-gcc.tdragon.net/). You need only to download and run an [installer](http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download) and specify the packages, you want to install. The default installation includes `gcc`, `g++`, and `gdb`. You need to also to check "Components -> gcc -> Fortran" to install `gfortran`. The installer will take care of everything else, including modification of `PATH` environmental variable. By default, the installation directory is `C:\TDM-GCC-64`.
-
-Now you are ready to compile ADDA. The only drawback of the concise procedure, described above, is that you need to manually specify include and library paths for external packages, such as [FFTW3](InstallingFFTW3), in makefiles.
+Concerning the consoles, we have tested standard `cmd`, as well as `sh` from `C:\msys\bin`. There are some issues with other ones:
+* Built-in console of [Far Manager](https://www.farmanager.com) (v3.0 x64) breaks the compilation, since it somehow cause modification of `$(MAKE)` in `Makefile`. A workaround is to run `sh -c "make ..."`.
+* Git Bash (installed with [Git for Windows](https://git-scm.com/download/win)) breaks compilation in OpenCL mode, probably due to some inconsistent handling of line endings when `sed ...` is applied to `oclkernels.cl` in `ocl/Makefile`.
 
 # Advanced options
 
 These options may be of interest to developers or to those, who plan to compile ADDA many times with different options. These steps should be performed after the basic steps, described above.
 
-To avoid need to manually  specify include and library paths for external packages in makefiles, do the following (based on [MinGW instructions](http://www.mingw.org/wiki/SpecsFileHOWTO)):
+Make sure that all necessary external packages are installed, such as [FFTW3](InstallingFFTW3), [MPI](InstallingMPI), [OpenCL](OpenCL), [clFFT](InstallingclFFT), or [clBLAS](InstallingclBLAS). Those that have Windows installers, usually make the corresponding DLLs available directly (i.e. they are placed in `C:\Windows\System32` or their folder is included in `PATH`). Otherwise, we recommend to:
+* Extract the packages inside `C:\msys\local\` (create these folders if necessary) - place each package inside a folder with name including the version to facilitate further updates.
+* Add the folders containing packages DLLs, such as `...\bin` to the environmental variable `PATH`. Thus, the produced ADDA executables can be moved freely around the file system without DLLs.
 
-* Copy all headers and libraries of external packages (such as [FFTW3](InstallingFFTW3), [MPI](InstallingMPI), [OpenCL](OpenCL), [clAmdFft](InstallingclAmdFft), or [clAmdBlas](InstallingclAmdBlas)) to `C:\MinGW\MSYS\1.0\local\include` and `C:\MinGW\MSYS\1.0\local\lib` respectively (creating these folders if they do not exist).
-* Locate the library folder of your gcc installation, its path (`<gcclib-path>`) should be one of the following
-  ```
-  C:/MinGW/lib/gcc/mingw32/<gcc-version>
-  C:/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/<gcc-version>
-  ```
-  for 32- and 64-bit installations (described above), respectively. Here `<gcc-version>` is the installed version of `gcc`, e.g., `4.5.2`.
+To avoid need to manually specify include and library paths for external packages in makefiles, do the following (partly based on [MinGW instructions](http://www.mingw.org/wiki/SpecsFileHOWTO)):
 
-* Look for file `specs` in folder `<gcclib-path>`. If it does not exist, execute
+* For the following folders `C:\msys\local\include` and `C:\msys\local\lib` need to exist and contain headers and libraries of external packages, respectively. The recommended option is to keep packages intact but create symbolic links (using 64-bit console with administrative privileges), for example:
+  ```bat
+  cd C:\msys\local
+  mklink /D include\fftw ..\fftw-3.3.5
+  mklink lib\libfftw3.dll ..\fftw-3.3.5\libfftw3-3.dll
+  mklink /D include\mpich2 "C:\Program Files\MPICH2\include"
+  mklink /D lib\mpich2 "C:\Program Files\MPICH2\lib"
+  mklink lib\OpenCL.dll C:\Windows\System32\OpenCL.dll
+  mklink /D include\clfft ..\clFFT-2.12.2\include
+  mklink lib\clFFT.dll ..\clFFT-2.12.2\bin\clFFT.dll
+  mklink /D include\clblas ..\clBLAS-2.12.0\include
+  mklink lib\clBLAS.dll ..\clBLAS-2.12.0\bin\clBLAS.dll
   ```
-  gcc -dumpspecs > <gcclib-path>/specs
+* Locate the library folder of your gcc installation, its path (`<gcclib-path>`) should be like
+  ```
+  C:\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\lib\gcc\x86_64-w64-mingw32\8.1.0`
+  ```
+* Look for file `specs` in folder `<gcclib-path>`. If it does not exist, execute in this folder
+  ```
+  gcc -dumpspecs > specs
   ```
 * Modify `specs` file:
   * Add the following to the beginning:
-
     ```
     *local_prefix:
-    c:/MinGW/msys/1.0/local/
+    c:/msys/local/
+   
+    *local_incl:
+    %(local_prefix)include
 
     *local_includes:
-    -I%(local_prefix)include
+    -I%(local_incl)/fftw -I%(local_incl)/mpich2 -I%(local_prefix)/OpenCL-Headers -I%(local_incl)/clfft -I%(local_incl)/clblas 
 
+    *local_lib:
+    %(local_prefix)lib
+    
     *local_lib_search:
-    -L%(local_prefix)lib
+    -L%(local_lib) -L%(local_lib)/mpich2
     ```
   * Add `%(local_includes)` to end of definition for `cpp`, changing it to, e.g.,
 
@@ -94,64 +101,15 @@ To avoid need to manually  specify include and library paths for external packag
     %D %(local_lib_search)
     ```
 
-To debug ADDA, `gdb` need to be installed. This is done automatically during the installation of TDM\_GCC for 64-bit Windows, described above. To install `gdb` in the MinGW environment for 32-bit Windows, run
-```
-mingw-get gdb
-```
+# Notes on 32-bit Windows
 
-# Multilib configuration on Windows
+Since version 1.4 we do not provide 32-bit executables, since some of the external libraries, such as [clFFT](InstallingclFFT) and [clBLAS](InstallingclBLAS), are not immediately available in this format. Moreover, we believe that it is overall a bad idea to run ADDA on such systems due to limited available RAM. However, there are no principal internal limitations in ADDA. Therefore, if you really want to compile ADDA for 32 bit Windows, that is possible. We give brief notes on that in the following:
 
-Below we describe additional steps to set up the environment on 64-bit Windows 7, which allows convenient building of both 32- and 64-bit ADDA executables. We also outline installation of [FFTW3](InstallingFFTW3), [MPI](InstallingMPI), [OpenCL](OpenCL), [clAmdFft](InstallingclAmdFft), and [clAmdBlas](InstallingclAmdBlas) slightly differently than given in separate wiki pages. Such complicated environment is needed exclusively for producing Windows binaries for ADDA releases from a single machine.
+* Follow the above guidelines for 64-bit Windows, but select the MinGW-w64 toolchain with `Architecture` set to `i686`.
+* All external libraries should be for 32-bit Windows. If you can't find some libraries either compile them yourself or avoid them by [compilation options](CompilingADDA#compilation-options).
+* If you compile 32-bit executable in 64-bit Windows and use system DLLs for linking (e.g. `OpenCL.dll`), use the ones from `C:\Windows\SysWOW64` instead of `C:\Windows\System32`.
 
-* Create folder `C:\MinGW\MSYS\1.0\local\lib32` (additionally to `lib` and `include`, which were already created above).
-* [Download](http://www.fftw.org/install/windows.html) 32- and 64-bit Windows packages of FFTW3. Then do the following, using 64-bit file manager with administrative privileges.
-  * Extract `fftw3.h` from any of the packages and move it to `C:\MinGW\MSYS\1.0\local\include`.
-  * Extract `libfftw3-3.dll` from 32-bit package and move it to `C:\Windows\SysWOW64`.
-  * Extract `libfftw3-3.dll` from 64-bit package and move it to `C:\Windows\System32`.
-* [Download](http://www.mcs.anl.gov/research/projects/mpich2/downloads/index.php?s=downloads) both 32- and 64-bit Windows installers of MPICH2. First, install 32-bit version, then - 64-bit one. Then follow [the standard steps](InstallingMPI#Windows) to set up `spmd` and `PATH` for the 64-bit version. But first install 32-bit `smpd`, running it from `C:\Program Files (x86)\MPICH2\bin`, and then 64-bit `smpd`. The latter will remove the 32-bit service. It seems that both versions of MPICH2 coexist fine together. Moreover, 32-bit `adda_mpi` works fine with 64-bit `mpiexec` and `smpd`. The only problem is that MPICH2 headers slightly differ between the two packages. It is not clear, whether this difference is significant, so below we substitute proper headers for each compilation mode.
-* Create folder `C:\MinGW\MSYS\1.0\local\include\CL` and [download](http://www.khronos.org/registry/cl/) into it OpenCL headers (`*.h`) of the version, supported by GPU drivers (e.g., version 1.1 for Nvidia drivers 301.42).
-* [Download](http://developer.amd.com/tools/heterogeneous-computing/amd-accelerated-parallel-processing-math-libraries/)(_broken_) the installer of clAmdFft for Windows and install it to the default directory.
-* [Download](http://developer.amd.com/tools/heterogeneous-computing/amd-accelerated-parallel-processing-math-libraries/)(_broken_) the installer of clAmdBlas for Windows and install it to the default directory.
-* Create symbolic links (with administrative privileges):
-
-  ```
-  cd C:\MinGW\MSYS\1.0\local
-  mklink lib32\libfftw3.dll C:\Windows\SysWOW64\libfftw3-3.dll
-  mklink lib\libfftw3.dll C:\Windows\System32\libfftw3-3.dll
-  mklink /D include\mpich2 "C:\Program Files\MPICH2\include"
-  mklink /D include\mpich2_32 "C:\Program Files (x86)\MPICH2\include"
-  mklink /D lib\mpich2 "C:\Program Files\MPICH2\lib"
-  mklink /D lib32\mpich2 "C:\Program Files (x86)\MPICH2\lib"
-  mklink lib32\OpenCL.dll C:\Windows\SysWOW64\OpenCL.dll
-  mklink lib\OpenCL.dll C:\Windows\System32\OpenCL.dll
-  mklink /D include\clAmdFft "C:\Program Files (x86)\AMD\clAmdFft\include\"
-  mklink lib32\clAmdFft.Runtime.dll "C:\Program Files (x86)\AMD\clAmdFft\bin32\clAmdFft.Runtime.dll"
-  mklink lib\clAmdFft.Runtime.dll "C:\Program Files (x86)\AMD\clAmdFft\bin64\clAmdFft.Runtime.dll"
-  mklink C:\Windows\SysWOW64\clAmdFft.Runtime.dll "C:\Program Files (x86)\AMD\clAmdFft\bin32\clAmdFft.Runtime.dll"
-  mklink C:\Windows\System32\clAmdFft.Runtime.dll "C:\Program Files (x86)\AMD\clAmdFft\bin64\clAmdFft.Runtime.dll"
-  mklink /D include\clAmdBlas "C:\Program Files (x86)\AMD\clAmdBlas\include\"
-  mklink lib32\clAmdBlas.dll "C:\Program Files (x86)\AMD\clAmdBlas\bin32\clAmdBlas.dll"
-  mklink lib\clAmdBlas.dll "C:\Program Files (x86)\AMD\clAmdBlas\bin64\clAmdBlas.dll"
-  mklink C:\Windows\SysWOW64\clAmdBlas.dll "C:\Program Files (x86)\AMD\clAmdBlas\bin32\clAmdBlas.dll"
-  mklink C:\Windows\System32\clAmdBlas.dll "C:\Program Files (x86)\AMD\clAmdBlas\bin64\clAmdBlas.dll"
-  ```
-* Additionally to modification of file `specs`, described in previous section, change the added head of this file to
-
-  ```
-  *local_prefix:
-  c:/MinGW/msys/1.0/local/
-
-  *local_incl:
-  %(local_prefix)include
-
-  *local_includes:
-  -I%(local_incl) -I%(local_incl)/mpich2%{m32:_32} -I%(local_incl)/clAmdFft -I%(local_incl)/clAmdBlas
-
-  *local_lib:
-  %(local_prefix)lib%{m32:32}
-
-  *local_lib_search:
-  -L%(local_lib) -L%(local_lib)/mpich2
-  ```
-
-After the above setup, 64-bit version of ADDA can be compiled by running `make ...` out of box. For 32-bit version, add `EXTRA_FLAGS=-m32` to the invocation of `make`.
+Multilib configuration is, in principle, possible, i.e. to compile both 32- and 64-bit executables from a single machine. Look at the [previous version](InstallingMinGW/506c464c33acbd62aa6d04da2edc7f6476452b0a#multilib-configuration-on-windows) of this wiki page for detailed, but somewhat outdated instructions. The additional complication is that a multilib toolchain of MinGW-w64 is required, containing both 32- and 64-bit versions of all libraries. They are [available](https://sourceforge.net/projects/mingw-w64/files/Multilib%20Toolchains%28Targetting%20Win32%20and%20Win64%29/), but are updated not that often. So an easier option will be:
+* Install two separate MinGW-w64 toolchains, targeting 32- and 64-bit, as described above.
+* Do not put paths to `bin` folders of these toolchains into the system `PATH`. Instead, add an appropriate toolchain (path) inside the console immediately before the compilation.
+* Place 32-bit libraries (or links to them) into `C:\msys\local\lib32` instead of `lib`.

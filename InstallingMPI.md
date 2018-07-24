@@ -47,9 +47,9 @@ A detailed description for compiling MPICH2 yourself are given in its [Installer
 
 MPICH2 [Installer's Guide](http://www.mcs.anl.gov/research/projects/mpich2/documentation/index.php?s=docs) contains instructions for Windows - Section 9 "Windows Version". However, they seem somewhat incomplete in comparison with the following practical guide.
 
-* [Download the installer](http://www.mcs.anl.gov/research/projects/mpich2/downloads/index.php?s=downloads) of MPICH2 for your combination of Windows and hardware and install it.
+* [Download the installer](http://www.mcs.anl.gov/research/projects/mpich2/downloads/index.php?s=downloads) of MPICH2 for your combination of Windows and hardware and install it. These instructions are based on an old [version 1.4](http://www.mpich.org/static/downloads/1.4/). 
 * Add `bin` subdirectory to Windows environmental variable `PATH`. This will give you direct access to `mpiexec` and `smpd`.
-* On some systems (e.g. Vista) you may need to manually install `smpd` as a system service. For that open Windows console (`cmd`) with administrator's privileges (e.g. right-clicking on its icon and choosing corresponding option). Then run
+* On some systems you may need to manually install `smpd` as a system service (check `smpd -status`). For that open Windows console (`cmd`) with administrator's privileges (e.g. right-clicking on its icon and choosing corresponding option). Then run
   ```
   smpd -install -phrase behappy
   ```
@@ -60,8 +60,6 @@ MPICH2 [Installer's Guide](http://www.mcs.anl.gov/research/projects/mpich2/docum
 
 The above actions are necessary to use precompiled `adda_mpi`, included in [Windows packages](PackageDescription#Windows_executables). If you want to compile MPI version of ADDA yourself, then additionally
 
-* Either
-  * specify paths to `include` and `lib` subdirectories of MPICH2 directory in file `src/mpi/Makefile`, as described in [CompilingADDA](CompilingADDA).
-  * or copy contents of these folders to corresponding `include` and `lib` folders of the [MinGW/MSYS environment](InstallingMinGW#Advanced_options).
-  
-  This is required since Windows package of MPICH2 does not contain compiler wrapper `mpicc`.
+* Since Windows package of MPICH2 does not contain compiler wrapper `mpicc`, either
+  * follow the [advanced instructions](InstallingMinGW#Advanced_options) of setting up the MinGW/MSYS environment.
+  * or specify paths to `include` and `lib` subdirectories of MPICH2 directory in file `src/mpi/Makefile`, as described in [CompilingADDA](CompilingADDA).

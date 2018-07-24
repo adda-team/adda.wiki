@@ -1,3 +1,7 @@
+**!!!This page is deprecated. Look at [Installing clBLAS](InstallingclBLAS), which is used by the latest version of ADDA. Moreover, clAmdBlas (used by ADDA v.1.3b4) is no more available for download.**
+
+---
+
 clAmdBlas library provides the optimized way to perform linear-algebra operations in OpenCL version of ADDA. Currently we are only testing its virtues, but it may become linked by default in the future. The installation and linking instructions are analogous to that of [clAmdFft](InstallingclAmdFft) (they are two parts of the same package). The following guidelines are based on clAmdBlas version 1.10.274 (or 321) and are less detailed than that for [clAmdFft](InstallingclAmdFft). So you are advised to consult the latter if having any problems.
 
 <!-- toc -->

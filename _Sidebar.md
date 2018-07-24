@@ -15,8 +15,8 @@
 [Installing FFTW3](InstallingFFTW3)  
 [Installing MPI](InstallingMPI)  
 [Using OpenCL](OpenCL)  
-[Installing clAmdFft](InstallingclAmdFft)  
-[Installing clAmdBlas](InstallingclAmdBlas)  
+[Installing clFFT](InstallingclFFT)  
+[Installing clBLAS](InstallingclBLAS)  
 [Using sparse mode](SparseMode)  
 [Installing MinGW](InstallingMinGW)  
 
