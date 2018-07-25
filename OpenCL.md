@@ -8,10 +8,9 @@
 <!-- tocstop -->
 
 # Unix
-
 * Install recent GPU driver. There are two options:
   * Obtain it from the corresponding vendor ([Nvidia](http://www.nvidia.com/page/drivers.html) or [AMD](http://support.amd.com/us/gpudownload)).
-  * Use driver packages if available. They are usually more convenient to install and update. Also they cause less trouble with kernel updates. The drawback is a delay in updates relative to original vendor drivers. Moreover, for some systems there are no official packages, since the driver is not open-source. In this case search in non-official repositories, like [RPM Fusion](http://rpmfusion.org/). On Ubuntu search for packages [fglrx-updates](http://packages.ubuntu.com/search?suite=default&section=all&arch=any&keywords=fglrx-updates) (AMD) or [nvidia-###-updates](http://packages.ubuntu.com/search?suite=default&section=all&arch=any&keywords=nvidia+updates).
+  * Use driver packages if available. They are usually more convenient to install and update. Also they cause less trouble with kernel updates. The drawback is a delay in updates relative to original vendor drivers. Moreover, for some systems there are no official packages, since the driver is not open-source. In this case search in non-official repositories, like [RPM Fusion](http://rpmfusion.org/). On Ubuntu search for packages [nvidia-###-updates](http://packages.ubuntu.com/search?suite=default&section=all&arch=any&keywords=nvidia+updates) or for AMD [fglrx-updates](http://packages.ubuntu.com/search?suite=default&section=all&arch=any&keywords=fglrx-updates) (incompatible with kernel linux > 3.13 wich includes kernel module amdgpu, which is incompatible with AMD cards architecture older than gcn 1.2).
 
 To obtain headers and libraries there are several options:
 * Either use vendor SDK, e.g. ([Nvidia CUDA toolkit](http://developer.nvidia.com/cuda-toolkit-sdk). Additionally, you will get some nice development tools, such as visual profiler. We have, however, encountered issues with headers and libraries (for linking) themselves. If you have any problems, try other options first.
