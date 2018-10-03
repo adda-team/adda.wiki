@@ -46,7 +46,7 @@ Header files follow the same structure (where applicable) and have everything ex
 
 ## Format
 
-* Indentation is done using tabs only. Tab size = 4. Function bodies and all blocks are indented. Preprocessor directives are also indented inside conditionals, but `#` is kept in the line beginning.
+* Indentation is done using tabs only. Tab size = 4. Spaces can only be used in (part of) indentation of multi-line expressions (see below). Function bodies and all blocks are indented. Preprocessor directives are also indented inside conditionals, but `#` is kept in the line beginning.
   ```c
   #ifdef AAA
   #   include "a.h"
@@ -73,12 +73,12 @@ Header files follow the same structure (where applicable) and have everything ex
   else if (j==0) return;
   else for (i=0;i<j;i++) printf("%d",i);
   ```
-* Maximum line width = 120. Wrapped part is indented. Wrapping can be done at (strategic) points between larger constructs if that doesn't increase the total number of lines.
+* Maximum line width = 120. Wrapped part is indented by one extra tab (the third and further lines are indented the same as the second one). Wrapping can be done at (strategic) points between larger constructs if that doesn't increase the total number of lines.
   ```c
   if (............................)
       printf(a,b,..................................);
   ```
-* Multi-line mathematical expressions can be aligned at operands.
+* Multi-line mathematical expressions can be aligned at operands. For that the wrapped part is indented by the same amount of tabs as the first line of the expression and further adjusted by spaces. 
   ```c
   x = a*(b+c) + b*(a+c)
     + c*(a+b);
