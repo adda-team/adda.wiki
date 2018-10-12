@@ -13,3 +13,5 @@ Absolute link to svg with `sanitize`
 Relative link to png
 
 [![Works fine](img/igom_dda_small.png)]
+
+<!-- bust cache -->
