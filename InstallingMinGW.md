@@ -22,6 +22,11 @@ To be able to compile ADDA on Windows you need to install MinGW-w64 and MSYS. Us
 * Download the latest full MSYS package (zip archive) from [this repository](https://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/MSYS%20%2832-bit%29/). Currently, it is the one [dated 23.11.2011](https://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/MSYS%20%2832-bit%29/MSYS-20111123.zip/download) and is not expected to be updated.
 * Extract the archive into `C:\`, then everything will be located in `C:\msys\`
 * Instructions include running `C:\msys\postinstall\pi.bat`, but that does not seem necessary.
+* (Optional for MSYS shell) Mofify `C:\msys\etc\profile`:
+  * Remove `cd "$HOME"` at the end. This will help when executing `sh --login` to open shell at the desired path.
+  * Replace `HOME="/home/$LOGNAME"` with `HOME="$USERPROFILE"`. In particular, this will make global git config visible inside this shell. The only potential drawback is that the new home folder will be shared with, e.g., Git Bash (see below). Together with this change: 
+    * If you already have any meaningful files in the MSYS home folder, copy them to the Windows home folder (`$USERPROFILE`).
+    * Otherwise consider renaming `C:\msys\etc\inputrc.default` to `inputrc`, or to `$USERPROFILE\.inputrc` (shared with other shells). The latter is exactly, what is done inside `profile` if the home directory does not exist.
 
 Finally, setup the environment:
 
