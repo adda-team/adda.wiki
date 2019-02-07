@@ -44,9 +44,12 @@ The following are works in progress with varying degree of completeness. Use the
 
 * [DDSCAT](http://ddscat.wikidot.com/) - popular general-purpose DDA code.
 * [DDscat.C++](http://space.univ.kiev.ua/Choliy/DDscatcpp/) - port of DDSCAT into C++.
+* [nanoDDSCAT+](https://nanohub.org/resources/ddaplus) - GUI front end for DDSCAT.
 * [OpenDDA](http://www.opendda.org/) - highly-optimized DDA code, uses both MPI and OpenMP parallelization.
 * [DDA-GPU](https://github.com/steffen-kiess/dda) - GPU-accelerated (using OpenCL) DDA code. Algorithms are partly based on ADDA.
 * [DDA-SI](https://scattport.org/index.php/light-scattering-software/volume-integral/list/448-dda-si-home-page) - Matlab DDA code which includes surface interaction (by Sommerfeld integrals), but lacks FFT acceleration.
+* [_e_-DDA](http://faculty.washington.edu/masiello/Masiello_Group_Website/e-DDA.html) - DDA with electron excitation, simulates electron-energy loss spectroscopy (EELS) and cathodoluminescence (CL). Built upon DDSCAT 7.1.
+* [DDEELS](http://perso.fundp.ac.be/~lhenrard/ddeels/ddeels.php) - similar to the above (simulates EELS and CL), but independent of other codes. Lacks FFT acceleration, but can account for substrate through image approximation.
 
 See also
 
