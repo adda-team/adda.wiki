@@ -19,7 +19,7 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 
 * Very large particle sizes can be handled. For instance, light scattering by a sphere with size parameter 320 (diameter equal to 100 wavelengths) can be accurately simulated (see [Largest Simulations](LargestSimulations)).
 * Very fine discretization can be used when high accuracy or extra reliability is required.
-* Simple sequential execution is also possible, as well as running on a multi-core processors.
+* Simple sequential execution is also possible, as well as running on a multi-core processor.
 * Another option is to use [OpenCL version of ADDA](OpenCL) to effectively employ modern GPUs.
 
 # Arbitrary particle shape and composition
