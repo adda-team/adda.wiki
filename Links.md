@@ -29,6 +29,7 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
   * [DDSCAT-tools](https://github.com/feranick/ddscat-tools) generate a sphere randomly covered by smaller spheres, and a slab with a sphere on top of it.
   * [ScatPy](https://github.com/hohlraum/ScatPy) generates and visualizes complex shapes (among others).
 * Python scripts to visualize particle shape, colored by x-position, [using Matplotlib](https://qiita.com/7of9/items/0ae5d739dd7276f3e1ca) or [using Povray](https://qiita.com/7of9/items/383dd7ffc630b31db082) (the latter is much faster).
+* [T-DDA](http://faculty.washington.edu/masiello/Masiello_Group_Website/T-DDA.html) - a code to compute the steady-state temperature distribution for a set of nanoparticles in a host medium. It starts from distributed absorption (heat) rates that can be computed by any standard DDA code, including ADDA (the code itself doesn't include DDA simulations). Those absorption rates are related to internal fields, but the specific input file format is not specified.
 
 # Branches/forks of ADDA
 
