@@ -5,6 +5,7 @@ This list is far from being complete, therefore please send your questions to [a
 - [General](#general)
   * [What is the official name of the code?](#what-is-the-official-name-of-the-code)
   * [I am new to ADDA and want to simulate ... What should I start with?](#i-am-new-to-adda-and-want-to-simulate--what-should-i-start-with)
+  * [How to actually run ADDA?](#how-to-actually-run-adda)
   * [Do you have GUI/wrapper for ADDA? Can ADDA plot its results?](#do-you-have-guiwrapper-for-adda-can-adda-plot-its-results)
   * [I run ADDA and get strange output (different from my expectations). What should I do?](#i-run-adda-and-get-strange-output-different-from-my-expectations-what-should-i-do)
   * [I have found a bug in ADDA. What should I do?](#i-have-found-a-bug-in-adda-what-should-i-do)
@@ -24,13 +25,18 @@ This list is far from being complete, therefore please send your questions to [a
 
 ## What is the official name of the code?
 
-It is ADDA.
+It is ADDA, traditionally pronounced /ˈɑddɑ/.
 
 ## I am new to ADDA and want to simulate ... What should I start with?
 
 * Read [Home](Home) and other pages it links to.
 * In particular, go through the [Tutorial](Tutorial) to understand basic ADDA functionality.
 * Scan through the [manual](../blob/master/doc/manual.pdf) to understand where to get more details if needed.
+
+## How to actually run ADDA? ##
+
+ADDA is a _console_ application, which should be run from a terminal (not by clicking the mouse). On Windows
+either use built-in `cmd.exe` or install one of Linux-type shells (like MSYS Bash or Git Bash) or FAR File Manager. Most simulation parameters are specified from the command line, try `adda -h` for a start. You can also run ADDA through a system call from any programming/scripting language.
 
 ## Do you have GUI/wrapper for ADDA? Can ADDA plot its results?
 
