@@ -53,6 +53,7 @@ The following are works in progress with varying degree of completeness. Use the
 * [_e_-DDA](http://faculty.washington.edu/masiello/Masiello_Group_Website/e-DDA.html) - DDA with electron excitation, simulates electron-energy loss spectroscopy (EELS) and cathodoluminescence (CL). Built upon DDSCAT 7.1.
 * [DDEELS](http://perso.fundp.ac.be/~lhenrard/ddeels/ddeels.php) - similar to the above (simulates EELS and CL), but independent of other codes. Lacks FFT acceleration, but can account for substrate through image approximation.
 * [VoxScatter](https://github.com/samuelpgroth/VoxScatter) - Matlab volume-integral-equation code. Can operate as standard DDA or as Method of Moments with evaluation of the double integrals of the Green's tensors. Employs circulant preconditioning.
+* [pyGDM](http://doi.org/10.17632/8wjcccv73j.1) - python/Fortran implementation of Green's dyadic method (equivalent to the DDA), uses matrix inversion instead of FFT and iterative solvers.
 
 See also
 
