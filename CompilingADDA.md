@@ -69,8 +69,8 @@ Note that multi-word value of `OPTIONS` need to be enclosed in quotes.
 |           | `CLFFT_APPLE`      | Uses built-in clFFT routines by Apple for OpenCL version (requires C++ compiler). This is recommended if you have problems [installing clFft](InstallingclFFT). |
 |           | `NO_GITHASH`        | Disables obtaining the current git hash of the source code during compilation. Use it only if the corresponding procedure causes any problems. |
 | `EXTRA_FLAGS` | any | Additional flags to be passed to the compiler (for all languages). For instance, `-m32` to compile 32-bit binaries in a 64-bit environment. |
-| `FFTW3_INC_PATH` | path | Path to FFTW3 headers. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system.                                |
-| `FFTW3_LIB_PATH` | path | Path to FFTW3 library. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system.                                |
+| `FFTW3_INC_PATH` | path | Path to directory with FFTW3 headers. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system.                                |
+| `FFTW3_LIB_PATH` | path | Path to directory with FFTW3 library. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system.                                |
 
 Although [Makefile](../blob/master/src/Makefile) contain options for several compilers, described above, the new releases are usually tested only with GNU and Intel compilers. So the options for other compilers may be outdated. If you modify these options to successfully compile the current version of ADDA, please communicate these modifications to the [discussion group](http://groups.google.com/group/adda-discuss), so they can be incorporated in future releases.
 
