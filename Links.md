@@ -28,6 +28,7 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
   * [DDA polyhedral targets](http://www.fisica.unam.mx/cecilia/codes.html) - a collection of codes to generate shape files of polyhedra.
   * [DDSCAT-tools](https://github.com/feranick/ddscat-tools) generate a sphere randomly covered by smaller spheres, and a slab with a sphere on top of it.
   * [ScatPy](https://github.com/hohlraum/ScatPy) generates and visualizes complex shapes (among others).
+  * [DDSCAT-inputgen](https://github.com/JustinEMoore/ddscat-inputgen) generates roughened spheres and spheroids, 
 * Python scripts to visualize particle shape, colored by x-position, [using Matplotlib](https://qiita.com/7of9/items/0ae5d739dd7276f3e1ca) or [using Povray](https://qiita.com/7of9/items/383dd7ffc630b31db082) (the latter is much faster).
 * [T-DDA](http://faculty.washington.edu/masiello/Masiello_Group_Website/T-DDA.html) - a code to compute the steady-state temperature distribution for a set of nanoparticles in a host medium. It starts from distributed absorption (heat) rates that can be computed by any standard DDA code, including ADDA (the code itself doesn't include DDA simulations). Those absorption rates are related to internal fields, but the specific input file format is not specified.
 
@@ -51,8 +52,8 @@ The following are works in progress with varying degree of completeness. Use the
 * [DDA-GPU](https://github.com/steffen-kiess/dda) - GPU-accelerated (using OpenCL) DDA code. Algorithms are partly based on ADDA.
 * [DDA-SI](https://scattport.org/index.php/light-scattering-software/volume-integral/list/448-dda-si-home-page) - Matlab DDA code which includes surface interaction (by Sommerfeld integrals), but lacks FFT acceleration.
 * [DDA_MATLAB](https://github.com/MasoudShabani/DDA_MATLAB) - basic DDA implementation on Matlab, which uses FFT and GPU.
-* [_e_-DDA](http://faculty.washington.edu/masiello/Masiello_Group_Website/e-DDA.html) - DDA with electron excitation, simulates electron-energy loss spectroscopy (EELS) and cathodoluminescence (CL). Built upon DDSCAT 7.1.
-* [DDEELS](http://perso.fundp.ac.be/~lhenrard/ddeels/ddeels.php) - similar to the above (simulates EELS and CL), but independent of other codes. Lacks FFT acceleration, but can account for substrate through image approximation.
+* [_e_-DDA](http://faculty.washington.edu/masiello/Masiello_Group_Website/e-DDA.html) - DDA with electron excitation, simulates electron-energy loss spectroscopy (EELS) and cathodoluminescence (CL). Must be combined with [DDSCAT 7.1](https://code.google.com/archive/p/ddscat/downloads?page=2). Alternatively, there is an [updated version](https://github.com/gravitationalwave01/eDDA), already bundled with DDSCAT 7.3.
+* [DDEELS](http://perso.fundp.ac.be/~lhenrard/ddeels/ddeels.php) - similar to the above (simulates EELS and CL), but independent of other codes. Lacks FFT acceleration, but can account for substrate through image approximation. (link is broken, see [archive](https://web.archive.org/web/20190904071307/http://perso.fundp.ac.be/~lhenrard/ddeels/ddeels.php))
 * [VoxScatter](https://github.com/samuelpgroth/VoxScatter) - Matlab volume-integral-equation code. Can operate as standard DDA or as Method of Moments with evaluation of the double integrals of the Green's tensors. Employs circulant preconditioning.
 * [MARIE](https://github.com/thanospol/MARIE) - Matlab volume-integral-equation code, specialized for magnetic resonance imaging. Contains GUI.
 * [pyGDM](https://pypi.org/project/pyGDM2) - python/Fortran implementation of Green's dyadic method (equivalent to the DDA), uses matrix inversion instead of FFT and iterative solvers.
