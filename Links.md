@@ -36,7 +36,7 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
 
 The following are works in progress with varying degree of completeness. Use them at your own risk and refer to corresponding developers for further information. Due to the nature of project-driven scientific software, some of them stay dormant for years, but we still hope to merge them into the `master` repository someday.
 
-* Simulations of electron-energy-loss spectroscopy (EELS) - [branch eels](../tree/eels), [#129](../issues/129).
+* Simulations of electron-energy-loss spectroscopy (EELS) - [branch eels](../tree/eels), [#155](../issues/155).
 * Improved (potentially) FCD formulation - [branch ifcd](../tree/ifcd).
 * OpenCL acceleration for the Sparse mode - [branch sparse_ocl](../tree/sparse_ocl).
 * Weighted discretization - [branch wd](../tree/wd), [#12](../issues/12).
