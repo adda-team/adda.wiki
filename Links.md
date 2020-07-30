@@ -42,6 +42,7 @@ The following are works in progress with varying degree of completeness. Use the
 * OpenCL acceleration for the Sparse mode - [branch sparse_ocl](../tree/sparse_ocl).
 * Weighted discretization - [branch wd](../tree/wd), [#12](../issues/12).
 * NetCDF support and front-end - described in [report](https://www.archer.ac.uk/community/eCSE/eCSE07-12/eCSE_Final_Report.pdf), partly reflected at the [fork](https://github.com/cirrusUH/adda).
+* Optimized calculation of Sommerfeld integrals (makes it negligibly fast for most problems) - [fork](https://github.com/anna-ae/adda), [#176](../issues/176).
 
 # Other related (DDA) codes
 
