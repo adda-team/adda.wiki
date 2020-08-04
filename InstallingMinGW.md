@@ -49,7 +49,7 @@ Make sure that all necessary external packages are installed, such as [FFTW3](In
 
 To avoid need to manually specify include and library paths for external packages in makefiles, do the following (partly based on [MinGW instructions](http://www.mingw.org/wiki/SpecsFileHOWTO)):
 
-* For the following folders `C:\msys\local\include` and `C:\msys\local\lib` need to exist and contain headers and libraries of external packages, respectively. The recommended option is to keep packages intact but create symbolic links (using 64-bit console with administrative privileges), for example:
+* The following folders `C:\msys\local\include` and `C:\msys\local\lib` need to exist and contain headers and libraries of external packages, respectively. The recommended option is to keep packages intact but create symbolic links (using 64-bit console with administrative privileges), for example:
   ```bat
   cd C:\msys\local
   mklink /D include\fftw ..\fftw-3.3.5
