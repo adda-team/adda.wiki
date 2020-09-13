@@ -1,4 +1,4 @@
-Below we list journal papers that use results of simulations using ADDA. They are sorted by authors' last names within each year; the latter are listed in reverse chronological order. Those (review) papers, which only mention ADDA, are not included. The list is updated in bulk approximately once a year. If you know a missing paper from previous years, please [create an issue](../issues/new). Similar list of papers with full bibliographic data can be found in [Zotero library](http://www.zotero.org/myurkin/items/collectionKey/QF45ITEJ/order/date/sort/desc).
+Below we list journal papers that use results of simulations using ADDA. They are sorted by authors' last names within each year; the latter are listed in reverse chronological order. Those (review) papers, which only mention ADDA, are not included. The list is updated in bulk approximately once a year (but a few recent years are currently missing). If you know a missing paper from previous years, please [create an issue](../issues/new). Similar list of papers with full bibliographic data can be found in [Zotero library](http://www.zotero.org/myurkin/items/collectionKey/QF45ITEJ/order/date/sort/desc).
 
 <!-- toc -->
 
@@ -16,6 +16,10 @@ Below we list journal papers that use results of simulations using ADDA. They ar
 - [2005 and earlier (11)](#2005-and-earlier-11)
 
 <!-- tocstop -->
+
+Based on this publications ADDA has been used in 29 countries, as shown in the following map.
+
+[![ADDA usage around the world](img/adda_map.png)](http://scattering.ru/adda_map.html)
 
 # 2016 (38)
 
