@@ -53,7 +53,7 @@ The following are works in progress with varying degree of completeness. Use the
 * [IF-DDA](https://github.com/pchaumet/IF-DDA) - idiot-friendly DDA, a Fortran code (uses FFT and OpenMP) with GUI front end.
 * [DDA-GPU](https://github.com/steffen-kiess/dda) - GPU-accelerated (using OpenCL) DDA code. Algorithms are partly based on ADDA.
 * [DDA-SI](https://scattport.org/index.php/light-scattering-software/volume-integral/list/448-dda-si-home-page) - Matlab DDA code which includes surface interaction (by Sommerfeld integrals), but lacks FFT acceleration.
-* [DDA_MATLAB](https://github.com/MasoudShabani/DDA_MATLAB) - basic DDA implementation on Matlab, which uses FFT and GPU.
+* [MPDDA](https://github.com/MasoudShabani/MPDDA-1.0) - basic DDA implementation on Matlab, which uses FFT and GPU.
 * [_e_-DDA](http://faculty.washington.edu/masiello/Masiello_Group_Website/e-DDA.html) - DDA with electron excitation, simulates electron-energy loss spectroscopy (EELS) and cathodoluminescence (CL). Built upon DDSCAT 7.1. There is also an [outdated fork](https://github.com/gravitationalwave01/eDDA), built upon DDSCAT 7.3.
 * [DDEELS](https://perso.unamur.be/~lhenrard/ddeels/ddeels.php) - similar to the above (simulates EELS and CL), but independent of other codes. Lacks FFT acceleration, but can account for substrate through image approximation.
 * [VoxScatter](https://github.com/samuelpgroth/VoxScatter) - Matlab volume-integral-equation code. Can operate as standard DDA or as Method of Moments with evaluation of the double integrals of the Green's tensors. Employs circulant preconditioning.
