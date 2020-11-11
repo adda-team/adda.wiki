@@ -31,7 +31,6 @@ To be able to compile ADDA on Windows you need to install MinGW-w64 and MSYS. Us
 Finally, setup the environment:
 
 * Add `C:\msys\bin` and corresponding mingw-w64 folder, e.g. `C:\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin`, to Windows environmental variable `PATH`.
-* Change `FLIBS += -lgfortran` to `FLIBS += -lgfortran -lquadmath` in `Makefile` (this is required by the modern gcc versions and should be corrected with the next ADDA release)
 
 Now you are ready to compile ADDA from a console. The only drawback of the concise procedure, described above, is that you need to manually specify include and library paths for external packages, such as [FFTW3](InstallingFFTW3), in makefiles. 
 
