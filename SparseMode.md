@@ -17,13 +17,13 @@ The inability to use FFT usually causes a speed hit, but the computer memory foo
 
 # Compiling ADDA in sparse mode
 
-Due to the different data model used in sparse mode, it has to be enabled when compiling ADDA. Use the option `SPARSE` to the makefile to build ADDA in sparse mode. If you use `gcc` and your hardware supports SSE3 (if you do not know, it probably does - just remove the option if you encounter problems), it is also recommended that you use the `USE_SSE3` option. That is: compile ADDA using
+Due to the different data model used in sparse mode, it has to be enabled when compiling ADDA. Use the option `SPARSE` to the makefile to build ADDA in sparse mode. That is: compile ADDA using
 ```
-make seq OPTIONS="SPARSE USE_SSE3"
+make seq OPTIONS=SPARSE
 ```
 (sequential mode) or
 ```
-make mpi OPTIONS="SPARSE USE_SSE3"
+make mpi OPTIONS=SPARSE
 ```
 (MPI parallel mode).
 
