@@ -1,17 +1,18 @@
-The following guidelines are bases on FFTW version 3.2.2.
+[FFTW3 library](http://www.fftw.org) provides the default way to perform the FFTs in ADDA, significantly outperforming alternative built-in algorithm. Its installation is straightforward and therefore is _highly_ recommended. The following guidelines are bases on FFTW version 3.2.2.
 
 <!-- toc -->
 
 - [Unix](#unix)
+- [macOS](#macos)
 - [Windows](#windows)
 
 <!-- tocstop -->
 
 # Unix
 
-The installation of [FFTW3](http://www.fftw.org) on any Unix system is straightforward and therefore is _highly recommended_, since it greatly improves the performance of ADDA. The easiest is to [install FFTW3 for the entire system](http://www.fftw.org/fftw3_doc/Installation-on-Unix.html), using `root` account. Moreover, it is available as a standard package in many Unix/Linux distributions (be sure to also install development package, which includes headers). On Ubuntu install the package [libfftw3-dev](https://packages.ubuntu.com/bionic/libfftw3-dev)
+The easiest is to install a package, available in many Unix/Linux distributions (be sure to also install development package, which includes headers). On Ubuntu install the package [libfftw3-dev](https://packages.ubuntu.com/bionic/libfftw3-dev)
 
-If `root` is unavailable, FFTW3 can also be installed under any user account as follows:
+Alternatively, you may compile it yourself. You may [install FFTW3 for the entire system](http://www.fftw.org/fftw3_doc/Installation-on-Unix.html), using the `root` account. Alternatively, if `root` is unavailable, FFTW3 can be installed under any user account as follows:
 
 * Download the [latest version of FFTW3](http://www.fftw.org/download.html)
 * Unpack it, cd into its directory, and type
@@ -25,7 +26,10 @@ If `root` is unavailable, FFTW3 can also be installed under any user account as 
   ```
 * Modify the initialization of internal variables `FFTW3_INC_PATH` and `FFTW3_LIB_PATH` in the `Makefile`, as described in [CompilingADDA](CompilingADDA).
 
-[Installation of FFTW3 on non-Unix systems](http://www.fftw.org/fftw3_doc/Installation-on-non_002dUnix-systems.html) is slightly more complicated.
+# macOS
+
+* Get [the package from Homebrew](https://formulae.brew.sh/formula/fftw) or other package manager.
+* Otherwise, follow the [Unix instructions](#unix).
 
 # Windows
 

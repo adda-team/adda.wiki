@@ -1,5 +1,3 @@
-
-
 <!-- toc -->
 
 - [Introduction](#introduction)
@@ -17,24 +15,26 @@ Position yourself in the `src/` directory of the [ADDA package](PackageDescripti
 | Target | Description |
 |:-------|:------------|
 | `all` | The default target (if none is specified). Invokes `seq`, `mpi`, and `ocl`. |
-| `seq` | Compiles sequential executable of ADDA.                                   |
-| `mpi` | Compiles parallel ([MPI](http://www.mpi-forum.org/)) executable of ADDA.  |
-| `ocl` | Compiles [OpenCL](http://www.khronos.org/opencl/) (GPU accelerated) executable of ADDA |
+| `seq` | Compiles sequential executable of ADDA. |
+| `mpi` | Compiles parallel ([MPI](http://www.mpi-forum.org/)) executable of ADDA. |
+| `ocl` | Compiles [OpenCL](http://www.khronos.org/opencl/) (GPU accelerated) executable of ADDA. |
 | `cleanfull` | Removes all files produced during compilation and ADDA runs. Invokes `clean` and `cleanruns`. |
-| `clean`     | Removes all files produced during compilation. Invokes `cleanseq`, `cleanmpi`, and `cleanocl`.  |
-| `cleanseq`  | Removes files produced during compilation of sequential version (located in `src/seq/`).        |
-| `cleanmpi`  | Removes files produced during compilation of MPI version (located in `src/mpi/`).               |
-| `cleanocl`  | Removes files produced during compilation of OpenCL version (located in `src/ocl/`).            |
+| `clean`     | Removes all files produced during compilation. Invokes `cleanseq`, `cleanmpi`, and `cleanocl`. |
+| `cleanseq`  | Removes files produced during compilation of sequential version (located in `src/seq/`). |
+| `cleanmpi`  | Removes files produced during compilation of MPI version (located in `src/mpi/`). |
+| `cleanocl`  | Removes files produced during compilation of OpenCL version (located in `src/ocl/`). |
 | `cleanruns` | Removes all files produced during ADDA runs. Invokes `cleanrunsseq`, `cleanrunsmpi`, and `cleanrunsocl`. |
-| `cleanrunsseq` | Removes files produced during run of sequential version (located in `src/seq/`).                           |
-| `cleanrunsmpi` | Removes files produced during run of MPI version (located in `src/mpi/`).                                  |
-| `cleanrunsocl` | Removes files produced during run of OpenCL version (located in `src/ocl/`).                               |
+| `cleanrunsseq` | Removes files produced during run of sequential version (located in `src/seq/`). |
+| `cleanrunsmpi` | Removes files produced during run of MPI version (located in `src/mpi/`). |
+| `cleanrunsocl` | Removes files produced during run of OpenCL version (located in `src/ocl/`). |
 
 The [Makefile](../blob/master/src/Makefile) is designed to work out-of-box on many systems using [GNU compilers](http://www.gnu.org/software/gcc/) (intercompatible versions of `gcc` and `gfortran` are required). However, [FFTW3 package need to be installed](InstallingFFTW3) on your system. Moreover, MPI version of ADDA requires [installed MPI implementation](InstallingMPI). Using the latter, ADDA can run both on multiprocessor systems (clusters) and on multicore processors of a single PC, as well as on heterogeneous hardware.
 
 The OpenCL version of ADDA is designed to use graphic cards (GPUs) to accelerate computations. It requires [OpenCL environment](OpenCL) and [clFFT library](InstallingclFFT) (alternatively, slower built-in OpenCL FFT routines can be used). The future goal is to make OpenCL version capable of running on other compatible hardware, including hybrid CPU-GPUs and [Cell processors](http://en.wikipedia.org/wiki/Cell_(microprocessor)).
 
-ADDA is fully ready for 64-bit mode, which allows it to use practically unlimited memory per single process. Moreover, it will automatically compile as such in a 64-bit operating system.
+Note that the abovementioned dependencies can be installed with a few command lines, using package managers on Unix and macOS systems. See the corresponding wiki pages for details. An issue with `libgfortran` on macOS is described [below](#different-platforms).
+
+Finally, we recommend to compile and run ADDA on a 64-bit operating system to avoid any limitations on memory usage.
 
 # Compilation options
 
@@ -46,13 +46,13 @@ Note that multi-word value of `OPTIONS` need to be enclosed in quotes.
 
 | **Name** | **Value** | **Description** |
 |:---------|:----------|:----------------|
-| `COMPILER` | one of    |                 |
-|          | `gnu`     | [GNU compilers](http://www.gnu.org/software/gcc/). The default value. |
-|          | `intel`   | [Intel compilers](http://software.intel.com/en-us/intel-compilers/). There are [problems](../issues/146) with v.11.1. |
-|          | `compaq`  | [Compaq compilers](http://h30266.www3.hpe.com/odl/vax/progtool/cpqc64/5492P.htm). Has not been recently tested, hence may need modification of compiler flags. |
-|          | `ibm`     | [IBM compilers](https://www.ibm.com/us-en/marketplace/ibm-compilers). Has not been recently tested, hence may need modification of compiler flags. |
-|          | `hpux`    | Specific options for HP-UX ia64 environment |
-|          | `other`   | Use this if none of the above works. Need manual specification of compiler flags (see below). |
+| `COMPILER` | one of   | |
+|            | `gnu`    | [GNU compilers](http://www.gnu.org/software/gcc/). The default value. |
+|            | `intel`  | [Intel compilers](http://software.intel.com/en-us/intel-compilers/). There are [problems](../issues/146) with v.11.1. |
+|            | `compaq` | [Compaq compilers](http://h30266.www3.hpe.com/odl/vax/progtool/cpqc64/5492P.htm). Has not been recently tested, hence may need modification of compiler flags. |
+|            | `ibm`    | [IBM compilers](https://www.ibm.com/us-en/marketplace/ibm-compilers). Has not been recently tested, hence may need modification of compiler flags. |
+|            | `hpux`   | Specific options for HP-UX ia64 environment |
+|            | `other`  | Use this if none of the above works. Need manual specification of compiler flags (see below). |
 | `OPTIONS` | any combination of | |
 |           | `DEBUG`            | Turns on producing debug symbols (`-g`) and warnings by the compiler and slightly reduces optimization level. This option is irrelevant, if `DEBUGFULL` is used. |
 |           | `DEBUGFULL`        | Same as `DEBUG`, but turns off optimization completely and turns on additional diagnostic messages in the source code. |
@@ -67,12 +67,13 @@ Note that multi-word value of `OPTIONS` need to be enclosed in quotes.
 |           | `SPARSE`           | Compile ADDA in SparseMode (non-FFT). |
 |           | `USE_SSE3`         | Enable SSE3 optimizations for the `gcc` compiler and hardware that supports it (most hardware do nowadays). This is used for the calculation of the dipole interaction term, and may yield [minor acceleration](../issues/260) when used in conjunction with the `SPARSE` option (#sse). In normal mode the benefits are negligible. |
 |           | `CLFFT_APPLE`      | Uses built-in clFFT routines by Apple for OpenCL version (requires C++ compiler). This is recommended if you have problems [installing clFft](InstallingclFFT). |
-|           | `NO_GITHASH`        | Disables obtaining the current git hash of the source code during compilation. Use it only if the corresponding procedure causes any problems. |
-| `EXTRA_FLAGS` | any | Additional flags to be passed to the compiler (for all languages). For instance, `-m32` to compile 32-bit binaries in a 64-bit environment. |
-| `FFTW3_INC_PATH` | path | Path to directory with FFTW3 headers. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system.                                |
-| `FFTW3_LIB_PATH` | path | Path to directory with FFTW3 library. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system.                                |
+|           | `NO_GITHASH`       | Disables obtaining the current git hash of the source code during compilation. Use it only if the corresponding procedure causes any problems. |
+| `EXTRA_FLAGS`    | any  | Additional flags to be passed to the compiler (for all languages). For instance, `-m32` to compile 32-bit binaries in a 64-bit environment. |
+| `FFTW3_INC_PATH` | path | Path to directory with FFTW3 headers. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system. |
+| `FFTW3_LIB_PATH` | path | Path to directory with FFTW3 library. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system. |
+| `FORT_LIB_PATH`  | path | Path to directory with Fortran libraries. Usually not needed, except for macOS. |
 
-Although [Makefile](../blob/master/src/Makefile) contain options for several compilers, described above, the new releases are usually tested only with GNU and Intel compilers. So the options for other compilers may be outdated. If you modify these options to successfully compile the current version of ADDA, please communicate these modifications to the [discussion group](http://groups.google.com/group/adda-discuss), so they can be incorporated in future releases.
+Although [Makefile](../blob/master/src/Makefile) contain options for several compilers, described above, the new releases are usually tested only with GNU compilers. So the options for other compilers may be outdated. If you modify these options to successfully compile the current version of ADDA, please communicate these modifications to the [discussion group](http://groups.google.com/group/adda-discuss), so they can be incorporated in future releases.
 
 To use `COMPILER=other` one should manually add definitions of corresponding compiler flags to the [Makefile](../blob/master/src/Makefile), according to the pattern used for predefined compilers, after the line
 ```
@@ -88,8 +89,15 @@ When asked to repeat compilation, `make` automatically determines, which source 
 
 # Different platforms
 
-ADDA is intended to be portable to as wide range of platforms as possible. There are only two operating-system-dependent aspects of ADDA: precise timing and file locking. Both are optional (controlled by compilation flags, see above) and should be functional on any Windows or POSIX-compliant (Unix) operating system.
+ADDA is intended to be portable to as wide range of platforms as possible. There are only two operating-system-dependent aspects of ADDA: precise timing and file locking. Both are optional (controlled by compilation flags, see above) and should be functional on any Windows or POSIX-compliant (Unix, macOS) operating system.
 
-GNU `make` and GNU compiler collection has been ported to a wide variety of platforms (including Windows). This makes it possible to compile ADDA on all of these platforms exactly as described above. If for some reason it doesn't work, one may compile all source files (with maximum possible optimizations) and link them into an executable. In that case adjusting some of compilation options is possible by uncommenting defines in corresponding header files (see comments in the [Makefile](../blob/master/src/Makefile)).
+GNU `make` and GNU compiler collection has been ported to a wide variety of platforms (including Windows). This makes it possible to compile ADDA on all of these platforms exactly as described above. 
+
+There is, however, an [issue for macOS](https://github.com/Homebrew/legacy-homebrew/issues/8539) - standard installation of `gfortran` (e.g., [through Homebrew](https://formulae.brew.sh/cask/gfortran)) does not specify search path for Fortran libraries in the environment. Thus, you may get errors during linking of ADDA. To fix it set the variable `FORT_LIB_PATH`. See above for details, but one of the quick options is to try the following command:
+```
+make ... FORT_LIB_PATH=/usr/local/gfortran/lib
+```
 
 If you wish to compile ADDA on Windows, we recommend using [MinGW-w64](http://mingw-w64.sourceforge.net/) environment and provide [detailed instructions](InstallingMinGW) for that. However, a simpler option is to use precompiled [executables for Windows](PackageDescription#windows-executables), which are available for [downloading](../releases).
+
+If all of the above doesn't work, one may compile all source files (with maximum possible optimizations) and link them into an executable. In that case adjusting some of compilation options is possible by uncommenting defines in corresponding header files (see comments in the [Makefile](../blob/master/src/Makefile)).

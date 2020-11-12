@@ -4,6 +4,7 @@
 
 - [Introduction](#introduction)
 - [Unix](#unix)
+- [macOS](#macos)
 - [Windows](#windows)
 
 <!-- tocstop -->
@@ -14,24 +15,24 @@ If you plan to run ADDA on a cluster, MPI is probably already installed on your 
 
 ADDA will run on any hardware compatible with MPI, but, in principle, it may run more efficiently on hardware with shared memory address space, e.g. multi-core PCs. However, such hardware also has its drawbacks, e.g. the performance may be limited by memory access speed. A few tests performed on different computers showed that currently using two cores of a dual-core PC results in computational time from 60% to 75% of that for sequential execution on the same machine. We plan to optimize ADDA specifically for such hardware, using e.g. [OpenMP](http://www.openmp.org/).
 
-If you plan to run a parallel version of ADDA on a single computer using a multi-core processor, you need first to install some implementation of MPI. Installation instruction can be found in the manual of a particular MPI package. In the following we briefly describe examples of installation of [MPICH2](http://www.mcs.anl.gov/research/projects/mpich2/) on Unix and Windows. MPICH2 has a lot of advanced features, like combining several single- and multi-core computers in a cluster. However, we do not discuss it here. These guidelines are based on MPICH2 version 1.4.
+If you plan to run a parallel version of ADDA on a single computer using a multi-core processor, you need first to install some implementation of MPI. Installation instruction can be found in the manual of a particular MPI package. In the following we briefly describe several examples for various operating systems. Note that modern MPI implementations, such as [MPICH](https://www.mpich.org/) and [Open MPI](https://www.open-mpi.org/) have a lot of advanced features, like combining several single- and multi-core computers in a cluster, which are not discussed here.
 
 # Unix
 
-In many popular Unix distributions, MPICH2 can be installed through the package manager - see [the full list](http://www.mcs.anl.gov/research/projects/mpich2/downloads/index.php?s=downloads).
+The easiest is to install MPICH or Open MPI (or other implementation) through the package manager - see, e.g., [the full list for MPICH](https://www.mpich.org/downloads/).
 
-A detailed description for compiling MPICH2 yourself are given in its [Installer's Guide](http://www.mcs.anl.gov/research/projects/mpich2/documentation/index.php?s=docs), see especially Section 2.2 "From A Standing Start to Running an MPI Program". Below we summarize the most important points.
+Alternatively, here is a brief instructions for compiling MPICH yourself. Note, however, that they were tested on old [version 2-1.4](http://www.mpich.org/static/downloads/1.4/), but should work similarly for later versions as well. A detailed description for compiling MPICH yourself are given in its [Installer's Guide](https://www.mpich.org/documentation/guides/), see especially Section 2.2 "From A Standing Start to Running an MPI Program". Below we summarize the most important points.
 
-* [Download the source code](http://www.mcs.anl.gov/research/projects/mpich2/downloads/index.php?s=downloads) of MPICH2 and unzip it.
+* [Download the source code](https://www.mpich.org/downloads/) of MPICH and unzip it.
 * If you are installing MPI under a user account, choose installation directory and create it, for instance:
   ```
-  mkdir $HOME/mpich2-install
+  mkdir $HOME/mpich-install
   ```
-* Cd into the directory with MPICH2 source (which we here use also as a build directory) and type
+* Cd into the directory with MPICH source (which we here use also as a build directory) and type
   ```
-  configure -prefix=$HOME/mpich2-install -enable-fast
+  configure -prefix=$HOME/mpich-install -enable-fast
   ```
-  where `-prefix` specifies installation directory, and `-enable-fast` is recommended for production runs (at expense of some error reporting). Other useful configuration options to consider can be found in the [Installer's Guide](http://www.mcs.anl.gov/research/projects/mpich2/documentation/index.php?s=docs).
+  where `-prefix` specifies installation directory, and `-enable-fast` is recommended for production runs (at expense of some error reporting). Other useful configuration options to consider can be found in the [Installer's Guide](https://www.mpich.org/documentation/guides/).
 * Type
   ```
   make
@@ -39,15 +40,22 @@ A detailed description for compiling MPICH2 yourself are given in its [Installer
   ```
 * Add corresponding `bin` directory to the `$PATH`. For example, if you are using BASH, add
   ```
-  export PATH=$HOME/mpich2-install/bin:$PATH
+  export PATH=$HOME/mpich-install/bin:$PATH
   ```
   to your `.bash_profile` and relogin. Now you should be able to [compile MPI-version of ADDA](CompilingADDA) using `mpicc` (automatically detected by the `Makefile`) and run it using `mpiexec`.
 
+# macOS
+  
+* Get [MPICH](https://formulae.brew.sh/formula/mpich) or [Open MPI](https://formulae.brew.sh/formula/open-mpi) package from Homebrew or other package manager.
+* Otherwise, follow the [Unix instructions](#unix).  
+
 # Windows
 
-MPICH2 [Installer's Guide](http://www.mcs.anl.gov/research/projects/mpich2/documentation/index.php?s=docs) contains instructions for Windows - Section 9 "Windows Version". However, they seem somewhat incomplete in comparison with the following practical guide.
+The following guidelines may be outdated - they are based on MPICH2 v. 1.4, while later versions of MPICH2 (or MPICH) seem to lack native support for Windows. We plan to provide instructions for its predecessor - [Microsoft MPI (MS-MPI)](https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi) soon.
 
-* [Download the installer](http://www.mcs.anl.gov/research/projects/mpich2/downloads/index.php?s=downloads) of MPICH2 for your combination of Windows and hardware and install it. These instructions are based on an old [version 1.4](http://www.mpich.org/static/downloads/1.4/). 
+[MPICH2 Installer's Guide](https://www.mpich.org/static/downloads/1.4/mpich2-1.4-installguide.pdf) contains instructions for Windows - Section 9 "Windows Version". However, they seem somewhat incomplete in comparison with the following practical guide.
+
+* [Download the installer](https://www.mpich.org/static/downloads/1.4/) of MPICH2 for your combination of Windows and hardware and install it.
 * Add `bin` subdirectory to Windows environmental variable `PATH`. This will give you direct access to `mpiexec` and `smpd`.
 * On some systems you may need to manually install `smpd` as a system service (check `smpd -status`). For that open Windows console (`cmd`) with administrator's privileges (e.g. right-clicking on its icon and choosing corresponding option). Then run
   ```

@@ -3,6 +3,7 @@
 <!-- toc -->
 
 - [Unix](#unix)
+- [macOS](#macos)
 - [Windows](#windows)
 
 <!-- tocstop -->
@@ -25,6 +26,11 @@ To obtain headers and libraries there are several options:
   * update the environment:
     * add headers location to environmental variables `C_INCLUDE_PATH` and `CPLUS_INCLUDE_PATH` and libraries location - to `LIBRARY_PATH` and `LD_LIBRARY_PATH` (for linking and runtime). Setting `LD_LIBRARY_PATH` can be replaced by modifying `/etc/ld.so.conf`, which sometimes is done automatically during driver installation.
     * or specify paths to corresponding `include` and `lib` folders in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA). You may also need updating `LD_LIBRARY_PATH` as described above.
+    
+# macOS
+
+* OpenCL [should be available](https://developer.apple.com/opencl/) without any efforts.
+* If any issues arise, see the [Unix instructions](#unix).
 
 # Windows
 

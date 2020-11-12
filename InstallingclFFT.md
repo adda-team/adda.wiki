@@ -1,8 +1,9 @@
-clFFT library provides the default way to perform the FFTs in OpenCL version of ADDA. This library already significantly outperforms the built-in Apple clFFT routines and is expected to develop further. Therefore, its use on any system with GPU is highly recommended. The following guidelines are based on clFFT version 2.12.2.
+[clFFT library](https://github.com/clMathLibraries/clFFT) provides the default way to perform the FFTs in OpenCL version of ADDA. This library already significantly outperforms the built-in Apple clFFT routines and is expected to develop further. Therefore, its use on any system with GPU is highly recommended. The following guidelines are based on clFFT version 2.12.2.
 
 <!-- toc -->
 
 - [Unix](#unix)
+- [macOS](#macos)
 - [Windows](#windows)
 
 <!-- tocstop -->
@@ -18,6 +19,11 @@ clFFT library provides the default way to perform the FFTs in OpenCL version of 
   ```
   LDLIBS += -lpthread
   ```
+
+# macOS
+
+* Get [the package from Homebrew](https://formulae.brew.sh/formula/clfft) or other package manager.
+* Otherwise, follow the [Unix instructions](#unix).
 
 # Windows
 
