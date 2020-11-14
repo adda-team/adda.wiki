@@ -10,9 +10,9 @@
 
 # Unix
 
-The easiest is to install a package, available in many Unix/Linux distributions (be sure to also install development package, which includes headers). On Ubuntu install the package [libfftw3-dev](https://packages.ubuntu.com/bionic/libfftw3-dev)
+The easiest is to install a package, available in many Unix/Linux distributions (be sure to also install development package, which includes headers). On Ubuntu install the package [libfftw3-dev](https://packages.ubuntu.com/bionic/libfftw3-dev).
 
-Alternatively, you may compile it yourself. You may [install FFTW3 for the entire system](http://www.fftw.org/fftw3_doc/Installation-on-Unix.html), using the `root` account. Alternatively, if `root` is unavailable, FFTW3 can be installed under any user account as follows:
+Alternatively, you may compile it yourself. You may [install FFTW3 for the entire system](http://www.fftw.org/fftw3_doc/Installation-on-Unix.html), using the `root` account. Alternatively, if `root` is unavailable, FFTW3 can be installed under any user account (in `$HOME` directory) as follows:
 
 * Download the [latest version of FFTW3](http://www.fftw.org/download.html)
 * Unpack it, cd into its directory, and type
