@@ -54,7 +54,7 @@ Development of ADDA is focused on its core functionality (that is efficient and 
 * Look at the list of known bugs at the [issue tracker](../labels/bug), maybe your bug is already known.
 * Try to understand how exactly the bug occurs, write down the sequence of actions that lead to it.
 * Please try to localize the bug, i.e. try to remove as much command line parameters as possible without removing the bug. Also try to use default versions of input files, which you have modified.
-* [Submit your bug](../issues/new) to the issue tracker, including input files and `Makefile` that you used for compilation. Do not forget to include all the relevant output files, at least `log`. Please also include a brief description of your operation system and hardware. We will try to fix the bug as soon as possible.
+* [Submit your bug](../issues/new) to the issue tracker, including input files and makefiles that you used for compilation (if you changed any of the latter). Do not forget to include all the relevant output files, at least `log`. Please also include a brief description of your operation system and hardware. We will try to fix the bug as soon as possible.
 
 # Defining scattering problem
 

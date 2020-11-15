@@ -42,7 +42,7 @@ Alternatively, here is a brief instructions for compiling MPICH yourself. Note, 
   ```
   export PATH=$HOME/mpich-install/bin:$PATH
   ```
-  to your `.bash_profile` and relogin. Now you should be able to [compile MPI-version of ADDA](CompilingADDA) using `mpicc` (automatically detected by the `Makefile`) and run it using `mpiexec`.
+  to your `.bash_profile` and relogin. Now you should be able to [compile MPI-version of ADDA](CompilingADDA) using `mpicc` (automatically detected by [mpi/Makefile](../blob/master/src/mpi/Makefile)) and run it using `mpiexec`.
 
 # macOS
   
@@ -70,4 +70,4 @@ The above actions are necessary to use precompiled `adda_mpi`, included in [Wind
 
 * Since Windows package of MPICH2 does not contain compiler wrapper `mpicc`, either
   * follow the [advanced instructions](InstallingMinGW#advanced-options) of setting up the MinGW/MSYS environment.
-  * or specify paths to `include` and `lib` subdirectories of MPICH2 directory in file `src/mpi/Makefile`, as described in [CompilingADDA](CompilingADDA).
+  * or specify paths to `include` and `lib` subdirectories of MPICH2 directory in  [mpi/Makefile](../blob/master/src/mpi/Makefile), as described in [CompilingADDA](CompilingADDA).

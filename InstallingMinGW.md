@@ -35,8 +35,8 @@ Finally, setup the environment:
 Now you are ready to compile ADDA from a console. The only drawback of the concise procedure, described above, is that you need to manually specify include and library paths for external packages, such as [FFTW3](InstallingFFTW3), in makefiles. 
 
 Concerning the consoles, we have tested standard `cmd`, as well as `sh` from `C:\msys\bin`. There are some issues with other ones:
-* Built-in console of [Far Manager](https://www.farmanager.com) (v3.0 x64) breaks the compilation, since it somehow cause modification of `$(MAKE)` in `Makefile`. A workaround is to run `sh -c "make ..."`.
-* Git Bash (installed with [Git for Windows](https://git-scm.com/download/win)) breaks compilation in OpenCL mode, probably due to some inconsistent handling of line endings when `sed ...` is applied to `oclkernels.cl` in `ocl/Makefile`.
+* Built-in console of [Far Manager](https://www.farmanager.com) (v3.0 x64) breaks the compilation, since it somehow cause modification of `$(MAKE)` in [Makefile](../blob/master/src/Makefile). A workaround is to run `sh -c "make ..."`.
+* Git Bash (installed with [Git for Windows](https://git-scm.com/download/win)) breaks compilation in OpenCL mode, probably due to some inconsistent handling of line endings when `sed ...` is applied to `oclkernels.cl` in [ocl/Makefile](../blob/master/src/ocl/Makefile).
 
 # Advanced options
 

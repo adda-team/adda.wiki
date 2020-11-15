@@ -8,7 +8,7 @@
 
 # Introduction
 
-The simplest way to compile ADDA is using the provided `Makefile`. This can be done on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed, which includes but not limited to almost all Unix-type systems. Core parts of ADDA are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below).
+The simplest way to compile ADDA is using the provided makefiles. This can be done on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed, which includes but not limited to almost all Unix-type systems. Core parts of ADDA are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below).
 
 Position yourself in the `src/` directory of the [ADDA package](PackageDescription) and type `make seq`, `make mpi`, or `make ocl` to compile the sequential, MPI, or OpenCL version respectively (on some systems, GNU `make` is available under a different name, e.g. `gmake`) . Compiled executables are then `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl` respectively. Full list of possible targets (arguments to `make`) is the following:
 
@@ -85,7 +85,7 @@ If compilation of MPI version does not work out-of-box, you may need to modify [
 
 If compilation of OpenCL version does not work out-of-box, you may need to modify [ocl/Makefile](../blob/master/src/ocl/Makefile) to explicitly specify paths to headers and libraries. For this uncomment and adjust lines starting with `CFLAGS += -I` and `LFLAGS += -L` accordingly. Please see comments in the file for more details.
 
-When asked to repeat compilation, `make` automatically determines, which source files need to be recompiled. Apart from changes in the source files themselves the logic of `Makefile` also considers the differences in compilation options between current and previous compilation. Thus, it is not necessary to perform any cleaning between the compilations with different options.
+When asked to repeat compilation, `make` automatically determines, which source files need to be recompiled. Apart from changes in the source files themselves the logic of makefiles also considers the differences in compilation options between current and previous compilation. Thus, it is not necessary to perform any cleaning between the compilations with different options.
 
 # Different platforms
 

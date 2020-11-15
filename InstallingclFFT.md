@@ -24,9 +24,9 @@
   * Alternatively, download the ready binaries for x64 Linux (install directory should be extracted from the archive).
   * Additionally you also need to update the environment (this may be unnecessary after local build if you already installed other software into `$HOME`):
     * either add `include` subdirectory of the install directory to environmental variable `C_INCLUDE_PATH` and `lib64` - to `LIBRARY_PATH` and `LD_LIBRARY_PATH` (for linking and runtime). Setting `LD_LIBRARY_PATH` can be replaced by modifying `/etc/ld.so.conf`.
-    * or specify paths to `../include` and `../lib64` subdirectories of the install directory in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA). Also update `LD_LIBRARY_PATH` as described above.
+    * or specify paths to `../include` and `../lib64` subdirectories of the install directory in [ocl/Makefile](../blob/master/src/ocl/Makefile), as described in [CompilingADDA](CompilingADDA). Also update `LD_LIBRARY_PATH` as described above.
 
-* Note that clFFT may need pthread library, which is not linked by default. One way to fix this problem is to uncomment the following line in `src/ocl/Makefile`.
+* Note that clFFT may need pthread library, which is not linked by default. One way to fix this problem is to uncomment the following line in [ocl/Makefile](../blob/master/src/ocl/Makefile).
   ```
   LDLIBS += -lpthread
   ```
@@ -45,5 +45,5 @@ If you want to compile `adda_ocl` on Windows yourself, proceed further:
 * Download and unzip the [latest release](https://github.com/clMathLibraries/clFFT/releases) for Windows.
 * If you are setting up the MinGW/MSYS environment with [advanced instructions](InstallingMinGW#advanced-options) follow those instructions.  
 * Alternatively, do the following:
-  * specify paths to `include` and `bin` subdirectories of the install directory in file `src/ocl/Makefile`, as described in [CompilingADDA](CompilingADDA). 
+  * specify paths to `include` and `bin` subdirectories of the install directory in [ocl/Makefile](../blob/master/src/ocl/Makefile), as described in [CompilingADDA](CompilingADDA). 
   * To avoid need to move DLLs together with ADDA executables add `bin` subdirectory to environmental variable `PATH`
