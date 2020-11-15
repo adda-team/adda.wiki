@@ -17,7 +17,7 @@ The inability to use FFT usually causes a speed hit, but the computer memory foo
 
 # Compiling ADDA in sparse mode
 
-Due to the different data model used in sparse mode, it has to be enabled when compiling ADDA. Use the option `SPARSE` to the makefile to build ADDA in sparse mode. That is: compile ADDA using
+Due to the different data model used in sparse mode, it has to be enabled when compiling ADDA. Use the option `SPARSE` to the [Makefile](../blob/master/src/Makefile) to build ADDA in sparse mode. That is: compile ADDA using
 ```
 make seq OPTIONS=SPARSE
 ```
