@@ -94,9 +94,9 @@ To create launch configuration select in top menu Run -> Run Configurations ... 
     * Program arguments -> `-gpu 1 ...` (specify GPU number on systems with multiple GPUs, including those embedded into the CPU)
     * Working directory -> `${workspace_loc:ADDA/src/ocl}`
 
-This will enable one-click launch of three basic configurations. The drawback is that you have a single build configuration associated with the launch one. Surely, you can choose a different build configurations when needed following the above instructions, but this is inconvenient if done often (e.g, when you used a lot of build configurations as [discussed above](#build-configurations)). In the latter case we recommend using "Build Configuration -> Use Active" for all launch configurations. Then you can change build configuration with the clock button and build/launch it with the corresponding button to the left (which appearance varies with the selection in the dropdown menu "Run/Debug/Profile"). However, the responsibility of using compatible launch and build configurations then lies with you. For instance, running `adda_ocl` with `mpi` build configuration does not make sense.
+This will enable one-click launch of three basic configurations. The drawback is that you have a single build configuration associated with the launch one. Surely, you can choose a different build configurations when needed following the above instructions, but this is inconvenient if done often (e.g, when you used a lot of build configurations as [discussed above](#advanced-build-configurations)). In the latter case we recommend using "Build Configuration -> Use Active" for all launch configurations. Then you can change build configuration with the clock button and build/launch it with the corresponding button to the left (which appearance varies with the selection in the dropdown menu "Run/Debug/Profile"). However, the responsibility of using compatible launch and build configurations then lies with you. For instance, running `adda_ocl` with `mpi` build configuration does not make sense.
 
-The above works perfectly for running ADDA and observing output in the console. Debugging also works graphically inside Eclipse (if you specified `OPTIONS=DEGUG` in build commands [above](#build-configurations)). The latter implies `-O1` or `-Og` optimization flags, which should not interfere with the debugging. If, however, you encounter any artefacts, you may try build configurations with `DEBUGFULL`. Profiling does not yet works out of the box (see (#265)[../issues/265]).
+The above works perfectly for running ADDA and observing output in the console. Debugging also works graphically inside Eclipse (if you specified `OPTIONS=DEGUG` in build commands [above](#build-and-launch-configurations)). The latter implies `-O1` or `-Og` optimization flags, which should not interfere with the debugging. If, however, you encounter any artefacts, you may try build configurations with `DEBUGFULL`. Profiling does not yet works out of the box (see [#265](../issues/265)).
 
 # Interaction with git
 
@@ -122,7 +122,7 @@ To set up user dictionary for spelling checks navigate: Window -> Preferences ->
 
 ## Bash scripts
 
-Makefiles scripts are edited in full power out of the box. For other bash scripts you need to install [Bash Editor plugin] (https://marketplace.eclipse.org/content/bash-editor), which also allows debugging of scripts. Eclipse will suggest it, once you open any .sh file, e.g., in [devtools/](../tree/master/devtools). Unfortunately, this plugin associates itself automatically only with .sh files. For others it is recommended to create new content type `Shell` in Window -> Preferences -> General -> Content Types -> Content types -> Text -> Add Child ... (button to the right). In description of this content:
+Makefiles scripts are edited in full power out of the box. For other bash scripts you need to install [Bash Editor plugin](https://marketplace.eclipse.org/content/bash-editor), which also allows debugging of scripts. Eclipse will suggest it, once you open any .sh file, e.g., in [devtools/](../tree/master/devtools). Unfortunately, this plugin associates itself automatically only with .sh files. For others it is recommended to create new content type `Shell` in Window -> Preferences -> General -> Content Types -> Content types -> Text -> Add Child ... (button to the right). In description of this content:
 * File associations -> add all scripts without extensions, e.g., from [devtools/](../tree/master/devtools) and [tests/2exec/](../tree/master/tests/2exec/).
 * Associated editors -> add "Bash Editor" as the first one.
 
@@ -136,7 +136,7 @@ Built-in WikiText works reasonably well for ADDA wiki pages (Markdown files), bo
   * Set options manually:
     * Right click on the `wiki` folder in project tree -> Properties -> Resource -> Text file encoding -> Other -> UTF-8
     * Do the same for `README.md` in the repository root folder.
-* Validation fails for some internal links (do NOT enable it in Project->Properties->WikiText), still it shows some errors, when you open the corresponding files. The closest issue is https://bugs.eclipse.org/bugs/show_bug.cgi?id=424030 - it is marked as fixed, but some parts of it are not actually fixed.
+* Validation fails for some internal links (do NOT enable it in Project->Properties->WikiText), still it shows some errors, when you open the corresponding files. [The closest issue](https://bugs.eclipse.org/bugs/show_bug.cgi?id=424030) is marked as fixed, but some parts of it are not actually fixed.
 * Some GitHub-flavored elements are not rendered correctly (e.g., complex tables). For that you may additionally install
 [GFM viewer](https://github.com/satyagraha/gfm_viewer). It uses GitHub API to render pages, but internal links does not work unless you turn off the Online mode (button). 
 
