@@ -32,7 +32,8 @@
 
 [Instruction for committers](InstructionCommitters)  
 [Code design & structure](CodeDesign)  
-[Style guide](CodeStyleGuide)  
+[Style guide](CodeStyleGuide)
+[Using Eclipse](UsingEclipse) 
 [Early development history](EarlyHistory)  
 
 *Adding new ...*

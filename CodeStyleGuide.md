@@ -90,7 +90,7 @@ Header files follow the same structure (where applicable) and have everything ex
    */
   ```
 
-Most of the above format settings are available as [configuration file](files/eclipseCDT_style.xml) to be imported into [Eclipse CDT](http://www.eclipse.org/cdt/).
+Most of the above format settings are available as [configuration file](files/eclipseCDT_style.xml) to be imported into [Eclipse CDT](http://www.eclipse.org/cdt/), see [details](UsingEclipse#main-code).
 
 # Makefiles and other (shell) scripts
 
