@@ -1,4 +1,4 @@
-[clFFT library](https://github.com/clMathLibraries/clFFT) provides the default way to perform the FFTs in OpenCL version of ADDA. This library already significantly outperforms the built-in Apple clFFT routines and is expected to develop further. Therefore, its use on any system with GPU is highly recommended. The following guidelines are based on clFFT version 2.12.2.
+[clFFT library](https://github.com/clMathLibraries/clFFT) provides the default way to perform the FFTs in OpenCL version of ADDA. This library already significantly outperforms the built-in Apple clFFT routines and is expected to develop further. Therefore, its use on any system with GPU is highly recommended. ADDA requires at least clFFT version 2.12, the following guidelines are based on version 2.12.2. Moreover, clFFT requires support for OpenCL 1.2.
 
 <!-- toc -->
 
