@@ -66,7 +66,7 @@ Note that multi-word value of `OPTIONS` need to be enclosed in quotes.
 |           | `OCL_READ_SOURCE_RUNTIME` | Enables reading of OpenCL sources from file during the runtime of ADDA. This option is recommended if the default way (incorporating it into ADDA executable) is not working. The drawback is that [oclkernels.cl](../blob/master/src/oclkernels.cl) should be moved together with executable. |
 |           | `SPARSE`           | Compile ADDA in SparseMode (non-FFT). |
 |           | `USE_SSE3`         | Enable SSE3 optimizations for the `gcc` compiler and hardware that supports it (most hardware do nowadays). This is used for the calculation of the dipole interaction term, and may yield [minor acceleration](../issues/260) when used in conjunction with the `SPARSE` option (#sse). In normal mode the benefits are negligible. |
-|           | `CLFFT_APPLE`      | Uses built-in clFFT routines by Apple for OpenCL version (requires C++ compiler). This is recommended if you have problems [installing clFft](InstallingclFFT). |
+|           | `CLFFT_APPLE`      | Uses built-in clFFT routines by Apple for OpenCL version (requires C++ compiler). This is recommended if you have problems [installing clFFT](InstallingclFFT). |
 |           | `NO_GITHASH`       | Disables obtaining the current git hash of the source code during compilation. Use it only if the corresponding procedure causes any problems. |
 | `EXTRA_FLAGS`    | any  | Additional flags to be passed to the compiler (for all languages). For instance, `-m32` to compile 32-bit binaries in a 64-bit environment. |
 | `FFTW3_INC_PATH` | path | Path to directory with FFTW3 headers. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system. |
