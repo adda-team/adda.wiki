@@ -65,9 +65,12 @@ For advanced compiling it is convenient to make three build configurations (seq,
 
 The build confugurations can also be used to tune the code indexer to properly recognize, which parts of the code are operational based on specific preprocessor directives. Note, however, that this will cause the index to be rebuilt on each change of configuration (may take several seconds). For that:
 * Project -> Properties -> C/C+ General -> 
-  * Indexer -> 
-    * Enable project specific settings
-    * Use active build configuration
+  * Indexer ->  
+    * Either (due to [an existing bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=515826), this option will not be saved):
+      * Enable project specific settings
+      * Build configuration for the indexer ->  Use active build configuration
+    * or do the same for the whole workspace (then it is saved):
+      * Configure Workspace Settings... -> Build configuration for the indexer ->  Use active build configuration
   * Preprocessor Include Paths, Macros etc. -> (repeat for each) Configuration: -> Entries -> GNU C -> CDT User Setting Entries -> Add
     * Include Directory (and check "Contain system headers") - to locate header files (this is not needed if all library-header paths are specified in the gcc internal settings, like [described for MinGW](InstallingMinGW#advanced-options))
     * Preprocessor Macro - like `ADDA_MPI`, `OPENCL`, `SPARSE`, `FFT_TEMPERTON` (leave Value empty)
