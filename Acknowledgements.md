@@ -14,21 +14,21 @@
 We do not list here ADDA contributors recognized by GitHub, i.e. [commit authors](../graphs/contributors), and those who develop separate [branches/forks of ADDA](Links#branchesforks-of-adda) (until they are merged into the `master` branch).
 
 * Alfons Hoesktra is the author of the [original DDA code](EarlyHistory) that evolved into ADDA.
-* Clive Temperton is the author of the CFFT99 Fortran routine (1980).
-* Makoto Matsumoto and Takuji Nishimura are the authors of the Mersenne twister random number generator.
+* Clive Temperton is the author of the CFFT99 Fortran routine ([cfft99D.f](../blob/master/src/fort/cfft99D.f)).
+* Makoto Matsumoto and Takuji Nishimura are the authors of the Mersenne twister random number generator ([mt19937ar.c](../blob/master/src/mt19937ar.c)).
 * Michel D. Grimminck implemented the first versions of FFT part of ADDA ([fft.c](../blob/master/src/fft.c)), matrix–vector product ([matvec.c](../blob/master/src/matvec.c)), and most of the non-standard beam types ([GenerateB.c](../blob/master/src/GenerateB.c)). He also contributed to the particle generation routines ([make\_particle.c](../blob/master/src/make_particle.c)).
 * Martin Frijlink implemented the first versions of the MPI part of ADDA ([comm.c](../blob/master/src/comm.c)), 2D Romberg integration ([Romberg.c](../blob/master/src/Romberg.c)), and calculation of the radiation force and scattering quantities obtained by integration ([crosssec.c](../blob/master/src/crosssec.c)).
 * Konstantin A. Semyanov added several new shapes to the older version of particle generation routine ([make\_particle.c](../blob/master/src/make_particle.c)).
 * Daniel Hahn and Richard Joseph implemented `egg` and `capsule` shapes.
 * Konstantin Gilev provided the basis of the code for the shape `axisymmetric`.
-* Patrick C. Chaumet and Adel Rahmani contributed Fortran routines to integrate Green’s tensor.
+* Patrick C. Chaumet and Adel Rahmani contributed Fortran routines to integrate Green’s tensor ([propaesplibreintadda.f](../blob/master/src/fort/propaesplibreintadda.f)) based on adaptive integration routines by Jarle Berntsen, Terje O. Espelid, and Alan Genz ([dcuhre.f](../blob/master/src/fort/dcuhre.f)).
 * Jin You Lu provided the basis of the code for the shapes `bicoated` and `bisphere`.
 * Alexander Moskalensky provided the basis of the code for the shape `biellipsoid`.
 * Sergei Lebedev implemented shape `plate`.
-* Roman Schuh and Thomas Wriedt contributed "Point in Polyhedron" tool ([misc/pip](../blob/master/misc/pip)), using the code by John Burkardt.
+* Roman Schuh and Thomas Wriedt contributed "Point in Polyhedron" tool ([misc/pip](../blob/master/misc/pip)), using the code by John Burkardt ([ivread_wr.f90](../blob/master/misc/pip/ivread_wr.f90))).
 * Josef Gasteiger contributed tool chain to work with Hyperfun models ([misc/hyperfun](../blob/master/misc/hyperfun)).
 * Code for iterative solver `bcgs2` is based on [zbcg2.f90](http://www.math.uu.nl/people/vorst/zbcg2.f90) by M.A. Botchev and D.R. Fokkema.
-* Neoklis Kyriazis is the author of NEC2C, from which Sommerfeld integration routines are used.
+* Neoklis Kyriazis is the author of [NEC2C](https://github.com/cvvs/nec2c), from which Sommerfeld integration routines are used.
 * Stefania D'Agostino contributed the first version of the code to calculate dipole decay-rate enhancement.
 
 # Dependencies
@@ -36,7 +36,7 @@ We do not list here ADDA contributors recognized by GitHub, i.e. [commit authors
 While ADDA can be executed alone, it is much more powerful when used together (linked against) the following packages. We thank their authors for their great work.
 
 * [FFTW3](http://www.fftw.org/)
-* [MPICH](http://www.mpich.org/), [OpenMPI](https://www.open-mpi.org/) (and other MPI implementations)
+* [MPICH](http://www.mpich.org/), [Open MPI](https://www.open-mpi.org/), [MS-MPI](https://docs.microsoft.com/message-passing-interface/microsoft-mpi) (and other MPI implementations)
 * [clFFT](https://github.com/clMathLibraries/clFFT) and [clBLAS](https://github.com/clMathLibraries/clBLAS)
 * [OpenCL standard](https://www.khronos.org/opencl/) and vendor implementations
 
@@ -46,15 +46,15 @@ While ADDA can be executed alone, it is much more powerful when used together (l
 * Alexander N. Shvalov for information on [MinGW](http://mingw.org/) and encouraging the authors to produce executables for Windows.
 * Michiel Min for fruitful discussions about the `-anisotr` option and his motivation to implement the FCD formulation.
 * R. Scott Brock for ideas to greatly accelerate computation of the scattered field.
-* Davide de Kanter for maintaining the wiki page [Publications](Publications).
+* David de Kanter for maintaining the first version of the wiki page [Publications](Publications).
 * [Google Code](https://code.google.com/archive/) for hosting ADDA from 2008 to 2015.
 * All ADDA users who provided bug reports and suggestions, especially Antti Penttila and Vitezslav Karasek.
 
 # Funding sources
 
-* The University of Amsterdam (The Netherlands)
-* The Dutch Science Foundation NWO (The Netherlands)
-* The Department of Defense (USA)
+* The University of Amsterdam (The Netherlands) (?-2008)
+* The Dutch Science Foundation NWO (The Netherlands) (?-2008)
+* The Department of Defense (USA) (?-2004)
 * The NATO Science for Peace program (project 977976, 2002-2006)
 * European Research Council (ERC)  (Starting Grant FP7 [Project DEDOM](https://erc.europa.eu/projects-figures/erc-funded-projects/results?search_api_views_fulltext=dedom), 2008-2013).
 * Program of the Russian Government "Research and educational personnel of innovative Russia" - contract [P2497](https://4science.ru/project/09-P2497) (2009-2011) and grant [8752](https://4science.ru/project/8752/1) (2012-2013).
