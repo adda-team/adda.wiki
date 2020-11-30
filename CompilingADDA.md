@@ -93,7 +93,7 @@ ADDA is intended to be portable to as wide range of platforms as possible. There
 
 GNU `make` and GNU compiler collection has been ported to a wide variety of platforms (including Windows). This makes it possible to compile ADDA on all of these platforms exactly as described above. 
 
-There is, however, an [issue for macOS](https://github.com/Homebrew/legacy-homebrew/issues/8539) - standard installation of `gfortran` (e.g., [through Homebrew](https://formulae.brew.sh/cask/gfortran)) does not specify search path for Fortran libraries in the environment. Thus, you may get errors during linking of ADDA. To fix it set the variable `FORT_LIB_PATH`. See above for details, but one of the quick options is to try the following command:
+There is, however, an [issue for macOS](https://github.com/Homebrew/legacy-homebrew/issues/8539) - standard installation of `gfortran` (e.g., [through Homebrew](https://formulae.brew.sh/cask/gfortran), or with [standalone installer](https://github.com/fxcoudert/gfortran-for-macOS/releases)) does not specify search path for Fortran libraries in the environment. Thus, you may get errors during linking of ADDA. To fix it set the variable `FORT_LIB_PATH`. See above for details, but one of the quick options is to try the following command:
 ```
 make ... FORT_LIB_PATH=/usr/local/gfortran/lib
 ```
