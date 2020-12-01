@@ -1,4 +1,4 @@
-[clBLAS library](https://github.com/clMathLibraries/clBLAS) provides the optimized way to perform linear-algebra operations in OpenCL version of ADDA. Currently we are only testing its virtues, but it may become linked by default in the future. ADDA requires at least clBLAS version 2.12, the following guidelines are based on version 2.12.0.
+[clBLAS library](https://github.com/clMathLibraries/clBLAS) provides the optimized way to perform linear-algebra operations in OpenCL version of ADDA. Currently we are only [testing its virtues](../issues/199), but it may become linked by default in the future. ADDA requires at least clBLAS version 2.12, the following guidelines are based on version 2.12.0.
 
 <!-- toc -->
 
