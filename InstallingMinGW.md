@@ -53,8 +53,6 @@ To avoid need to manually specify include and library paths for external package
   cd C:\msys\local
   mklink /D include\fftw ..\fftw-3.3.5
   mklink lib\libfftw3.dll ..\fftw-3.3.5\libfftw3-3.dll
-  mklink /D include\mpich2 "C:\Program Files\MPICH2\include"
-  mklink /D lib\mpich2 "C:\Program Files\MPICH2\lib"
   mklink lib\OpenCL.dll C:\Windows\System32\OpenCL.dll
   mklink /D include\clfft ..\clFFT-2.12.2\include
   mklink lib\clFFT.dll ..\clFFT-2.12.2\bin\clFFT.dll
@@ -79,13 +77,13 @@ To avoid need to manually specify include and library paths for external package
     %(local_prefix)include
 
     *local_includes:
-    -I%(local_incl)/fftw -I%(local_incl)/mpich2 -I%(local_prefix)/OpenCL-Headers -I%(local_incl)/clfft -I%(local_incl)/clblas 
+    -I%(local_incl)/fftw -I%(local_prefix)/OpenCL-Headers -I%(local_incl)/clfft -I%(local_incl)/clblas 
 
     *local_lib:
     %(local_prefix)lib
     
     *local_lib_search:
-    -L%(local_lib) -L%(local_lib)/mpich2
+    -L%(local_lib)
     ```
   * Add `%(local_includes)` to end of definition for `cpp`, changing it to, e.g.,
 

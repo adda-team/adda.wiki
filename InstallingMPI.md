@@ -47,27 +47,12 @@ Alternatively, here is a brief instructions for compiling MPICH yourself. Note, 
 # macOS
   
 * Get [MPICH](https://formulae.brew.sh/formula/mpich) or [Open MPI](https://formulae.brew.sh/formula/open-mpi) package from Homebrew or other package manager.
-* Otherwise, follow the [Unix instructions](#unix).  
+* Otherwise, follow the [Unix instructions](#unix).
 
 # Windows
 
-The following guidelines may be outdated - they are based on MPICH2 v. 1.4, while later versions of MPICH2 (or MPICH) seem to lack native support for Windows. We plan to provide instructions for its predecessor - [Microsoft MPI (MS-MPI)](https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi) soon.
+It is recommended to use [Microsoft MPI (MS-MPI)](https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi) - a successor of MPICH2, which stopped its support for Windows long ago. The following are based on version 10.1.2.
 
-[MPICH2 Installer's Guide](https://www.mpich.org/static/downloads/1.4/mpich2-1.4-installguide.pdf) contains instructions for Windows - Section 9 "Windows Version". However, they seem somewhat incomplete in comparison with the following practical guide.
+Choose the latest download link [here](https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi#ms-mpi-downloads) and follow the instructions. You will be given the choice of two files: `msmpisetup.exe` and `msmpisdk.msi`. Installation of the first one is necessary to use precompiled `adda_mpi`, included in [Windows packages](PackageDescription#windows-executables). This applies to ADDA versions starting from 1.4.0. For earlier releases, see MPICH2 installation instructions in the [earlier version of this page](InstallingMPI/b006e5405f536360f5fb6a9e8e77068684bdff78#windows).
 
-* [Download the installer](https://www.mpich.org/static/downloads/1.4/) of MPICH2 for your combination of Windows and hardware and install it.
-* Add `bin` subdirectory to Windows environmental variable `PATH`. This will give you direct access to `mpiexec` and `smpd`.
-* On some systems you may need to manually install `smpd` as a system service (check `smpd -status`). For that open Windows console (`cmd`) with administrator's privileges (e.g. right-clicking on its icon and choosing corresponding option). Then run
-  ```
-  smpd -install -phrase behappy
-  ```
-  The (pass)phrase should be the same for all computers running in a cluster. Specifying it at this moment will stop `mpiexec` from asking for it at every run.
-
-* First time you run `mpiexec` you may be prompted for Windows account name and password, which will be used to run MPI processes. These data is then stored encrypted in Windows registry. MPICH2 can not use an account with empty password. So if that is the case for your account, you need to either add a password (you may then also [turn-on automatic login](http://www.howtogeek.com/howto/windows-vista/make-windows-vista-log-on-automatically/)) or create a new account specially to be used by MPICH2.
-* Moreover, you will be once prompted by the Windows firewall, whether to allow `mpiexec` and `smpd` to access network. If you plan to run ADDA only on a single PC, you may block them. Otherwise, you should unblock them. You may also get similar prompts for the parallel program itself, e.g., `adda_mpi`.
-
-The above actions are necessary to use precompiled `adda_mpi`, included in [Windows packages](PackageDescription#windows-executables). If you want to compile MPI version of ADDA yourself, then additionally
-
-* Since Windows package of MPICH2 does not contain compiler wrapper `mpicc`, either
-  * follow the [advanced instructions](InstallingMinGW#advanced-options) of setting up the MinGW/MSYS environment.
-  * or specify paths to `include` and `lib` subdirectories of MPICH2 directory in  [mpi/Makefile](../blob/master/src/mpi/Makefile), as described in [CompilingADDA](CompilingADDA).
+If you want to compile MPI version of ADDA yourself, then additionally download and install `msmpisdk.msi`. The logic in [mpi/Makefile](../blob/master/src/mpi/Makefile) will detect Microsoft MPI automatically and set all necessary compilation flags.
