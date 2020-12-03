@@ -24,10 +24,9 @@ Each source file has the following components:
 
 * Starting comment:
   ```c
-  /* File: <filename>
-   * $Date:: #$  
-   * Descr: <short description>
-   * Copyright (C) <years> ADDA contributors
+  /* <short description, possibly several lines>
+   *
+   * Copyright (C) ADDA contributors
    * <standard copyright statement>
    */
   ```
