@@ -34,7 +34,7 @@ clAmdFft library provides the default way to perform the FFTs in OpenCL version 
 
 # Windows
 
-If you just want to use [ADDA executables for Windows](PackageDescription#windows-executables), do not worry about clAmdFft at all. An appropriate DLL is included in the corresponding package.
+If you just want to use [ADDA executables for Windows](../releases), do not worry about clAmdFft at all. An appropriate DLL is included in the corresponding package.
 
 If you want to compile `adda_ocl` on Windows yourself, proceed further:
 

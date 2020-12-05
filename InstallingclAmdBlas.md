@@ -20,7 +20,7 @@ clAmdBlas library provides the optimized way to perform linear-algebra operation
 
 # Windows
 
-If you just want to use [ADDA executables for Windows](PackageDescription#windows-executables), do not worry about clAmdBlas at all. An appropriate DLL will be included in the corresponding package (once the executable will be linked to it).
+If you just want to use [ADDA executables for Windows](../releases), do not worry about clAmdBlas at all. An appropriate DLL will be included in the corresponding package (once the executable will be linked to it).
 
 If you want to compile `adda_ocl` on Windows yourself, proceed further:
 

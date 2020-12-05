@@ -1,7 +1,6 @@
 [Home (Getting started)](Home)  
 [Frequently asked questions](FAQ)  
 [Features](Features)  
-[Description of the packages](PackageDescription)  
 [Tutorial](Tutorial)  
 
 ### Simulation results

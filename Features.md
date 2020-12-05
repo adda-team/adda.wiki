@@ -54,7 +54,7 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 * A large linear system is solved by an iterative solver. Matrix-vector product is computed using FFT-convolution method, based on the regular spacing of dipoles. Thus, simulation time is an order of number of dipoles (even for particles near substrate).
 * By default [FFTW3 package](http://www.fftw.org/) is used to perform FFT, which automatically adapts to a particular hardware. A fall-back FFT implementation, not requiring any separate package installation, is also available.
 * Seven Krylov-subspace-type iterative solvers are available, four of them directly employ the complex-symmetric structure of the interaction matrix.
-* Modern DDA formulations, namely filtered coupled dipoles and integration of Green's tensor, are available. They may grossly outperform standard formulations (e.g. lattice dispersion relation) in certain cases.
+* Modern DDA formulations, namely filtered coupled dipoles and integration of Green's tensor, are available. They may grossly outperform standard formulations (e.g., lattice dispersion relation) in certain cases.
 * Overall, the code is highly optimized both for speed and memory consumption. This was exemplified by [comparison with other DDA codes](ComparisonOtherCodes#other-dda-codes).
 * A special [sparse mode](SparseMode) is efficient for very porous particles.
 
@@ -68,7 +68,7 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 * Simulation results are saved into separate directory with automatically generated unique name. Thus, multiple parallel runs can be easily performed.
 * Many of the internally-used quantities can be saved to file to be further used by other programs. This includes particle shape, position of granules, values of incident beam and dipole polarizations at every dipole.
 * Easy to compile on almost any platform using [extensive instructions](CompilingADDA).
-* Ready-to-use [executables for Windows](PackageDescription#windows-executables) are available.
+* Ready-to-use [executables for 64-bit Windows](../releases).
 
 # Reliable
 

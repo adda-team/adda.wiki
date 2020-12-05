@@ -33,7 +33,7 @@ Alternatively, you may compile it yourself. You may [install FFTW3 for the entir
 
 # Windows
 
-If you just want to use [ADDA executables for Windows](PackageDescription#windows-executables), do not worry about FFTW3 at all. An appropriate DLL is included in the corresponding package.
+If you just want to use [ADDA executables for 64-bit Windows](../releases), do not worry about FFTW3 at all. An appropriate DLL is included in the corresponding package.
 
 If you want to compile ADDA on Windows yourself, [install FFTW3 on Windows](http://www.fftw.org/install/windows.html). Although building FFTW3 from source is possible, a recommended simpler way is the following:
 

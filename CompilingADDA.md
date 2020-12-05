@@ -10,7 +10,7 @@
 
 The simplest way to compile ADDA is using the provided makefiles. This can be done on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed, which includes but not limited to almost all Unix-type systems. Core parts of ADDA are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below).
 
-Position yourself in the `src/` directory of the [ADDA package](PackageDescription) and type `make seq`, `make mpi`, or `make ocl` to compile the sequential, MPI, or OpenCL version respectively (on some systems, GNU `make` is available under a different name, e.g. `gmake`) . Compiled executables are then `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl` respectively. Full list of possible targets (arguments to `make`) is the following:
+Position yourself in the `src/` directory of the ADDA repository (package) and type `make seq`, `make mpi`, or `make ocl` to compile the sequential, MPI, or OpenCL version respectively (on some systems, GNU `make` is available under a different name, e.g. `gmake`) . Compiled executables are then `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl` respectively. Full list of possible targets (arguments to `make`) is the following:
 
 | Target | Description |
 |:-------|:------------|
@@ -99,6 +99,6 @@ There is, however, an [issue for macOS](https://github.com/Homebrew/legacy-homeb
 make ... FORT_LIB_PATH=/usr/local/gfortran/lib
 ```
 
-If you wish to compile ADDA on Windows, we recommend using [MinGW-w64](http://mingw-w64.sourceforge.net/) environment and provide [detailed instructions](InstallingMinGW) for that. However, a simpler option is to use precompiled [executables for Windows](PackageDescription#windows-executables), which are available for [downloading](../releases).
+If you wish to compile ADDA on Windows, we recommend using [MinGW-w64](http://mingw-w64.sourceforge.net/) environment and provide [detailed instructions](InstallingMinGW) for that. However, a simpler option is to use precompiled [executables for 64-bit Windows](../releases).
 
 If all of the above doesn't work, one may compile all source files (with maximum possible optimizations) and link them into an executable. In that case adjusting some of compilation options is possible by uncommenting defines in corresponding header files (see comments in the [Makefile](../blob/master/src/Makefile)).

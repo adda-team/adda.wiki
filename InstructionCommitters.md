@@ -136,7 +136,7 @@ See [the chapter of Subversion book](http://svnbook.red-bean.com/en/1.6/svn.bran
 
 If you intensively use ADDA in your research, you probably have devised some tricks to make this process faster, more convenient, and less error-prone. Or you may have been so desperate to wait for implementation of a particular new ADDA feature that you devised a dirty but effective workaround. Either way, if you have something that anyhow enhances ADDA functionality, please consider sharing it with other users.
 
-There is a special place in [ADDA package](PackageDescription) for this purpose - [misc/](../blob/master/misc/) directory. It is distributed with ADDA but is not tightly integrated with the main code. The latter implies two advantages:
+There is a special place in ADDA repository for this purpose - [misc/](../blob/master/misc/) directory. It is distributed with ADDA but is not tightly integrated with the main code. The latter implies two advantages:
 
 * Almost anything can be contributed: bash or python scripts, Windows `*.bat` files, source codes in C, Fortran, Matlab, Mathematica, etc., even binary executables.
 * You do not need to worry about the future ADDA development and backward compatibility.

@@ -2,9 +2,9 @@
 
 **Welcome to ADDA wikis!**
 
-If you are not sure, what is ADDA and whether it suits your needs, look first at its [Features](Features). If your are still unsure and have questions like "Can I use ADDA to ...?", look at the [Frequently asked questions](FAQ).
+If you are not sure, what is ADDA (pronounced /ˈɑddɑ/) and whether it suits your needs, look first at its [Features](Features). If your are still unsure and have questions like "Can I use ADDA to ...?", look at the [Frequently asked questions](FAQ).
 
-When you decide to give ADDA a try, obtain one of the [packages](PackageDescription). You may either get the source code and [compile](CompilingADDA) it yourself or get compiled executables for Windows. Both types of packages are available from [releases](../releases) together with the release notes. The current source code can be obtained directly from the [repository](../).
+When you decide to give ADDA a try, obtain one of the [releases](../releases). You may either get the source code and [compile](CompilingADDA) it yourself or get compiled executables for 64-bit Windows. The current source code can be obtained directly from the [repository](../), e.g., by cloning it with git.
 
 After that you may immediately proceed to the hands-on [Tutorial](Tutorial) and make a few quick simulations. If you prefer a more thorough approach, please take a look at the [manual](../blob/master/doc/manual.pdf), which covers all aspects of performing light scattering simulations with ADDA.
 

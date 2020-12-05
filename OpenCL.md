@@ -44,7 +44,7 @@ To obtain headers and libraries there are several options:
 
 * Download and install recent GPU driver from the corresponding vendor ([Nvidia](http://www.nvidia.com/page/drivers.html) or [AMD](http://support.amd.com/us/gpudownload)). Most probably, it is already installed on your system.
 
-The driver alone is sufficient to run ADDA OpenCL executables, e.g. those that are [provided for Windows](PackageDescription#windows-executables). To compile OpenCL version of ADDA you will need additionally headers and libraries. Potentially, they can be obtained from vendor SDK, e.g. ([Nvidia CUDA toolkit](http://developer.nvidia.com/cuda-toolkit-sdk), but we recommend another option: 
+The driver alone is sufficient to run ADDA OpenCL executables, e.g. those that are [provided for 64-bit Windows](../releases). To compile OpenCL version of ADDA you will need additionally headers and libraries. Potentially, they can be obtained from vendor SDK, e.g. ([Nvidia CUDA toolkit](http://developer.nvidia.com/cuda-toolkit-sdk), but we recommend another option: 
 * Download headers from [official repository](https://github.com/KhronosGroup/OpenCL-Headers). They can also be obtained and further updated by `git`:
   ```
   git clone https://github.com/KhronosGroup/OpenCL-Headers.git
