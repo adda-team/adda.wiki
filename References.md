@@ -158,7 +158,8 @@ Yurkin M.A. Symmetry relations for the Mueller scattering matrix integrated over
 
 ### Decay rate (emission) enhancement
 
-D’Agostino S., Della Sala F., and Andreani L.C. Dipole decay rates engineering via silver nanocones, [_Plasmonics_ **8**, 1079–1086](http://doi.org/10.1007/s11468-013-9512-3) (2013).
+* D’Agostino S., Della Sala F., and Andreani L.C. Dipole decay rates engineering via silver nanocones, [_Plasmonics_ **8**, 1079–1086](http://doi.org/10.1007/s11468-013-9512-3) (2013).
+* Moskalensky A.E. and Yurkin M.A. Energy budget and optical theorem for scattering of source-induced fields, [_Phys. Rev. A_ **99**, 053824](http://doi.org/10.1103/PhysRevA.99.053824) (2019).
 
 ## Comparisons
 
