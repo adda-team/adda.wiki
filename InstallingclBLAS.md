@@ -37,10 +37,13 @@
 
 # Windows
 
-If you just want to use [ADDA executables for Windows](PackageDescription#windows-executables), do not worry about clBLAS at all. An appropriate DLL is included in the corresponding package.
+<!-- 
+If you just want to use [ADDA executables for 64-bit Windows](../releases), do not worry about clBLAS at all. An appropriate DLL is included in the corresponding package.
 
 If you want to compile `adda_ocl` on Windows yourself, proceed further:
+-->
 
+We are not yet providing ADDA executables with clBLAS support. To compile `adda_ocl` on Windows yourself, do the following:
 * Download and unzip the [latest release](https://github.com/clMathLibraries/clBLAS/releases) for Windows.
 * If you are setting up the MinGW/MSYS environment with [advanced instructions](InstallingMinGW#advanced-options) follow those instructions.  
 * Alternatively, do the following:
