@@ -10,10 +10,10 @@ All places in the code, where something should be added, are commented. These co
   * Add functions that actually perform the calculation of the interaction term, according to the new formulae. At the end you need to have two functions according to the declarations `InterTerm_int` and `InterTerm_real` in [interaction.h](../blob/master/src/interaction.h). There are two ways to proceed:
     * either (_recommended_) create one main function with the following declaration
       ```c
-      static inline void InterTerm_<name>(double qvec[static 3],doublecomplex result[static 6],const bool unitsGrid)
+      static inline void InterTerm_<name>(double qvec[static 3],doublecomplex result[static 6])
       ```
-      which works for real input vector and accepts additional bool argument, specifying the units. After the function definition you specify `WRAPPERS_INTER(InterTerm_<name>)`, which automatically produces wrappers compatible with declarations in [interaction.h](../blob/master/src/interaction.h).
-    * or create two separate functions named `InterTerm_<name>_int` and `InterTerm_<name>_real`. If the new formulation does not support arbitrary real input vector (e.g. it is based on tables), then use `NO_REAL_WRAPPER(InterTerm_<name>)` instead of the real-input declaration.
+      which works for double input vector. After the function definition you specify `WRAPPERS_INTER(InterTerm_<name>)`, which automatically produces wrappers compatible with declarations in [interaction.h](../blob/master/src/interaction.h).
+    * or create two separate functions named `InterTerm_<name>_int` and `InterTerm_<name>_real` with declarations described in [interaction.h](../blob/master/src/interaction.h). If the new formulation does not support arbitrary real input vector (e.g. it is based on tables), then use `NO_REAL_WRAPPER(InterTerm_<name>)` instead of the real-input declaration.
   * Update assignment of function pointers in function `InitInteraction`. If new formulation requires initialization, add it here as well, preferably by a separate function. Also test for possible incompatibilities with other ADDA parameters, if any, and add an exception.
   * If you allocate any memory (for tables, etc.), free it in function `FreeInteraction`.
 
