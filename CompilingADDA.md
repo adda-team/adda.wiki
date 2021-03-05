@@ -48,7 +48,8 @@ Note that multi-word value of `OPTIONS` need to be enclosed in quotes.
 |:---------|:----------|:----------------|
 | `COMPILER` | one of   | |
 |            | `gnu`    | [GNU compilers](http://www.gnu.org/software/gcc/). The default value. |
-|            | `intel`  | [Intel compilers](http://software.intel.com/en-us/intel-compilers/). There are [problems](../issues/146) with v.11.1. |
+|            | `intel`  | [Intel classic compilers](https://software.intel.com/content/www/us/en/develop/articles/oneapi-standalone-components.html#inpage-nav-5-undefined)|
+|            | `intelX` | [Intel oneAPI compilers](https://software.intel.com/content/www/us/en/develop/articles/oneapi-standalone-components.html#inpage-nav-11-3) (based on LLVM)|
 |            | `compaq` | [Compaq compilers](http://h30266.www3.hpe.com/odl/vax/progtool/cpqc64/5492P.htm). Has not been recently tested, hence may need modification of compiler flags. |
 |            | `ibm`    | [IBM compilers](https://www.ibm.com/us-en/marketplace/ibm-compilers). Has not been recently tested, hence may need modification of compiler flags. |
 |            | `hpux`   | Specific options for HP-UX ia64 environment |
