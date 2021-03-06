@@ -5,12 +5,13 @@
 - [Basic installation](#basic-installation)
 - [Advanced options](#advanced-options)
 - [Notes on 32-bit Windows](#notes-on-32-bit-windows)
+- [Other compilers](#other-compilers)
 
 <!-- tocstop -->
 
 # Basic installation
 
-To be able to compile ADDA on Windows you need to install MinGW-w64 and MSYS. Using Visual Studio or other compilers should be possible, but we do not have experience with that.
+To be able to compile ADDA on Windows you need to install MinGW-w64 and MSYS. Other compilers are mentioned in [the end of this file](#other-compilers).
 
 * Dowload and run [MinGW-w64 installer](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe).
 * It will propose the latest version and other default options. **Important**, change `Architecture` to `x86_64` to compile native 64-bit application (see [below](#notes-on-32-bit-windows) for 32-bit options). Choice of `Threads` and `Exceptions` does not seem important for ADDA, but will affect the DLLs to be distributed together with ADDA executable. The default choice (`posix` and `seh`, respectively) is used for [releases](../releases) since version 1.4.
@@ -116,3 +117,7 @@ Multilib configuration is, in principle, possible, i.e. to compile both 32- and 
 * Install two separate MinGW-w64 toolchains, targeting 32- and 64-bit, as described above.
 * Do not put paths to `bin` folders of these toolchains into the system `PATH`. Instead, add an appropriate toolchain (path) inside the console immediately before the compilation.
 * Place 32-bit libraries (or links to them) into `C:\msys\local\lib32` instead of `lib`.
+
+# Other compilers
+
+Using a different compiler should be easy if it uses the same MinGW-w64 framework and the corresponding system libraries, although we do not have experience with that. By contrast, using compilers based on Visual Studio implementation of system libraries leads to [many problems](../issues/114#issuecomment-791227367) with respect to existing Makefile. A popular compiler of this type is the Intel compiler (for Windows), both Classic and new oneAPI versions. We provide a workaround batch script for that ([src/iw_compile.bat](../blob/master/src/iw_compile.bat)), which provides the simplest ADDA compilation (corresponding to `make seq`). Look inside this script for details on its usage, including the installation of Intel compilers and Visual Studio environment.
