@@ -5,11 +5,13 @@ The aim of this page is to give a feeling of how large light scattering simulati
 - [Overview](#overview)
 - [Largest size parameter](#largest-size-parameter)
   * [X1. Sphere with size parameter 320 and refractive index 1.05](#x1-sphere-with-size-parameter-320-and-refractive-index-105)
+  * [X2. Aggregate of 1 million spheres](#x2-aggregate-of-1-million-spheres)
 - [Largest number of dipoles](#largest-number-of-dipoles)
   * [N1. Truncated slab](#n1-truncated-slab)
   * [N2. Red blood cell with very fine discretization](#n2-red-blood-cell-with-very-fine-discretization)
 - [Largest processor time](#largest-processor-time)
   * [T1. Sphere with size parameter 130 and refractive index 1.2](#t1-sphere-with-size-parameter-130-and-refractive-index-12)
+  * [T2. Aggregate of 105 spheres, averaged over orientations](#t2-aggregate-of-1e5-spheres-averaged-over-orientations)
 
 <!-- tocstop -->
 
@@ -17,24 +19,24 @@ The aim of this page is to give a feeling of how large light scattering simulati
 
 Currently there are only a very small number of examples. Users are encouraged to submit new examples based on their own work/experience. This can be done either by a comment to this wiki page or contacting the [maintainer of this page](mailto:yurkin@gmail.com) directly. Before proceeding to the description of particular examples, we present a summary table.
 
-| **Parameter** | **X1** | **N1** | **N2** | **T1** |
-|:--------------|:-------|:-------|:-------|:-------|
-| Shape         | sphere | slab   | red blood cell | sphere |
-| Volume-equivalent size parameter | **320** | 16     | 36     | 130    |
-| Refractive index (average) | 1.05   | 1.31+0.1i | 1.03   | **1.2** |
-| Dipoles per wavelength | 10     | **257** | 93     | 12     |
-| Largest 1D grid size | 1024   | **8192** | 1408   | 512    |
-| Number of dipoles in a grid, 10<sup>6</sup> | **1073** | **1073** | 1035   | 134    |
-| Number of occupied dipoles, 10<sup>6</sup> | 562    | **1073** | 619    | 70     |
-| Relative residual norm (`-eps`) | 10<sup>−4</sup> | **10<sup>−5</sup>** | **10<sup>−5</sup>** | **10<sup>−5</sup>** |
-| Iterative solver used | Bi-CGStab | QMR    | QMR    | Bi-CGStab |
-| Number of iterations (average) | 334    | 23     | 10     | **29200** |
-| Number of runs of iterative solver | 1      | **2**  | 1      | 1      |
-| Number of processor cores | 512    | **4096** | 560    | 64     |
-| Processor time, THz×hours | 8.8    | 0.2    | 1.1    | **90** |
-| Total memory used, GB | 698    | **1093** | 772    | 71     |
-| ADDA version | 0.79a2 | **1.2** | 0.79   | 0.75b  |
-| Supercomputer | [MareNostrum](https://www.bsc.es/marenostrum/marenostrum/technical-information) | [Sisu](https://research.csc.fi/sisu-supercomputer)| [LISA](https://userinfo.surfsara.nl/systems/lisa/description) | [LISA](https://userinfo.surfsara.nl/systems/lisa/description) |
+| **Parameter** | **X1** | **X2** | **N1** | **N2** | **T1** | **T2** |
+|:--------------|:-------|:-------|:-------|:-------|:-------|:-------|
+| Shape         | sphere | aggregate | slab   | red blood cell | sphere | aggregate |
+| Volume-equivalent size parameter | **320** | 176 | 16 | 36 | 130 | 82 |
+| Refractive index (average) | 1.05 | **1.5+10<sup>−4</sup>i** | 1.31+0.1i | 1.03 | 1.2 | **1.5+10<sup>−4</sup>i** |
+| Dipoles per wavelength | 10 | 10 | **257** | 93 | 12 | 10 |
+| Largest 1D grid size | 1024 | 958 | **8192** | 1408 | 512 | 444 |
+| Number of dipoles in a grid, 10<sup>6</sup> | **1073** | 879 | **1073** | 1035 | 134 | 87 |
+| Number of occupied dipoles, 10<sup>6</sup> | 562 | 92 | **1073** | 619 | 70 | 9.2 |
+| Relative residual norm (`-eps`) | 10<sup>−4</sup> | 10<sup>−3</sup> | **10<sup>−5</sup>** | **10<sup>−5</sup>** | **10<sup>−5</sup>** | 10<sup>−2</sup> |
+| Iterative solver used | Bi-CGStab | QMR | QMR | QMR | Bi-CGStab | QMR |
+| Number of iterations (average) | 334 | 9200 | 23 | 10 | **29200** | 1100 |
+| Number of runs of iterative solver | 1 | 2 | 2 | 1 | 1 | **116** |
+| Number of processor cores | 512 | 1008 | **4096** | 560 | 64 | 240 |
+| Processor time, THz×hours | 8.8 | 41 | 0.2 | 1.1 | **90** | 35 |
+| Total memory used, GB | 698 | 662 | **1093** | 772 | 71 | 65 |
+| ADDA version | 0.79a2 | **1.3b4** | 1.2 | 0.79 | 0.75b | **1.3b4** |
+| Supercomputer | [MareNostrum](https://www.bsc.es/marenostrum/marenostrum/technical-information) | [Sisu](https://research.csc.fi/sisu-supercomputer) | [Sisu](https://research.csc.fi/sisu-supercomputer) | [LISA](https://userinfo.surfsara.nl/systems/lisa/description) | [LISA](https://userinfo.surfsara.nl/systems/lisa/description) | [Sisu](https://research.csc.fi/sisu-supercomputer) |
 
 _The values in bold are the largest (the hardest to reach) ones for a particular parameter among all examples_
 
@@ -46,6 +48,14 @@ This was a benchmark simulation, performed to test the performance and extreme c
 ```
 adda_mpi -m 1.05 0 -grid 1024 -size 640 -ntheta 1800 -iter bicgstab -eps 4
 ```
+
+## X2. Aggregate of 1 million spheres
+
+The aggregates consisisted of 1 million spheres with size parameter 1.76 and refractive index 1.5 + 0.0001i, packed with volume fraction 20%. Outer shape of the aggregate is spherical with circumscribing size parameter 301. ADDA was executed with a command line:
+```
+adda -m 1.5 0.0001 -shape read n1000000_dpl10.geom -dpl 10.0003 -ntheta 1800 -eps 3
+```
+This is the maximum size we could reach, but it was only for a single aggregate in fixed orientation. Thus, it was not included in the paper in contrast to the results for [10<sup>5</sup> spheres](#t2-aggregate-of-105-spheres-averaged-over-orientations), where we could peform orientation averaging. 
 
 # Largest number of dipoles
 
@@ -77,3 +87,11 @@ This simulation was performed in frame of a benchmark study: Yurkin M.A., Maltse
 adda -m 1.2 0 -size 260 -grid 512 -ntheta 1440 -iter bicgstab -chpoint 17h [-chp_load]
 ```
 where the last option was used for every incantation except the first one. Use of checkpoint system was necessary, since at that time no single job could use more than 1200 processor-hours on [LISA](https://userinfo.surfsara.nl/systems/lisa/description).
+
+## T2. Aggregate of 10<sup>5</sup> spheres, averaged over orientations
+
+The aggregates consisisted of 100 000 spheres with size parameter 1.76 and refractive index 1.5 + 0.0001i, packed with volume fraction 20%. Outer shape of the aggregate is spherical with circumscribing size parameter 140. The orientation of the aggregate was averaged, by performing 58 independent ADDA simulations and using 512 scattering planes for each orientation. ADDA was executed with a command line:
+```
+adda -m 1.5 0.0001 -shape read 1h_10dpl.geom -dpl 10.0 -ntheta 1800 -eps 2 -orient avg avg-all.dat
+```
+The results were compared with other methods in Penttilä A., Markkanen J., Väisänen T., Räbinä J., Yurkin M.A., and Muinonen K. How much is enough? The convergence of finite sample scattering properties to those of infinite media, [_J. Quant. Spectrosc. Radiat. Transfer_ **262**, 107524](http://doi.org/10.1016/j.jqsrt.2021.107524) (2021). One of the graphs is shown on [another wiki page](ComparisonOtherCodes/#aggregate-of-spheres). Even larger aggregate [has been simulated](#x2-aggregate-of-1-million-spheres), but only in a fixed orientation.

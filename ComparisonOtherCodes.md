@@ -12,13 +12,14 @@ Many researchers have used ADDA and compared it with other codes based on the DD
 - [Particles near surface](#particles-near-surface)
 - [Decay rate enhancements](#decay-rate-enhancements)
 - [Inhomogeneous anisotropic sphere](#inhomogeneous-anisotropic-sphere)
+- [Aggregate of spheres](#aggregate-of-spheres)
 - [References](#references)
 
 <!-- tocstop -->
 
 # Other DDA codes
 
-Comparison of four different DDA codes, including ADDA 0.7a and [DDSCAT 6.1](http://www.astro.princeton.edu/~draine/DDSCAT.6.1.html), was performed by ([Penttila et al. 2007](#penttila2007)) for simulation of different wavelength-sized particles both in single orientation and averaged over all orientations. Here we present a brief summary and a few sample results from this paper. ADDA is faster than other codes by a factor of 2.3 to 16 and it is the least memory consuming code. Results of simulations of light scattering by a sphere in a fixed orientation are shown in the following figure. All scatterers considered in this section have volume-equivalent size parameter 5.1 and refractive index 1.313. SIRRI and ZDD denote codes by Simulintu Oy in Finland and Zubko and Shkuratov respectively. All codes result in almost identical relative error of _S_<sub>11</sub>(_θ_), as compared with the Mie theory, showing that the codes use the same formulation of DDA, except SIRRI that is slightly different.
+Comparison of four different DDA codes, including ADDA 0.7a and [DDSCAT 6.1](http://www.astro.princeton.edu/~draine/DDSCAT.6.1.html), was performed by ([Penttilä et al. 2007](#penttila2007)) for simulation of different wavelength-sized particles both in single orientation and averaged over all orientations. Here we present a brief summary and a few sample results from this paper. ADDA is faster than other codes by a factor of 2.3 to 16 and it is the least memory consuming code. Results of simulations of light scattering by a sphere in a fixed orientation are shown in the following figure. All scatterers considered in this section have volume-equivalent size parameter 5.1 and refractive index 1.313. SIRRI and ZDD denote codes by Simulintu Oy in Finland and Zubko and Shkuratov respectively. All codes result in almost identical relative error of _S_<sub>11</sub>(_θ_), as compared with the Mie theory, showing that the codes use the same formulation of DDA, except SIRRI that is slightly different.
 
 ![Different DDA implementations for a sphere](img/sphere_dda.svg)
 
@@ -157,6 +158,22 @@ where both shape file and the list of different refractive indices was generated
 
 The agreement improves with increasing the number of layers. Moreover, if we use the simplest Richardson-type extrapolation of the DDA results to zero layer (dipole) size, see ([Yurkin et al. 2006](#yurkin2006)) for justification, i.e. 2×(result for _n<sub>L</sub>_=64) − (result for _n<sub>L</sub>_=32), the agreement (green vs. blue line in the figure) is almost perfect (mostly within the line width).
 
+# Aggregate of spheres
+
+In the framework of the workshop ["One-Billion-Particle Problem"](http://wiki.helsinki.fi/display/PSR/OBPP) several numerically exact codes (ADDA, multiple-sphere T-matrix - [MSTM](http://www.eng.auburn.edu/%7Edmckwski/scatcodes/), fast superposition T-matrix method - [FaSTMM](http://wiki.helsinki.fi/display/PSR/), discrete exterior calculus - DEC) were compared with several radiative-transfer(RT)-type approximations (RT-CB, RT-CB-ic, R2T2) - see ([Penttilä et al. 2021](#penttila2021)) for details. The test particles were aggregates consisisting of a lot of spheres with size parameter 1.76 and refractive index 1.5 + 0.0001i, packed with volume fraction 20%. In the following the results for 100 000 spheres (aggregate size parameter equal to 140) are discussed.
+
+For DDA simulations a single random aggregate was used, the corresponding shape file was prepared beforehand. Ensemble averaging was replaced by orientation averaging, for which 512 steps over Euler angle _α_ were used (cheap to compute), but only 9 steps over the angles _β_ and _γ_ (in total 58 orientations requiring separate simulations).  ADDA 1.3b4 was executed with a command line:
+```
+adda -m 1.5 0.0001 -shape read 1h_10dpl.geom -dpl 10.0 -ntheta 1800 -eps 2 -orient avg avg-all.dat
+```
+
+The correspoding computational complexity is discussed in [LargestSimulations](LargestSimulations#t2-aggregate-of-1e5-spheres-averaged-over-orientations). The results for intensity and degree of linear polarization (DOLP) versus scattering angles are shown below (part of Fig.2 from [Penttilä et al. 2021](#penttila2021)). The forward-scattering region is excluded, since it is not adequately described by RT methods.
+
+![Aggregate of spheres](img/1e5_spheres.svg)
+
+There is almost perfect agreement between numerically exact codes for the intensity, while the differences in DOLP are within the uncertainties of each method (that can be judged by the corresponding oscillations).
+
+
 # References
 
 1. <a name="bi2010"></a>Bi L., Yang P., Kattawar G.W., and Kahn R. Modeling optical properties of mineral aerosol particles by using nonsymmetric hexahedra, [_Appl. Opt._ **49**, 334–342](http://doi.org/10.1364/AO.49.000334) (2010).
@@ -173,3 +190,4 @@ The agreement improves with increasing the number of layers. Moreover, if we use
 1. <a name="yurkin2013"></a>Yurkin M.A. and Kahnert M. Light scattering by a cube: accuracy limits of the discrete dipole approximation and the T-matrix method, [_J. Quant. Spectrosc. Radiat. Transfer_ **123**, 176–183](http://doi.org/10.1016/j.jqsrt.2012.10.001) (2013).
 1. <a name="yurkin2006"></a>Yurkin M.A., Maltsev V.P., and Hoekstra A.G. Convergence of the discrete dipole approximation. II. An extrapolation technique to increase the accuracy, [_J. Opt. Soc. Am. A_ **23**, 2592–2601](http://doi.org/10.1364/JOSAA.23.002592) (2006).
 1. <a name="zouros2015"></a>Zouros G.P. and Kokkorakis G.C. Electromagnetic scattering by an inhomogeneous gyroelectric sphere using volume integral equation and orthogonal Dini-type basis functions, [_IEEE Trans. Antennas Propag._ **63**, 2665–2676](http://doi.org/10.1109/TAP.2015.2415851) (2015).
+1. <a name="penttila2021"></a>Penttilä A., Markkanen J., Väisänen T., Räbinä J., Yurkin M.A., and Muinonen K. How much is enough? The convergence of finite sample scattering properties to those of infinite media, [_J. Quant. Spectrosc. Radiat. Transfer_ **262**, 107524](http://doi.org/10.1016/j.jqsrt.2021.107524) (2021).
