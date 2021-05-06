@@ -53,7 +53,7 @@ adda_mpi -m 1.05 0 -grid 1024 -size 640 -ntheta 1800 -iter bicgstab -eps 4
 
 The aggregates consisisted of 1 million spheres with size parameter 1.76 and refractive index 1.5 + 0.0001i, packed with volume fraction 20%. Outer shape of the aggregate is spherical with circumscribing size parameter 301. ADDA was executed with a command line:
 ```
-adda -m 1.5 0.0001 -shape read n1000000_dpl10.geom -dpl 10.0003 -ntheta 1800 -eps 3
+adda_mpi -m 1.5 0.0001 -shape read n1000000_dpl10.geom -dpl 10.0003 -ntheta 1800 -eps 3
 ```
 This is the maximum size we could reach, but it was only for a single aggregate in fixed orientation. Thus, it was not included in the paper in contrast to the results for [10<sup>5</sup> spheres](#t2-aggregate-of-105-spheres-averaged-over-orientations), where we could peform orientation averaging. 
 
@@ -63,7 +63,7 @@ This is the maximum size we could reach, but it was only for a single aggregate 
 
 This was a part of a scalability study of ADDA on [Sisu](https://research.csc.fi/sisu-supercomputer), performed by Antti Penttila. The overall parallel efficiency for the largest number of cores (4096) was estimated to be 63%, but it was 77% and 83% for 2048 and 512 cores respectively. ADDA was executed with a command line:
 ```
-adda -size 100 -m 1.31 0.1 -grid 4096 32 8192 -shape box 0.0078125 2 
+adda_mpi -size 100 -m 1.31 0.1 -grid 4096 32 8192 -shape box 0.0078125 2 
 ```
 The size was chosen relatively small (corresponding to very large number of dipoles per wavelength) to keep the simulations fast. However, at least 10 times larger sizes seem feasible with such hardware. In particular, such simulations can be used to study optical properties of effectively infinite inhomogeneous (particulate) slabs.
 
@@ -84,7 +84,7 @@ Moreover, convergence of DDA results with refining discretization was studied to
 
 This simulation was performed in frame of a benchmark study: Yurkin M.A., Maltsev V.P., and Hoekstra A.G. The discrete dipole approximation for simulation of light scattering by particles much larger than the wavelength, [_J. Quant. Spectrosc. Radiat. Transfer_ **106**, 546–557](http://doi.org/10.1016/j.jqsrt.2007.01.033) (2007). ADDA was executed 25 times in a row with a command line:
 ```
-adda -m 1.2 0 -size 260 -grid 512 -ntheta 1440 -iter bicgstab -chpoint 17h [-chp_load]
+adda_mpi -m 1.2 0 -size 260 -grid 512 -ntheta 1440 -iter bicgstab -chpoint 17h [-chp_load]
 ```
 where the last option was used for every incantation except the first one. Use of checkpoint system was necessary, since at that time no single job could use more than 1200 processor-hours on [LISA](https://userinfo.surfsara.nl/systems/lisa/description).
 
@@ -92,6 +92,6 @@ where the last option was used for every incantation except the first one. Use o
 
 The aggregates consisisted of 100 000 spheres with size parameter 1.76 and refractive index 1.5 + 0.0001i, packed with volume fraction 20%. Outer shape of the aggregate is spherical with circumscribing size parameter 140. The orientation of the aggregate was averaged, by performing 58 independent ADDA simulations and using 512 scattering planes for each orientation. ADDA was executed with a command line:
 ```
-adda -m 1.5 0.0001 -shape read 1h_10dpl.geom -dpl 10.0 -ntheta 1800 -eps 2 -orient avg avg-all.dat
+adda_mpi -m 1.5 0.0001 -shape read 1h_10dpl.geom -dpl 10.0 -ntheta 1800 -eps 2 -orient avg avg-all.dat
 ```
 The results were compared with other methods in Penttilä A., Markkanen J., Väisänen T., Räbinä J., Yurkin M.A., and Muinonen K. How much is enough? The convergence of finite sample scattering properties to those of infinite media, [_J. Quant. Spectrosc. Radiat. Transfer_ **262**, 107524](http://doi.org/10.1016/j.jqsrt.2021.107524) (2021). One of the graphs is shown on [another wiki page](ComparisonOtherCodes/#aggregate-of-spheres). Even larger aggregate [has been simulated](#x2-aggregate-of-1-million-spheres), but only in a fixed orientation.
