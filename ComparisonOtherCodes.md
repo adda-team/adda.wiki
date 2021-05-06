@@ -87,7 +87,7 @@ ADDA was compared with the improved geometric optics method (IGOM) for simulatio
 
 ADDA was compared with Tsym, a T-matrix code employing discrete symmetries of the scatterer, for a number of cubes with _kD_=0.1 and 8 (_k_ is the wavenumber, _D_ is the cube edge) and refractive index _m_=1.6+0.01i, 0.1+i, and 10+10i ([Yurkin and Kahnert 2013](#yurkin2013)), pushing the accuracy of both codes to the limit. Here we present only the results for one case - _kD_=8 and _m_=1.6+0.01i. The cube is in fixed orientation with edges along the axes. ADDA v.0.78.2 was used with default settings, except for the FCD formulation and 10<sup>−10</sup> convergence threshold for the iterative solver. The command line was the following:
 ```
-adda -size 8 -m 1.6 0.01 -ntheta 180 -shape box -int fcd -pol fcd -eps 10 -grid <nx>
+adda_mpi -size 8 -m 1.6 0.01 -ntheta 180 -shape box -int fcd -pol fcd -eps 10 -grid <nx>
 ```
 where 5 grid sizes (`<nx>`) were used from 256 to 512, and extrapolation technique ([Yurkin et al. 2006](#yurkin2006)) was employed afterwards. Also, a special technique was used for Tsym results to estimate computational accuracy. Results for the integral scattering quantities are summarized in the following table. Uncertainties (±) are in the last shown digits of the corresponding value and have nominal confidence level of 95%.
 
@@ -164,10 +164,10 @@ In the framework of the workshop ["One-Billion-Particle Problem"](http://wiki.he
 
 For DDA simulations a single random aggregate was used, the corresponding shape file was prepared beforehand. Ensemble averaging was replaced by orientation averaging, for which 512 steps over Euler angle _α_ were used (cheap to compute), but only 9 steps over the angles _β_ and _γ_ (in total 58 orientations requiring separate simulations).  ADDA 1.3b4 was executed with a command line:
 ```
-adda -m 1.5 0.0001 -shape read 1h_10dpl.geom -dpl 10.0 -ntheta 1800 -eps 2 -orient avg avg-all.dat
+adda_mpi -m 1.5 0.0001 -shape read 1h_10dpl.geom -dpl 10.0 -ntheta 1800 -eps 2 -orient avg avg-all.dat
 ```
 
-The correspoding computational complexity is discussed in [LargestSimulations](LargestSimulations#t2-aggregate-of-1e5-spheres-averaged-over-orientations). The results for intensity and degree of linear polarization (DOLP) versus scattering angles are shown below (part of Fig.2 from [Penttilä et al. 2021](#penttila2021)). The forward-scattering region is excluded, since it is not adequately described by RT methods.
+The correspoding computational complexity is discussed in [LargestSimulations](LargestSimulations#t2-aggregate-of-105-spheres-averaged-over-orientations). The results for intensity and degree of linear polarization (DOLP) versus scattering angles are shown below (part of Fig.2 from [Penttilä et al. 2021](#penttila2021)). The forward-scattering region is excluded, since it is not adequately described by RT methods.
 
 ![Aggregate of spheres](img/1e5_spheres.svg)
 
