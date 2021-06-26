@@ -42,7 +42,7 @@ either use built-in `cmd.exe` or install one of Linux-type shells (like MSYS Bas
 
 ## Do you have GUI/wrapper for ADDA? Can ADDA plot its results?
 
-Development of ADDA is focused on its core functionality (that is efficient and large-scale simulations of interaction of electromagnetic waves with particles). Any kind of pre- and post-processing can be implemented by scripts or independent programs without changing the core code. Some examples can be found in [misc/](../tree/master/misc) folder. Also a few [wrappers](Links#codes-that-use-adda) are available.
+Development of ADDA is focused on its core functionality (that is efficient and large-scale simulations of interaction of electromagnetic waves with particles). Any kind of pre- and post-processing can be implemented by scripts or independent programs without changing the core code. Some examples can be found in [misc/](../tree/master/misc) folder. Still, we do offer Java-based GUI ([beta version](https://github.com/adda-team/adda-gui)) for beginning users. Also a few other [wrappers](Links#codes-that-use-adda) are available.
 
 # Defining scattering problem
 
@@ -96,8 +96,11 @@ Currently there is no automatic way to do it, although we plan to implement it (
 
 ## Iterative solver breaks down
 
-Iterative solver in ADDA works reliably in vast majority of cases. However, it is not guaranteed to converge always, which you may notice, e.g., when performing a lot of ADDA simulations in a row (massive parameter sweeps). There are two types of break down:
-* Random (or bad-luck) breakdown happen for a certain unexpected combination of parameters. Usually, ADDA produces error message like "<solver> fails: <parameter> is too small (<value>)". Try to vary the simulation parameter (particle size or refractive index) by as small as 0.01%. Alternatively, use an iterative solver  
+Iterative solvers work reliably in the vast majority of cases. However, they are not guaranteed to converge always, which you may notice, e.g., when performing a lot of ADDA simulations (massive parameter sweeps). There are two types of break down:
+* Random (or bad-luck) breakdowns happen for a certain unexpected combination of parameters. Usually, ADDA produces error message like `<solver> fails: <parameter> is too small (<value>)`. Try to vary the simulation parameter (particle size or refractive index) by as small as 0.01%. Alternatively, use an iterative solver from a different family, e.g., Bi-CGStab or CSYM instead of the default QMR.
+* Stagnation with message like `Residual norm haven't decreased for maximum allowed number of iteration (<value>)`. This usually means that ADDA has reached its applicability limit in terms of particle sizes (relative to the wavelength) and refractive indices. Trying different iterative solvers may help somewhat, but there is no easy way to significantly extend the applicability limit. Increasing imaginary part of the refractive index (adding absorption) usually improves the convergence of the iterative solver. Note, however, that in rare cases the stagnation is caused by breakdown which is not properly detected by ADDA. Thus, trying the above advice for breakdowns is also an option.  
+
+More details are given in Section _Iterative solver_ of the [manual](../blob/master/doc/manual.pdf).
 
 ## I have found a bug in ADDA
 
