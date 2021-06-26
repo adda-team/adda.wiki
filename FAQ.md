@@ -7,8 +7,6 @@ This list is far from being complete, therefore please send your questions to [a
   * [I am new to ADDA and want to simulate ... What should I start with?](#i-am-new-to-adda-and-want-to-simulate--what-should-i-start-with)
   * [How to actually run ADDA?](#how-to-actually-run-adda)
   * [Do you have GUI/wrapper for ADDA? Can ADDA plot its results?](#do-you-have-guiwrapper-for-adda-can-adda-plot-its-results)
-  * [I run ADDA and get strange output (different from my expectations). What should I do?](#i-run-adda-and-get-strange-output-different-from-my-expectations-what-should-i-do)
-  * [I have found a bug in ADDA. What should I do?](#i-have-found-a-bug-in-adda-what-should-i-do)
 - [Defining scattering problem](#defining-scattering-problem)
   * [How to simulate light scattering by a particle which shape can not be described by any of the ADDA predefined shapes?](#how-to-simulate-light-scattering-by-a-particle-which-shape-can-not-be-described-by-any-of-the-adda-predefined-shapes)
   * [How to visualize shape files of ADDA?](#how-to-visualize-shape-files-of-adda)
@@ -18,6 +16,10 @@ This list is far from being complete, therefore please send your questions to [a
   * [How is the Mueller matrix, produced by ADDA, defined and/or normalized?](#how-is-the-mueller-matrix-produced-by-adda-defined-andor-normalized)
   * [How to calculate near-field using ADDA?](#how-to-calculate-near-field-using-adda)
   * [How to calculate the wavelength spectrum of extinction/scattering/etc.?](#how-to-calculate-the-wavelength-spectrum-of-extinctionscatteringetc)
+- [Troubleshooting](#troubleshooting)
+  * [I run ADDA and get strange output (different from my expectations)](#i-run-adda-and-get-strange-output-different-from-my-expectations)
+  * [Iterative solver breaks down](#iterative-solver-breaks-down)
+  * [I have found a bug in ADDA](#i-have-found-a-bug-in-adda)
 
 <!-- tocstop -->
 
@@ -41,20 +43,6 @@ either use built-in `cmd.exe` or install one of Linux-type shells (like MSYS Bas
 ## Do you have GUI/wrapper for ADDA? Can ADDA plot its results?
 
 Development of ADDA is focused on its core functionality (that is efficient and large-scale simulations of interaction of electromagnetic waves with particles). Any kind of pre- and post-processing can be implemented by scripts or independent programs without changing the core code. Some examples can be found in [misc/](../tree/master/misc) folder. Also a few [wrappers](Links#codes-that-use-adda) are available.
-
-## I run ADDA and get strange output (different from my expectations). What should I do?
-
-* Make sure you are using the latest version of ADDA. Read carefully the relevant parts of the [manual](../blob/master/doc/manual.pdf).
-* Check this FAQ.
-* If that does not help, you're encouraged to send your question to [adda-discuss@googlegroups.com](mailto:adda-discuss@googlegroups.com). Please try to make your question as specific as possible. If your question is based on a particular run, provide all relevant input and output files, at least `log`.
-
-## I have found a bug in ADDA. What should I do?
-
-* Make sure you are using the latest version of ADDA. If you modified the code yourself, try the original release.
-* Look at the list of known bugs at the [issue tracker](../labels/bug), maybe your bug is already known.
-* Try to understand how exactly the bug occurs, write down the sequence of actions that lead to it.
-* Please try to localize the bug, i.e. try to remove as much command line parameters as possible without removing the bug. Also try to use default versions of input files, which you have modified.
-* [Submit your bug](../issues/new) to the issue tracker, including input files and makefiles that you used for compilation (if you changed any of the latter). Do not forget to include all the relevant output files, at least `log`. Please also include a brief description of your operation system and hardware. We will try to fix the bug as soon as possible.
 
 # Defining scattering problem
 
@@ -97,3 +85,25 @@ We are currently working to implement this feature in a convenient manner ([#10]
 ## How to calculate the wavelength spectrum of extinction/scattering/etc.?
 
 Currently there is no automatic way to do it, although we plan to implement it ([#35](../issues/35)). Currently one may either perform separate simulation for each value of wavelength, or semi-automate this process by some kind of script or wrapper. The latter options are discussed in comments to [#35](../issues/35).
+
+# Troubleshooting
+
+## I run ADDA and get strange output (different from my expectations)
+
+* Make sure you are using the latest version of ADDA. Read carefully the relevant parts of the [manual](../blob/master/doc/manual.pdf).
+* Check this FAQ.
+* If that does not help, you're encouraged to send your question to [adda-discuss@googlegroups.com](mailto:adda-discuss@googlegroups.com). Please try to make your question as specific as possible. If your question is based on a particular run, provide all relevant input and output files, at least `log`.
+
+## Iterative solver breaks down
+
+Iterative solver in ADDA works reliably in vast majority of cases. However, it is not guaranteed to converge always, which you may notice, e.g., when performing a lot of ADDA simulations in a row (massive parameter sweeps). There are two types of break down:
+* Random (or bad-luck) breakdown happen for a certain unexpected combination of parameters. Usually, ADDA produces error message like "<solver> fails: <parameter> is too small (<value>)". Try to vary the simulation parameter (particle size or refractive index) by as small as 0.01%. Alternatively, use an iterative solver  
+
+## I have found a bug in ADDA
+
+* Make sure you are using the latest version of ADDA. If you modified the code yourself, try the original release.
+* Look at the list of known bugs at the [issue tracker](../labels/bug), maybe your bug is already known.
+* Try to understand how exactly the bug occurs, write down the sequence of actions that lead to it.
+* Please try to localize the bug, i.e. try to remove as much command line parameters as possible without removing the bug. Also try to use default versions of input files, which you have modified.
+* [Submit your bug](../issues/new) to the issue tracker, including input files and makefiles that you used for compilation (if you changed any of the latter). Do not forget to include all the relevant output files, at least `log`. Please also include a brief description of your operation system and hardware. We will try to fix the bug as soon as possible.
+
