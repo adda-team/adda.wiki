@@ -17,6 +17,7 @@ A variety of links to different application examples of ADDA and to related code
 * [R wrapper for ADDA](https://github.com/baptiste/adda/wiki/wrapper_primer).
 * [Python wrapper for ADDA](https://github.com/aquilesC/plasmon_adda) to calculate spectra of nanoparticles ([tutorial](https://www.aquicarattino.com/science/plasmon-resonance/)).
 * [Python tool](https://github.com/yasokada/pySpherepts_171126) to generate spherical-quadrature points and wrappers/code snippets ([1](https://qiita.com/7of9/items/62151891b11b53857b46), [2](https://qiita.com/7of9/items/5c52189aba265d4c9d09)) to use them for orientation averaging with ADDA.
+* [Graphical user interface](https://github.com/adda-team/adda-gui) based on Java (work in progress).
 
 # Tools that operate with ADDA input/output
 
