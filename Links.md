@@ -53,6 +53,7 @@ The following are works in progress with varying degree of completeness. Use the
 * [nanoDDSCAT+](https://nanohub.org/resources/ddaplus) - GUI front end for DDSCAT.
 * [OpenDDA](http://www.opendda.org/) - highly-optimized DDA code, uses both MPI and OpenMP parallelization.
 * [IF-DDA](https://github.com/pchaumet/IF-DDA) - idiot-friendly DDA, a Fortran code (uses FFT and OpenMP) with GUI front end.
+* [IF-DDAM](https://github.com/pchaumet/IF-DDAM) - same as IF-DDA, but for multilayered host medium (and only 2D FFT is used).
 * [DDA-GPU](https://github.com/steffen-kiess/dda) - GPU-accelerated (using OpenCL) DDA code. Algorithms are partly based on ADDA.
 * [DDA-SI](https://scattport.org/index.php/light-scattering-software/volume-integral/list/448-dda-si-home-page) - Matlab DDA code which includes surface interaction (by Sommerfeld integrals), but lacks FFT acceleration.
 * [MPDDA](https://github.com/MasoudShabani/MPDDA-1.0) - basic DDA implementation on Matlab, which uses FFT and GPU.
