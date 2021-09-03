@@ -18,12 +18,15 @@ A variety of links to different application examples of ADDA and to related code
 * [Python wrapper for ADDA](https://github.com/aquilesC/plasmon_adda) to calculate spectra of nanoparticles ([tutorial](https://www.aquicarattino.com/science/plasmon-resonance/)).
 * [Python tool](https://github.com/yasokada/pySpherepts_171126) to generate spherical-quadrature points and wrappers/code snippets ([1](https://qiita.com/7of9/items/62151891b11b53857b46), [2](https://qiita.com/7of9/items/5c52189aba265d4c9d09)) to use them for orientation averaging with ADDA.
 * [Graphical user interface](https://github.com/adda-team/adda-gui) based on Java (work in progress).
+* [Tutorial](https://github.com/rskschrom/dda_tutorial) for applying ADDA to complex ice crystals.
 
 # Tools that operate with ADDA input/output
 
 Here we do not list tools/workflows that are supplied in [misc/](../blob/master/misc/) folder.
 
 * [LiteBil](http://users.abo.fi/jkniivil/litebil/) allows visualization of ADDA and DDSCAT shape files.
+* The following tools produce shape files for ADDA:
+  * [crystal_dda](https://github.com/rskschrom/crystal_dda) - Python script generating shape files of 2D planar branched ice crystals.
 * The following tools produce shape files for DDSCAT that can also be read by ADDA:
   * [DDSCAT File Conversion Tool](http://nanohub.org/resources/ddaconvert) converts `.obj` files to shape files. Similar to [misc/pip](../blob/master/misc/pip/).
   * [DDA polyhedral targets](http://www.fisica.unam.mx/cecilia/codes.html) - a collection of codes to generate shape files of polyhedra.
