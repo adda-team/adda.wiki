@@ -16,23 +16,23 @@
 In the following we provide short recipes which may work out of the box on most systems. They allow one to compile sequential (standard), MPI (for distributed-memory clusters) and OpenCL (for GPU acceleration) versions of ADDA. If these recipes do not work or you want to understand all available compilation modes and options, scroll below. Before executing the recipes, download the ADDA package (source) and position yourself in its `src/` directory. For instance, this may be accomplished by (if you have git installed):
 ```
 git clone https://github.com/adda-team/adda.git
-cd src
+cd adda/src
 ```
 Each recipe consists of three parts. First two lines compile sequential ADDA, while the remaining lines are optional (for MPI and OCL parts). After the recipe is finished, compiled executables are `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl`, respectively.
 
 ## Unix
-
+The following is based on `apt`, the default package manager for Ubuntu. You can, naturally, use `apt-get` instead, while many other package manager on any Unix system will require only minor modifications of the package names.
 ```
-sudo apt-get install gcc gfortran libfftw3-dev
+sudo apt install gcc gfortran libfftw3-dev
 make seq
-sudo apt-get libopenmpi-dev
+sudo apt install libopenmpi-dev
 make mpi
-sudo apt-get ocl-icd-opencl-dev libclfft-dev
+sudo apt install ocl-icd-opencl-dev libclfft-dev
 make ocl
 ```
 
 ## MacOS
-
+The following is based on [Homebrew](https://brew.sh/), a popular package manager for MacOS. But other managers may work similarly. 
 ```
 brew install gcc fftw3
 make seq CC=gcc-11
@@ -53,7 +53,7 @@ Compiling ADDA on Windows is harder, thus we recommend to use precompiled [execu
 
 ADDA can be compiled on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed. Core parts of ADDA are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below). `make` command should be run in the `src/` directory of the ADDA repository (package) - possible targets are [listed below](#compilation-targets).
 
-The [Makefile](../blob/master/src/Makefile) is designed to work out-of-box on many systems using [GNU compilers](http://www.gnu.org/software/gcc/) (intercompatible versions of `gcc` and `gfortran` are required). However, [FFTW3 package need to be installed](InstallingFFTW3) on your system. Moreover, MPI version of ADDA requires [installed MPI implementation](InstallingMPI). Using the latter, ADDA can run both on multiprocessor systems (clusters) and on multicore processors of a single PC, as well as on heterogeneous hardware.
+The [Makefile](../blob/master/src/Makefile) is designed to work out of the box on many systems using [GNU compilers](http://www.gnu.org/software/gcc/) (intercompatible versions of `gcc` and `gfortran` are required). However, [FFTW3 package need to be installed](InstallingFFTW3) on your system. Moreover, MPI version of ADDA requires [installed MPI implementation](InstallingMPI). Using the latter, ADDA can run both on multiprocessor systems (clusters) and on multicore processors of a single PC, as well as on heterogeneous hardware.
 
 The OpenCL version of ADDA is designed to use graphic cards (GPUs) to accelerate computations. It requires [OpenCL environment](OpenCL) and [clFFT library](InstallingclFFT) (alternatively, slower built-in OpenCL FFT routines can be used). The future goal is to make OpenCL version capable of running on other compatible hardware, including hybrid CPU-GPUs and [Cell processors](http://en.wikipedia.org/wiki/Cell_(microprocessor)).
 
