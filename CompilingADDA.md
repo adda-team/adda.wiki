@@ -18,7 +18,7 @@ In the following we provide short recipes which may work out of the box on most 
 git clone https://github.com/adda-team/adda.git
 cd adda/src
 ```
-Each recipe consists of three parts. First two lines compile sequential ADDA, while the remaining lines are optional (for MPI and OCL parts). After the recipe is finished, compiled executables are `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl`, respectively.
+Each recipe consists of three parts. First two lines compile sequential ADDA, while the remaining lines are optional (for MPI and OCL parts). After the recipe is finished, compiled executables are `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl`, respectively. You can also combine all package installations into one command, and all ADDA compilations - into a single `make all`.
 
 ## Unix
 The following is based on `apt`, the default package manager for Ubuntu. You can, naturally, use `apt-get` instead, while many other package manager on any Unix system will require only minor modifications of the package names.
@@ -32,18 +32,18 @@ make ocl
 ```
 
 ## MacOS
-The following is based on [Homebrew](https://brew.sh/), a popular package manager for MacOS. But other managers may work similarly. 
+The following is based on [Homebrew](https://brew.sh/), a popular package manager for MacOS. But other managers may work similarly.
 ```
-brew install gcc fftw
-make seq CC=gcc-11
+brew install gcc fftw 
+make seq OPTIONS=HOMEBREW CC=gcc-11
 brew install open-mpi
-make mpi CC=gcc-11
+make mpi OPTIONS=HOMEBREW CC=gcc-11
 brew install clfft
-make ocl CC=gcc-11
+make ocl OPTIONS=HOMEBREW CC=gcc-11
 ```
 The above commands use the GCC compiler instead of the default Clang for C and C++ sources. This is required for automatic linking of standard Fortran libraries (used by GFortran included in the latest `gcc` package), but may slightly decrease runtime performance and require changes with each major `gcc` update. Alternatively, replace `CC=gcc-11` by
 * `FORT_LIB_PATH=/opt/homebrew/Cellar/gcc/11.2.0/lib/gcc/11` (requires changes with each minor `gcc` update)
-* or `FORT_LIB_PATH=/usr/local/gfortran/lib` (requires installing `gfortran` with [standalone installer](https://github.com/fxcoudert/gfortran-for-macOS/releases)) 
+* or `FORT_LIB_PATH=/usr/local/gfortran/lib` (requires installing `gfortran` with [standalone installer](https://github.com/fxcoudert/gfortran-for-macOS/releases))
 
 ## Windows
 
@@ -113,10 +113,11 @@ Note that multi-word value of `OPTIONS` need to be enclosed in quotes.
 |           | `CLFFT_APPLE`      | Uses built-in clFFT routines by Apple for OpenCL version (requires C++ compiler). This is recommended if you have problems [installing clFFT](InstallingclFFT). |
 |           | `OCL_BLAS`         | Uses clBLAS library (need to be [separately installed](InstallingclBLAS)) for iterative solver ([under development](../issues/199), currently only works with the BiCG method) |
 |           | `NO_GITHASH`       | Disables obtaining the current git hash of the source code during compilation. Use it only if the corresponding procedure causes any problems. |
+|           | `HOMEBREW`         | Adds paths to libraries and headers of packages installed by Homebrew (using environmental variable `HOMEBREW_PREFIX`). Use this option if these paths are not set system-wide. |
 | `EXTRA_FLAGS`    | any  | Additional flags to be passed to the compiler (for all languages). For instance, `-m32` to compile 32-bit binaries in a 64-bit environment. |
 | `FFTW3_INC_PATH` | path | Path to directory with FFTW3 headers. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system. |
 | `FFTW3_LIB_PATH` | path | Path to directory with FFTW3 library. May be not needed, if FFTW3 is [installed](InstallingFFTW3) on a whole system. |
-| `FORT_LIB_PATH`  | path | Path to directory with Fortran libraries. Usually not needed, except for macOS. |
+| `FORT_LIB_PATH`  | path | Path to directory with Fortran libraries. Usually not needed, except for some macOS systems. |
 
 Although [Makefile](../blob/master/src/Makefile) contain options for several compilers, described above, the new releases are usually tested only with GNU compilers. So the options for other compilers may be outdated. If you modify these options to successfully compile the current version of ADDA, please communicate these modifications to the [discussion group](http://groups.google.com/group/adda-discuss), so they can be incorporated in future releases.
 
