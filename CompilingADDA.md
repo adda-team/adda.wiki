@@ -34,7 +34,7 @@ make ocl
 ## MacOS
 The following is based on [Homebrew](https://brew.sh/), a popular package manager for MacOS. But other managers may work similarly. 
 ```
-brew install gcc fftw3
+brew install gcc fftw
 make seq CC=gcc-11
 brew install open-mpi
 make mpi CC=gcc-11
