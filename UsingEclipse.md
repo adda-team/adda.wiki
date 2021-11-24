@@ -46,6 +46,7 @@ Build targets are easy to set and is recommended as the first step. They can be 
 * Right click on folder `src/` -> New... , input `seq` into the Target Name, leave everything else checked and press OK. 
 * Repeat for other build targets (`mpi`, `ocl`, `clean`, `cleanseq`, `cleanmpi`, `cleanocl`.
 You can now click on the build targets to have three basic compilation regimes of ADDA with make options set above (although this build configuration is called `seq`). `clean...` targets are the first to try if something weird is happening during the compilation.
+
 Similarly, you can make build targets in misc folder (for example, for `misc/hyperfun`, `misc/near_field`, and `misc/pip`). For that:
 * Right click on the corresponding folder -> New... 
 * Target Name -> `all`
