@@ -9,7 +9,7 @@ All places in the code, where something should be added, are commented. These co
   * either `yx_ratio` (_D<sub>y</sub>_/_D<sub>x</sub>_) or `n_boxY` (_n<sub>y</sub>_);
   * either `zx_ratio` (_D<sub>z</sub>_/_D<sub>x</sub>_) or `n_boxZ` (_n<sub>z</sub>_);
   * `Nmat_need` – number of different domains in this shape;
-  * `volume_ratio` – ratio of particle volume (in units of dipoles) to _n<sub>x</sub>_<sup>3</sup>, it is used for dpl correction;
+  * `volume_ratio` – ratio of particle volume to _D<sub>x</sub>_<sup>3</sup>, it is used for dpl correction;
   * `n_boxX` - grid size for the particle, defined by shape (only when relevant);
   * `n_sizeX` – absolute size of the particle, defined by shape (only when relevant);
   * all other auxiliary variables that are used in shape generation (below).
