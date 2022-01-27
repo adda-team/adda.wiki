@@ -17,7 +17,7 @@ The following summarizes our experience of using [Eclipse IDE](https://www.eclip
 
 # Basic installation
 
-Install Eclipse IDE for C/C++ Developers (CDT) from [Downloads](https://www.eclipse.org/downloads/) (first, get installer). It includes git integration (Egit) and WikiText editor plugin. Eclipse IDE for Scientific Computing also looks suitable (additionally includes tools for Fortran, MPI, and OpenMP), but we haven't tried it. The following is based on version 2019-03.
+Install Eclipse IDE for C/C++ Developers (CDT) from [Downloads](https://www.eclipse.org/downloads/) (first, get installer). It includes git integration (Egit) and WikiText editor plugin. Eclipse IDE for Scientific Computing also looks suitable (additionally includes tools for Fortran, MPI, and OpenMP), but we haven't tried it. The following is based on version 2019-03 (where it was thoroughly tested). But certain changes were required for version 2021-12, thus, several actions below need to be performed only for specific (and similar) Eclipse versions.
 
 If upgrading, choose an existing workspace at the runtime (the project will appear automatically with most settings). 
 Otherwise, create a new workspace and do the following:
@@ -31,11 +31,14 @@ Eclipse have build configurations, build targets, and launch (run/debug/profile)
 * C/C++ Build -> (main window) -> 
   * Manage Configurations... -> rename `Default` into `seq` _(optional)_
   * Builder Settings -> (sub-window) -> 
-    * Use default build command -> uncheck
-    * Build command -> `make -s OPTIONS=DEBUG` (silent unless errors, and leave debugging symbols to use internal Eclipse capabilities)
+    * _(2019-03)_ Use default build command -> uncheck
+    * _(2019-03)_ Build command -> `make -s OPTIONS=DEBUG` (silent unless errors, and leave debugging symbols to use internal Eclipse capabilities)
     * Makefile Generation -> Generate makefiles automatically -> uncheck
     * Build location -> Build directory -> `${workspace_loc:/ADDA/src}` or select path to `src/` folder after pressing Workspace... or "File system...".
-  * Behavior -> (sub-window) -> Build (Incremental Build) -> seq _(optional)_
+  * Behavior -> (sub-window) -> 
+    * _(2021-12)_ Use custom build arguments -> uncheck
+    * _(2021-12)_ Build arguments -> `-s OPTIONS=DEBUG`
+    * Build (Incremental Build) -> seq _(optional)_
   
 Here and further, when updating settings, do not forget to apply them - look for buttons "Apply" or "Apply and Close".
     
