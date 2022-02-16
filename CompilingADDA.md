@@ -35,6 +35,8 @@ make ocl
 The following is based on [Homebrew](https://brew.sh/), a popular package manager for MacOS. But other managers may work similarly.
 ```
 brew install gcc fftw 
+export CPATH=`xcrun --show-sdk-path`/usr/include
+export LDFLAGS=-L`xcrun --show-sdk-path`/usr/lib
 make seq OPTIONS=HOMEBREW CC=gcc-11
 brew install open-mpi
 make mpi OPTIONS=HOMEBREW CC=gcc-11
