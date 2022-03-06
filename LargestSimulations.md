@@ -44,7 +44,7 @@ _The values in bold are the largest (the hardest to reach) ones for a particular
 
 ## X1. Sphere with size parameter 320 and refractive index 1.05
 
-This was a benchmark simulation, performed to test the performance and extreme capabilities of ADDA on [MareNostrum](https://www.bsc.es/marenostrum/marenostrum/technical-information). ADDA was executed with a command line:
+This was a benchmark simulation, performed to test the performance and extreme capabilities of ADDA on [MareNostrum](https://www.bsc.es/marenostrum/marenostrum/technical-information). It is published in Yurkin M.A. and Hoekstra A.G. The discrete-dipole-approximation code ADDA: capabilities and known limitations, [_J. Quant. Spectrosc. Radiat. Transfer_ **112**, 2234–2247](http://doi.org/10.1016/j.jqsrt.2011.01.031) (2011). ADDA was executed with a command line:
 ```
 adda_mpi -m 1.05 0 -grid 1024 -size 640 -ntheta 1800 -iter bicgstab -eps 4
 ```
