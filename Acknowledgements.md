@@ -30,6 +30,7 @@ We do not list here ADDA contributors recognized by GitHub, i.e. [commit authors
 * Code for iterative solver `bcgs2` is based on [zbcg2.f90](http://www.math.uu.nl/people/vorst/zbcg2.f90) by M.A. Botchev and D.R. Fokkema.
 * Neoklis Kyriazis is the author of [NEC2C](https://github.com/cvvs/nec2c), from which Sommerfeld integration routines are used.
 * Stefania D'Agostino contributed the first version of the code to calculate dipole decay-rate enhancement.
+* Shanjie Zhang and Jianming Jin are the authors of Bessel-functions routines ([bessel.f90](../blob/master/src/fort/bessel.f90)).
 
 # Dependencies
 
@@ -58,5 +59,5 @@ While ADDA can be executed alone, it is much more powerful when used together (l
 * The NATO Science for Peace program (project 977976, 2002-2006)
 * European Research Council (ERC)  (Starting Grant FP7 [Project DEDOM](https://erc.europa.eu/projects-figures/erc-funded-projects/results?search_api_views_fulltext=dedom), 2008-2013).
 * Program of the Russian Government "Research and educational personnel of innovative Russia" - contract [P2497](https://4science.ru/project/09-P2497) (2009-2011) and grant [8752](https://4science.ru/project/8752/1) (2012-2013).
-* Russian Science Foundation - grants [14-15-00155](http://rscf.ru/en/enprjcard?rid=14-15-00155) (2014-2016) and [18-12-00052](http://rscf.ru/en/enprjcard?rid=18-12-00052) (2018-2020)
+* Russian Science Foundation - grants [14-15-00155](http://rscf.ru/en/enprjcard?rid=14-15-00155) (2014-2016) and [18-12-00052](http://rscf.ru/en/enprjcard?rid=18-12-00052) (2018-2022)
 * Russian Foundation for Basic Research - grant [18-01-00502](http://www.rfbr.ru/rffi/ru/project_search/o_2070758) (2018-2020)
