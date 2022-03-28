@@ -49,7 +49,11 @@ The above commands use the GCC compiler instead of the default Clang for C and C
 
 ## Windows
 
-Compiling ADDA on Windows is harder, thus we recommend to use precompiled [executables for 64-bit Windows](../releases). If you still want to compile ADDA yourself, we provide [detailed instructions](InstallingMinGW) for that using [MinGW-w64](http://mingw-w64.sourceforge.net/) environment.
+Compiling ADDA on Windows is harder, thus we recommend to use precompiled [executables for 64-bit Windows](../releases). 
+
+If you still want to compile ADDA yourself, we provide [detailed instructions](InstallingMinGW) for that using [MinGW-w64](http://mingw-w64.sourceforge.net/) environment. Alternatively, you can use:
+* [MSYS2](https://www.msys2.org). It is simpler to install and use than MinGW-w64, but has some limitations (see [our experience with it](UsingMSYS2)). 
+* [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl) (WSL). Then you will have Ubuntu inside Windows - just follow the instructions [above](#unix). Importantly, if you obtain the source by `git clone`, this should be done inside the WSL. And the compiled binaries can be executed only inside the WSL. OpenCL support inside the WSL is also limited - try it at your own risk.
 
 # Basic explanation and dependencies
 

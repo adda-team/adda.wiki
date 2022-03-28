@@ -17,7 +17,8 @@
 [Installing clFFT](InstallingclFFT)  
 [Installing clBLAS](InstallingclBLAS)  
 [Using sparse mode](SparseMode)  
-[Installing MinGW](InstallingMinGW)  
+[Installing MinGW](InstallingMinGW)
+[Using MSYS2](UsingMSYS2)
 
 ### Publications, etc.
 
