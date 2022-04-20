@@ -13,6 +13,7 @@ Development of ADDA is mostly performed in the framework of scientific projects.
   * [Gold nanoparticles](#gold-nanoparticles)
   * [Surface mode](#surface-mode)
   * [Rectangular dipoles](#rectangular-dipoles)
+  * [WKB approximation as initial guess](#wkb-approximation-as-initial-guess)
   * [Shapes](#shapes)
     + [Axisymmetric](#axisymmetric)
     + [Bisphere](#bisphere)
@@ -44,6 +45,7 @@ Development of ADDA is mostly performed in the framework of scientific projects.
   * [Convergence of the DDA](#convergence-of-the-dda)
   * [Extrapolation technique](#extrapolation-technique)
   * [Symmetry tests for the DDA results](#symmetry-tests-for-the-dda-results)
+  * [Review of a point dipole](#review-of-a-point-dipole)
 
 <!-- tocstop -->
 
@@ -88,6 +90,10 @@ Yurkin M.A. and Huntemann M. Rigorous and fast discrete dipole approximation for
 ## Rectangular dipoles
 
 Smunev D.A., Chaumet P.C., and Yurkin M.A. Rectangular dipoles in the discrete dipole approximation, [_J. Quant. Spectrosc. Radiat. Transfer_ **156**, 67–79](http://doi.org/10.1016/j.jqsrt.2015.01.019) (2015).
+
+## WKB approximation as initial guess
+
+Inzhevatkin K.G. and Yurkin M.A. Uniform-over-size approximation of the internal fields for scatterers with low refractive-index contrast, [_J. Quant. Spectrosc. Radiat. Transfer_ **277**, 107965](http://doi.org/10.1016/j.jqsrt.2021.107965) (2022).
 
 ## Shapes
 
@@ -211,3 +217,7 @@ Yurkin M.A., Maltsev V.P., and Hoekstra A.G. Convergence of the discrete dipole 
 ## Symmetry tests for the DDA results
 
 Schmidt K., Yurkin M.A., and Kahnert M. A case study on the reciprocity in light scattering computations, [_Opt. Express_ **20**, 23253–23274](http://doi.org/10.1364/OE.20.023253) (2012).
+
+## Review of a point dipole
+
+Moskalensky A.E. and Yurkin M.A. A point electric dipole: From basic optical properties to the fluctuation-dissipation theorem, [_Rev. Phys._ **6**, 100047](http://doi.org/10.1016/j.revip.2020.100047) (2021).
