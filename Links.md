@@ -13,7 +13,7 @@ A variety of links to different application examples of ADDA and to related code
 
 # Codes that use ADDA
 
-* [HoloPy](http://launchpad.net/holopy) can be used as a Python wrapper for ADDA ([tutorial](http://manoharan.seas.harvard.edu/holopy/users/dda_tutorial.html)).
+* [HoloPy](https://github.com/manoharan-lab/holopy) can be used as a Python wrapper for ADDA ([tutorial](https://holopy.readthedocs.io/en/latest/tutorial/dda_tutorial.html)).
 * [R wrapper for ADDA](https://github.com/baptiste/adda/wiki/wrapper_primer).
 * [Python wrapper for ADDA](https://github.com/aquilesC/plasmon_adda) to calculate spectra of nanoparticles ([tutorial](https://www.aquicarattino.com/science/plasmon-resonance/)).
 * [Python tool](https://github.com/yasokada/pySpherepts_171126) to generate spherical-quadrature points and wrappers/code snippets ([1](https://qiita.com/7of9/items/62151891b11b53857b46), [2](https://qiita.com/7of9/items/5c52189aba265d4c9d09)) to use them for orientation averaging with ADDA.
