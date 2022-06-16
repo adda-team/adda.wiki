@@ -34,7 +34,7 @@ Currently there are only a very small number of examples. Users are encouraged t
 | Number of runs of iterative solver | 1 | 2 | 2 | 1 | 1 | **116** |
 | Number of processor cores | 512 | 1008 | **4096** | 560 | 64 | 240 |
 | Processor time, THz×hours | 8.8 | 41 | 0.2 | 1.1 | **90** | 35 |
-| Total memory used, GB | 698 | 662 | **1093** | 772 | 71 | 65 |
+| Total memory used, GiB | 698 | 662 | **1093** | 772 | 71 | 65 |
 | ADDA version | 0.79a2 | **1.3b4** | 1.2 | 0.79 | 0.75b | **1.3b4** |
 | Supercomputer | [MareNostrum](https://www.bsc.es/marenostrum/marenostrum/technical-information) | [Sisu](https://research.csc.fi/sisu-supercomputer) | [Sisu](https://research.csc.fi/sisu-supercomputer) | [LISA](https://userinfo.surfsara.nl/systems/lisa/description) | [LISA](https://userinfo.surfsara.nl/systems/lisa/description) | [Sisu](https://research.csc.fi/sisu-supercomputer) |
 

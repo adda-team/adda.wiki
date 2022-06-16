@@ -2,7 +2,7 @@
 
 - [Quick recipes](#quick-recipes)
   * [Unix](#unix)
-  * [MacOS](#macos)
+  * [macOS](#macos)
   * [Windows](#windows)
 - [Basic explanation and dependencies](#basic-explanation-and-dependencies)
 - [Compilation targets](#compilation-targets)
@@ -31,8 +31,8 @@ sudo apt install ocl-icd-opencl-dev libclfft-dev
 make ocl
 ```
 
-## MacOS
-The following is based on [Homebrew](https://brew.sh/), a popular package manager for MacOS. But other managers may work similarly.
+## macOS
+The following is based on [Homebrew](https://brew.sh/), a popular package manager for macOS. But other managers may work similarly.
 ```
 brew install gcc fftw 
 export CPATH=`xcrun --show-sdk-path`/usr/include
