@@ -52,12 +52,12 @@ The simplest is to specify your particle by a shape file. However, if your shape
 
 To produce a shape file you can use any programming language/software. ADDA contains a couple of auxiliary packages to alleviate this problem:
 
-* Point-in-polyhedron (`misc/pip`, see [description](../blob/master/misc/pip/README)) allows transformation of [.obj](http://en.wikipedia.org/wiki/Wavefront_.obj_file) format (and several other common 3D formats) into the format readable by ADDA. There is also [another code](http://nanohub.org/resources/ddaconvert/) (related) with similar functionality.
-* Hyperfun (`misc/hyperfun`, see [description](../blob/master/misc/hyperfun/README)) provides a toolchain for working with [Hyperfun models](http://hyperfun.org). Part of this toolchain can be used to transform other shape formats, like [.wrl](http://en.wikipedia.org/wiki/VRML).
+* Point-in-polyhedron (`misc/pip`, see [description](../blob/master/misc/pip/README.md)) allows transformation of [.obj](http://en.wikipedia.org/wiki/Wavefront_.obj_file) format (and several other common 3D formats) into the format readable by ADDA. There is also [another code](http://nanohub.org/resources/ddaconvert/) (related) with similar functionality.
+* Hyperfun (`misc/hyperfun`, see [description](../blob/master/misc/hyperfun/README.md)) provides a toolchain for working with [Hyperfun models](http://hyperfun.org). Part of this toolchain can be used to transform other shape formats, like [.wrl](http://en.wikipedia.org/wiki/VRML).
 
 ## How to visualize shape files of ADDA?
 
-The most general solution is freely available software [LiteBil](http://users.abo.fi/jkniivil/litebil/). It allows both quick testing of shape files produced by ADDA or other software, and producing nice pictures for publication.
+A general solution is freely available software [LiteBil](http://users.abo.fi/jkniivil/litebil/) (only for Windows). It allows both quick testing of shape files produced by ADDA or other software, and producing nice pictures for publication.
 
 There are also tools developed by Roman Schuh, which are available upon request. See [this discussion](http://groups.google.com/group/adda-discuss/browse_thread/thread/c715bd07cc9274d8#) for details.
 
