@@ -156,7 +156,7 @@ where both shape file and the list of different refractive indices was generated
 
 ![Inhomogeneous anisotropic sphere](img/inhom_anis_sphere.svg)
 
-The agreement improves with increasing the number of layers. Moreover, if we use the simplest Richardson-type extrapolation of the DDA results to zero layer (dipole) size, see ([Yurkin et al. 2006](#yurkin2006)) for justification, i.e. 2×(result for _n<sub>L</sub>_=64) − (result for _n<sub>L</sub>_=32), the agreement (green vs. blue line in the figure) is almost perfect (mostly within the line width).
+The agreement improves with increasing the number of layers. Moreover, if we use the simplest Richardson-type extrapolation of the DDA results to zero layer (dipole) size, see ([Yurkin et al. 2006](#yurkin2006)) for justification, i.e. 2×(result for _n_<sub>L</sub>=64) − (result for _n_<sub>L</sub>=32), the agreement (green vs. blue line in the figure) is almost perfect (mostly within the line width).
 
 # Aggregate of spheres
 
