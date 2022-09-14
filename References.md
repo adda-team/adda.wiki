@@ -26,6 +26,8 @@ Development of ADDA is mostly performed in the framework of scientific projects.
     + [Ellipsoid](#ellipsoid)
     + [Red blood cell (RBC)](#red-blood-cell-rbc)
     + [Granule generator](#granule-generator)
+  * [Incident fields](#incident-fields)
+    + [Bessel beam](#bessel-beam)
   * [Calculated quantities](#calculated-quantities)
     + [Radiation forces](#radiation-forces)
     + [Internal fields](#internal-fields)
@@ -141,6 +143,12 @@ Yurkin M.A. [_Discrete dipole simulations of light scattering by blood cells_](h
 ### Granule generator
 
 Yurkin M.A., Semyanov K.A., Maltsev V.P., and Hoekstra A.G. Discrimination of granulocyte subtypes from light scattering: theoretical analysis using a granulated sphere model, [_Opt. Express_ **15**, 16561–16580](http://doi.org/10.1364/OE.15.016561) (2007).
+
+## Incident fields
+
+### Bessel beam
+
+Glukhova S.A. and Yurkin M.A. Vector Bessel beams: General classification and scattering simulations, [_Phys. Rev. A_ **106**, 033508](https://doi.org/10.1103/PhysRevA.106.033508) (2022).
 
 ## Calculated quantities
 
