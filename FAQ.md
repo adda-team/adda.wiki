@@ -10,6 +10,7 @@ This list is far from being complete, therefore please send your questions to [a
 - [Defining scattering problem](#defining-scattering-problem)
   * [How to simulate light scattering by a particle which shape can not be described by any of the ADDA predefined shapes?](#how-to-simulate-light-scattering-by-a-particle-which-shape-can-not-be-described-by-any-of-the-adda-predefined-shapes)
   * [How to visualize shape files of ADDA?](#how-to-visualize-shape-files-of-adda)
+  * [How to simulate scattering of a beam, which is not implemented as one of ADDA predefined options?](#how-to-simulate-scattering-of-a-beam-which-is-not-implemented-as-one-of-adda-predefined-options)
   * [How to simulate light scattering by a particle embedded in a homogeneous non-absorbing medium?](#how-to-simulate-light-scattering-by-a-particle-embedded-in-a-homogeneous-non-absorbing-medium)
   * [How to calculate scattering by a particle near or inside the infinite plane-parallel plane substrate?](#how-to-calculate-scattering-by-a-particle-near-or-inside-the-infinite-plane-parallel-plane-substrate)
 - [Calculated quantities](#calculated-quantities)
@@ -48,18 +49,23 @@ Development of ADDA is focused on its core functionality (that is efficient and 
 
 ## How to simulate light scattering by a particle which shape can not be described by any of the ADDA predefined shapes?
 
-The simplest is to specify your particle by a shape file. However, if your shape can easily be described in some parametric form and you are going to simulate a lot of particles with shapes from this class or if you think other users will probably simulate the same shapes, you are encouraged to [implement new shape inside ADDA](AddingShape).
+The simplest is to specify your particle by a shape file. This file can be produced any programming language/software, but a number of available options are [listed here](Links#tools-that-operate-with-adda-inputoutput). ADDA itself contains a couple of auxiliary packages to produce shape files:
 
-To produce a shape file you can use any programming language/software. ADDA contains a couple of auxiliary packages to alleviate this problem:
+* Point-in-polyhedron (`misc/pip`, see [description](../blob/master/misc/pip/README.md)) allows transformation of [.obj](http://en.wikipedia.org/wiki/Wavefront_.obj_file) format (and several other common 3D formats) into the format readable by ADDA.
+* Hyperfun (`misc/hyperfun`, see [description](../blob/master/misc/hyperfun/README.md)) provides a toolchain for working with [Hyperfun models](http://hyperfun.org).
 
-* Point-in-polyhedron (`misc/pip`, see [description](../blob/master/misc/pip/README.md)) allows transformation of [.obj](http://en.wikipedia.org/wiki/Wavefront_.obj_file) format (and several other common 3D formats) into the format readable by ADDA. There is also [another code](http://nanohub.org/resources/ddaconvert/) (related) with similar functionality.
-* Hyperfun (`misc/hyperfun`, see [description](../blob/master/misc/hyperfun/README.md)) provides a toolchain for working with [Hyperfun models](http://hyperfun.org). Part of this toolchain can be used to transform other shape formats, like [.wrl](http://en.wikipedia.org/wiki/VRML).
+Finally, if your shape can be easily  described in some parametric form and you are going to simulate a lot of particles with shapes from this class or if you think other users will probably simulate the same shapes, you are encouraged to [implement it inside ADDA](AddingShape).
 
 ## How to visualize shape files of ADDA?
 
 A general solution is freely available software [LiteBil](http://users.abo.fi/jkniivil/litebil/) (only for Windows). It allows both quick testing of shape files produced by ADDA or other software, and producing nice pictures for publication.
 
 There are also tools developed by Roman Schuh, which are available upon request. See [this discussion](http://groups.google.com/group/adda-discuss/browse_thread/thread/c715bd07cc9274d8#) for details.
+
+## How to simulate scattering of a beam, which is not implemented as one of ADDA predefined options?
+
+The simplest is to specify your incident field by a beam file. This file can be produced any programming language/software, but some available options are [listed here](Links#tools-that-operate-with-adda-inputoutput). Moreover, if you are going to run a lot of simulations with beams from this class or if you think other users will probably find this beam class useful, you are encouraged to [implement it inside ADDA](AddingBeam).
+
 
 ## How to simulate light scattering by a particle embedded in a homogeneous non-absorbing medium?
 
@@ -109,4 +115,3 @@ More details are given in Section _Iterative solver_ of the [manual](../blob/mas
 * Try to understand how exactly the bug occurs, write down the sequence of actions that lead to it.
 * Please try to localize the bug, i.e. try to remove as much command line parameters as possible without removing the bug. Also try to use default versions of input files, which you have modified.
 * [Submit your bug](../issues/new) to the issue tracker, including input files and makefiles that you used for compilation (if you changed any of the latter). Do not forget to include all the relevant output files, at least `log`. Please also include a brief description of your operation system and hardware. We will try to fix the bug as soon as possible.
-
