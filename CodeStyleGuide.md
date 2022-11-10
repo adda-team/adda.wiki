@@ -122,6 +122,7 @@ Most of the above format settings are available as [configuration file](files/ec
   [ADDA v1.2](../releases/tag/v1.2)
   ```
 * Note that these relative links do not appear properly in the preview (when editing wikis online). The latter would add `/<WikiName>` in the middle that would disappear after the edit is finalized.
+* To refer to a section inside the wiki page, use `WikiName#heading` (the link to a specific heading can be found by hovering the mouse to the left of it). Do not insert `/` before `#` - the corresponding link will work, but all relative links inside this page - will not.
 * New wiki page should also be specified in a proper section of the [sidebar](_Sidebar).
 * Publications in the text or in the reference lists are formatted using the same format, see ,e.g., [Publications](Publications) and [Comparison with other codes](ComparisonOtherCodes). We also provide [citation style](files/github_wiki.csl) in open format [CSL](https://citationstyles.org/).
 
