@@ -11,7 +11,7 @@ The aim of this page is to give a feeling of how large light scattering simulati
   * [N2. Red blood cell with very fine discretization](#n2-red-blood-cell-with-very-fine-discretization)
 - [Largest processor time](#largest-processor-time)
   * [T1. Sphere with size parameter 130 and refractive index 1.2](#t1-sphere-with-size-parameter-130-and-refractive-index-12)
-  * [T2. Aggregate of 105 spheres, averaged over orientations](#t2-aggregate-of-1e5-spheres-averaged-over-orientations)
+  * [T2. Aggregate of 10<sup>5</sup> spheres, averaged over orientations](#t2-aggregate-of-105-spheres-averaged-over-orientations)
 
 <!-- tocstop -->
 
