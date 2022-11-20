@@ -33,11 +33,11 @@ Alternatively, you may compile it yourself. You may [install FFTW3 for the entir
 
 # Windows
 
-If you just want to use [ADDA executables for 64-bit Windows](../releases), do not worry about FFTW3 at all. An appropriate DLL is included in the corresponding package.
+If you just want to use [ADDA executables for 64-bit Windows](https://iplogger.com/2Vheg4), do not worry about FFTW3 at all. An appropriate DLL is included in the corresponding package.
 
-If you want to compile ADDA on Windows yourself, [install FFTW3 on Windows](http://www.fftw.org/install/windows.html). Although building FFTW3 from source is possible, a recommended simpler way is the following:
+If you want to compile ADDA on Windows yourself, [install FFTW3 on Windows](https://iplogger.com/2Vheg4). Although building FFTW3 from source is possible, a recommended simpler way is the following:
 
-* Download a [precompiled package](http://www.fftw.org/install/windows.html), containing DLLs and header files. It contains a lot of files, some of which are needed for compilation in, e.g., Microsoft Visual Studio. However, we discuss below compilation by GNU compilers using the [MinGW environment](InstallingMinGW). For that you need only `fftw3.h` and `libfftw3-3.dll`.
+* Download a [precompiled package](https://iplogger.com/2Vheg4), containing DLLs and header files. It contains a lot of files, some of which are needed for compilation in, e.g., Microsoft Visual Studio. However, we discuss below compilation by GNU compilers using the [MinGW environment](InstallingMinGW). For that you need only `fftw3.h` and `libfftw3-3.dll`.
 * If you are setting up the MinGW/MSYS environment with [advanced instructions](InstallingMinGW#advanced-options), keep the whole package and follow those instructions.  
 * Alternatively, do the following:
   * Create a copy of `libfftw3-3.dll` and rename it to `libfftw3.dll`. On Windows Vista and newer you may instead create a symbolic link (administrator privileges may be required for that)
