@@ -6,7 +6,9 @@ If you are not sure, what is ADDA (pronounced /ˈɑddɑ/) and whether it suits y
 
 When you decide to give ADDA a try, obtain one of the [releases](../releases). You may either get the source code and [compile](CompilingADDA) it yourself or get compiled executables for 64-bit Windows. The current source code can be obtained directly from the [repository](../), e.g., by cloning it with git.
 
-After that you may immediately proceed to the hands-on [Tutorial](Tutorial) and make a few quick simulations. If you prefer a more thorough approach, please take a look at the [manual](../blob/master/doc/manual.pdf), which covers all aspects of performing light scattering simulations with ADDA.
+An alternative way is to use a [standalone GUI](https://github.com/adda-team/adda-gui), which will guide you through obtaining the ADDA executable and running simulations. It is the simplest way to familirize yourself with various simulation options and built-in particle shapes (as well, as corresponding command line arguments). 
+
+If you are not afraid of command-line interface you may proceed to the hands-on [Tutorial](Tutorial) and make a few quick simulations. If you prefer a more thorough approach and want to get the most out of ADDA, please take a look at the [manual](../blob/master/doc/manual.pdf), which covers all aspects of performing light scattering simulations with ADDA.
 
 If you need any help with ADDA or have a question, not included in the [FAQ](FAQ), please [write](mailto:adda-discuss@googlegroups.com) to the [discussion group](http://groups.google.com/group/adda-discuss). Moreover, you are encouraged to use [issue tracker](../issues) both to report bugs and to propose new features, improvements, etc.
 

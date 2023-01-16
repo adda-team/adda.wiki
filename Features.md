@@ -61,6 +61,7 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 
 # Easy to use
 
+* A [standalone GUI](https://github.com/adda-team/adda-gui) for beginning users.
 * Powerful command line interface.
 * Internal help system (`-h [...]` command line option).
 * A lot of information in the [wiki pages](Home) and [manual](../blob/master/doc/manual.pdf).
@@ -73,7 +74,7 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 
 # Reliable
 
-* Tested and trusted by the community. By end of 2016 it was used in [more than 200 journal papers from 29 countries](Publications).
+* Tested and trusted by the community. By end of 2016 it was used in [more than 200 journal papers from 29 countries](Publications). By 2023 there are more than 400 papers.
 * Tested by [comparison with other methods and codes](ComparisonOtherCodes).
 * New releases are tested against the previous ones by automatic testing suites.
 * Open development process, including [issue tracker](../issues) and availability of the [current source](../), allows pre-release testing.

@@ -43,7 +43,7 @@ either use built-in `cmd.exe` or install one of Linux-type shells (like MSYS Bas
 
 ## Do you have GUI/wrapper for ADDA? Can ADDA plot its results?
 
-Development of ADDA is focused on its core functionality (that is efficient and large-scale simulations of interaction of electromagnetic waves with particles). Any kind of pre- and post-processing can be implemented by scripts or independent programs without changing the core code. Some examples can be found in [misc/](../tree/master/misc) folder. Still, we do offer Java-based GUI ([beta version](https://github.com/adda-team/adda-gui)) for beginning users. Also a few other [wrappers](Links#codes-that-use-adda) are available.
+Yes, we do offer [Java-based GUI](https://github.com/adda-team/adda-gui) for beginning users. Also a few other [wrappers](Links#codes-that-use-adda) are available. Note, however, that development of ADDA is focused on its core functionality (that is efficient and large-scale simulations of interaction of electromagnetic waves with particles). Any kind of pre- and post-processing can be implemented by scripts or independent programs without changing the core code. Some examples can be found in [misc/](../tree/master/misc) folder. 
 
 # Defining scattering problem
 
@@ -58,9 +58,7 @@ Finally, if your shape can be easily  described in some parametric form and you 
 
 ## How to visualize shape files of ADDA?
 
-A general solution is freely available software [LiteBil](http://users.abo.fi/jkniivil/litebil/) (only for Windows). It allows both quick testing of shape files produced by ADDA or other software, and producing nice pictures for publication.
-
-There are also tools developed by Roman Schuh, which are available upon request. See [this discussion](http://groups.google.com/group/adda-discuss/browse_thread/thread/c715bd07cc9274d8#) for details.
+A general solution for Windows is freely available software [LiteBil](http://users.abo.fi/jkniivil/litebil/). It allows both quick testing of shape files produced by ADDA or other software, and producing nice pictures for publication. Visualization of built-in shapes (varying their parameters) is possible with [ADDA GUI](https://github.com/adda-team/adda-gui) for any OS. Other options, including Python scripts are discussed in [this discussion](http://groups.google.com/group/adda-discuss/browse_thread/thread/c715bd07cc9274d8#).
 
 ## How to simulate scattering of a beam, which is not implemented as one of ADDA predefined options?
 

@@ -17,7 +17,7 @@ A variety of links to different application examples of ADDA and to related code
 * [R wrapper for ADDA](https://github.com/baptiste/adda/wiki/wrapper_primer).
 * [Python wrapper for ADDA](https://github.com/aquilesC/plasmon_adda) to calculate spectra of nanoparticles ([tutorial](https://www.aquicarattino.com/science/plasmon-resonance/)).
 * [Python tool](https://github.com/yasokada/pySpherepts_171126) to generate spherical-quadrature points and wrappers/code snippets ([1](https://qiita.com/7of9/items/62151891b11b53857b46), [2](https://qiita.com/7of9/items/5c52189aba265d4c9d09)) to use them for orientation averaging with ADDA.
-* [Graphical user interface](https://github.com/adda-team/adda-gui) based on Java (work in progress).
+* [Graphical user interface](https://github.com/adda-team/adda-gui) based on Java.
 * [Tutorial](https://github.com/rskschrom/dda_tutorial) for applying ADDA to complex ice crystals.
 
 # Tools that operate with ADDA input/output
@@ -43,7 +43,7 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
 
 The following are works in progress with varying degree of completeness. Use them at your own risk and refer to corresponding developers for further information. Due to the nature of project-driven scientific software, some of them stay dormant for years, but we still hope to merge them into the `master` repository someday.
 
-* Bessel beams implementation - [fork](https://github.com/stefaniagl/adda), [#209](../issues/209).
+* Bessel beams implementation - already in the `master` branch, [#209](../issues/209).
 * Simulations of electron-energy-loss spectroscopy (EELS) - [fork](https://github.com/alkichigin/adda), [#155](../issues/155).
 * Improved (potentially) FCD formulation - [branch ifcd](../tree/ifcd).
 * OpenCL acceleration for the Sparse mode - [branch sparse_ocl](../tree/sparse_ocl).
