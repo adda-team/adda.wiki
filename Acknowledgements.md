@@ -28,7 +28,7 @@ We do not list here ADDA contributors recognized by GitHub, i.e. [commit authors
 * Roman Schuh and Thomas Wriedt contributed "Point in Polyhedron" tool ([misc/pip](../blob/master/misc/pip)), using the code by John Burkardt ([ivread_wr.f90](../blob/master/misc/pip/ivread_wr.f90)).
 * Josef Gasteiger contributed tool chain to work with Hyperfun models ([misc/hyperfun](../blob/master/misc/hyperfun)).
 * Code for iterative solver `bcgs2` is based on [zbcg2.f90](http://www.math.uu.nl/people/vorst/zbcg2.f90) by M.A. Botchev and D.R. Fokkema.
-* Neoklis Kyriazis is the author of [NEC2C](https://github.com/cvvs/nec2c), from which Sommerfeld integration routines are used.
+* Neoklis Kyriazis is the author of [NEC2C](https://github.com/cvvs/nec2c), from which we took the first version of Sommerfeld integration routines.
 * Stefania D'Agostino contributed the first version of the code to calculate dipole decay-rate enhancement.
 * Shanjie Zhang and Jianming Jin are the authors of Bessel-functions routines ([bessel.f90](../blob/master/src/fort/bessel.f90)).
 
