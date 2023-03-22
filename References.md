@@ -34,6 +34,7 @@ Development of ADDA is mostly performed in the framework of scientific projects.
     + [Near fields](#near-fields)
     + [Mueller matrix integrated over the azimuthal angle](#mueller-matrix-integrated-over-the-azimuthal-angle)
     + [Decay rate (emission) enhancement](#decay-rate-emission-enhancement)
+    + [EELS and cathodoluminescence](#EELS-and-cathodoluminescence)
   * [Comparisons](#comparisons)
     + [with other DDA codes](#with-other-dda-codes)
     + [with other light-scattering methods](#with-other-light-scattering-methods)
@@ -174,6 +175,10 @@ Yurkin M.A. Symmetry relations for the Mueller scattering matrix integrated over
 
 * D’Agostino S., Della Sala F., and Andreani L.C. Dipole decay rates engineering via silver nanocones, [_Plasmonics_ **8**, 1079–1086](http://doi.org/10.1007/s11468-013-9512-3) (2013).
 * Moskalensky A.E. and Yurkin M.A. Energy budget and optical theorem for scattering of source-induced fields, [_Phys. Rev. A_ **99**, 053824](http://doi.org/10.1103/PhysRevA.99.053824) (2019).
+
+### EELS and cathodoluminescence
+
+Kichigin A.A. and Yurkin M.A. Simulating electron energy-loss spectroscopy and cathodoluminescence for particles in arbitrary host medium using the discrete dipole approximation, [_J. Phys. Chem. C_ **127**, 4154–4167](https://doi.org/10.1021/acs.jpcc.2c06813) (2023).
 
 ## Comparisons
 
