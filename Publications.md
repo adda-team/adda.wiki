@@ -1,8 +1,8 @@
-Below we list journal papers that use results of simulations using ADDA. They are sorted by authors' last names within each year; the latter are listed in reverse chronological order. Those (review) papers, which only mention ADDA, are not included. The list is updated in bulk approximately once a year (but a few recent years are currently missing). If you know a missing paper from previous years, please [create an issue](../issues/new). Similar list of papers with full bibliographic data can be found in [Zotero library](https://www.zotero.org/myurkin/collections/QF45ITEJ/).
+Below we list journal papers that use results of simulations using ADDA. They are sorted by authors' last names within each year; the latter are listed in reverse chronological order. Those (review) papers, which only mention ADDA, are not included. The list is updated in bulk approximately once a year (**but several recent years are currently missing**). If you know a missing paper from previous years, please [create an issue](../issues/new). Similar list of papers with full bibliographic data can be found in [Zotero library](https://www.zotero.org/myurkin/collections/QF45ITEJ/).
 
 <!-- toc -->
 
-- [2016 (38)](#2016-38)
+- [2016 (44)](#2016-44)
 - [2015 (40)](#2015-40)
 - [2014 (26)](#2014-26)
 - [2013 (30)](#2013-30)
@@ -21,15 +21,18 @@ Based on these publications ADDA has been used in 29 countries, as shown in the 
 
 [![ADDA usage around the world](img/adda_map.png)](http://scattering.ru/adda_map.html)
 
-# 2016 (38)
+# 2016 (44)
 
 1. Alpeggiani F., D’Agostino S., Sanvitto D., and Gerace D. Visible quantum plasmonics from metallic nanodimers, [_Sci. Rep._ **6**, 34772](http://doi.org/10.1038/srep34772) (2016).
 1. Arif K.M. Discrete dipole approximation simulation of bead enhanced diffraction grating biosensor, [_J. Quant. Spectrosc. Radiat. Transfer_ **179**, 105–111](http://doi.org/10.1016/j.jqsrt.2016.03.022) (2016).
 1. Bi L. and Yang P. Tunneling effects in electromagnetic wave scattering by nonspherical particles: A comparison of the Debye series and physical-geometric optics approximations, [_J. Quant. Spectrosc. Radiat. Transfer_ **178**, 93–107](http://doi.org/10.1016/j.jqsrt.2015.11.022) (2016).
+1. Carattino A., Keizer V.I.P., Schaaf M.J.M., and Orrit M. Background suppression in imaging gold nanorods through detection of anti-Stokes emission, [_Biophys. J._ **111**, 2492–2499](https://doi.org/10.1016/j.bpj.2016.10.035) (2016).
 1. Carattino A., Khatua S., and Orrit M. In situ tuning of gold nanorod plasmon through oxidative cyanide etching, [_Phys. Chem. Chem. Phys._ **18**, 15619–15624](http://doi.org/10.1039/C6CP01679K) (2016).
 1. Collier C.T., Hesse E., Taylor L., Ulanowski Z., Penttilä A., and Nousiainen T. Effects of surface roughness with two scales on light scattering by hexagonal ice crystals large compared to the wavelength: DDA results, [_J. Quant. Spectrosc. Radiat. Transfer_ **182**, 225–239](http://doi.org/10.1016/j.jqsrt.2016.06.007) (2016).
 1. Geffrin J.-M., Chamtouri M., Merchiers O., Tortel H., Litman A., Bailly J.-S., Lacroix B., Francoeur M., and Vaillon R. The Surface Wave Scattering-Microwave Scanner (SWS-MS), [_J. Quant. Spectrosc. Radiat. Transfer_ **168**, 1–9](http://doi.org/10.1016/j.jqsrt.2015.08.019) (2016).
+1. Gilev K.V., Yurkin M.A., Chernyshova E.S., Strokotov D.I., Chernyshev A.V., and Maltsev V.P. Mature red blood cells: From optical model to inverse light-scattering problem, [_Biomed. Opt. Express_ **7**, 1305–1310](https://doi.org/10.1364/BOE.7.001305) (2016).
 1. Heffernan B.M., Heinson Y.W., Maughan J.B., Chakrabarti A., and Sorensen C.M. Backscattering measurements of micron-sized spherical particles, [_Appl. Opt._ **55**, 3214–3218](http://doi.org/10.1364/AO.55.003214) (2016).
+1. Heinson W.R. and Chakrabarty R.K. Fractal morphology of black carbon aerosol enhances absorption in the thermal infrared wavelengths, [_Opt. Lett._ **41**, 808–811](https://doi.org/10.1364/OL.41.000808) (2016).
 1. Heinson Y.W., Maughan J.B., Ding J., Chakrabarti A., Yang P., and Sorensen C.M. Q-space analysis of light scattering by ice crystals, [_J. Quant. Spectrosc. Radiat. Transfer_ **185**, 86–94](http://doi.org/10.1016/j.jqsrt.2016.08.021) (2016).
 1. Hermann M., Weigelt A., Assmann D., Pfeifer S., Müller T., Conrath T., Voigtländer J., Heintzenberg J., Wiedensohler A., Martinsson B.G., Deshler T., Brenninkmeijer C.A.M., and Zahn A. An optical particle size spectrometer for aircraft-borne measurements in IAGOS-CARIBIC, [_Atmos. Meas. Tech._ **9**, 2179–2194](http://doi.org/10.5194/amt-9-2179-2016) (2016).
 1. Hioki S., Yang P., Baum B.A., Platnick S., Meyer K.G., King M.D., and Riedi J. Degree of ice particle surface roughness inferred from polarimetric observations, [_Atmos. Chem. Phys._ **16**, 7545–7558](http://doi.org/10.5194/acp-16-7545-2016) (2016).
@@ -44,6 +47,7 @@ Based on these publications ADDA has been used in 29 countries, as shown in the 
 1. Lefèvre C., Pagani L., Min M., Poteet C., and Whittet D. On the importance of scattering at 8 μm: Brighter than you think, [_Astron. Astrophys._ **585**, L4](http://doi.org/10.1051/0004-6361/201526999) (2016).
 1. Letu H., Ishimoto H., Riedi J., Nakajima T.Y., C.-Labonnote L., Baran A.J., Nagao T.M., and Sekiguchi M. Investigation of ice particle habits to be used for ice cloud remote sensing for the GCOM-C satellite mission, [_Atmos. Chem. Phys._ **16**, 12287–12303](http://doi.org/10.5194/acp-16-12287-2016) (2016).
 1. Litvinenko A.L., Moskalensky A.E., Karmadonova N.A., Nekrasov V.M., Strokotov D.I., Konokhova A.I., Yurkin M.A., Pokushalov E.A., Chernyshev A.V., and Maltsev V.P. Fluorescence-free flow cytometry for measurement of shape index distribution of resting, partially activated, and fully activated platelets, [_Cytometry A_ **89**, 1010–1016](http://doi.org/10.1002/cyto.a.23003) (2016).
+1. Lu Y., Jiang Z., Aydin K., Verlinde J., Clothiaux E.E., and Botta G. A polarimetric scattering database for non-spherical ice particles at microwave wavelengths, [_Atmos. Meas. Tech._ **9**, 5119–5134](http://doi.org/10.5194/amt-9-5119-2016) (2016).
 1. Maughan J.B., Sorensen C.M., and Chakrabarti A. Q-space analysis of light scattering by Gaussian Random Spheres, [_J. Quant. Spectrosc. Radiat. Transfer_ **174**, 14–21](http://doi.org/10.1016/j.jqsrt.2015.12.002) (2016).
 1. Min M., Rab C., Woitke P., Dominik C., and Ménard F. Multiwavelength optical properties of compact dust aggregates in protoplanetary disks, [_Astron. Astrophys._ **585**, A13](http://doi.org/10.1051/0004-6361/201526048) (2016).
 1. Mishchenko M.I., Dlugach J.M., Yurkin M.A., Bi L., Cairns B., Liu L., Panetta R.L., Travis L.D., Yang P., and Zakharova N.T. First-principles modeling of electromagnetic scattering by discrete and discretely heterogeneous random media, [_Phys. Rep._ **632**, 1–75](http://doi.org/10.1016/j.physrep.2016.04.002) (2016).
@@ -59,8 +63,10 @@ Based on these publications ADDA has been used in 29 countries, as shown in the 
 1. Wu Y., Cheng T., Zheng L., and Chen H. Effect of morphology on the optical properties of soot aggregated with spheroidal monomers, [_J. Quant. Spectrosc. Radiat. Transfer_ **168**, 158–169](http://doi.org/10.1016/j.jqsrt.2015.09.017) (2016).
 1. Yurchuk Y.S., Ustinov V.D., Nikitin S.Y., and Priezzhev A.V. Scattering of a laser beam on a wet blood smear and measurement of red cell size distribution, [_Quant. Electron._ **46**, 515](http://doi.org/10.1070/QEL16108) (2016).
 1. Zhang F. and Li J. A note on double Henyey–Greenstein phase function, [_J. Quant. Spectrosc. Radiat. Transfer_ **184**, 40–43](http://doi.org/10.1016/j.jqsrt.2016.06.016) (2016).
+1. Zhang J., Feng Y., Jiang W., Lu J.Q., Sa Y., Ding J., and Hu X.-H. Realistic optical cell modeling and diffraction imaging simulation for study of optical and morphological parameters of nucleus, [_Opt. Express_ **24**, 366–377](https://doi.org/10.1364/OE.24.000366) (2016).
 1. Zhang J., Wang G., Feng Y., and Sa Y. Comparison of contourlet transform and gray level co-occurrence matrix for analyzing cell-scattered patterns, [_J. Biomed. Opt._ **21**, 086013–086013](http://doi.org/10.1117/1.JBO.21.8.086013) (2016).
 1. Zhang J.-B., Ding L., Wang Y.-P., Zhang L., Wu J.-L., Zheng H.-Y., and Fang L. Theoretical studies on particle shape classification based on simultaneous small forward angle light scattering and aerodynamic sizing, [_Chinese Phys. B_ **25**, 034201](http://doi.org/10.1088/1674-1056/25/3/034201) (2016).
+1. Zouros G.P. and Kokkorakis G.C. Electromagnetic scattering on inhomogeneous gyroelectric bodies of revolution, [_IEEE Trans. Antennas Propag._ **64**, 281–286](https://doi.org/10.1109/TAP.2015.2496107) (2016).
 
 # 2015 (40)
 
