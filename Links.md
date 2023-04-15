@@ -69,6 +69,7 @@ The following are works in progress with varying degree of completeness. Use the
 * [VoxScatter](https://github.com/samuelpgroth/VoxScatter) - Matlab volume-integral-equation code. Can operate as standard DDA or as Method of Moments with evaluation of the double integrals of the Green's tensors. Employs circulant preconditioning.
 * [MARIE](https://github.com/thanospol/MARIE) - Matlab volume-integral-equation code, specialized for magnetic resonance imaging. Contains GUI.
 * [pyGDM](https://pypi.org/project/pyGDM2) - Python/Fortran implementation of Green's dyadic method (equivalent to the DDA), uses matrix inversion instead of FFT and iterative solvers.
+* [PyDScat-GPU](https://github.com/croningp/NanoDiscovery/tree/main/Theory/PyDScat-GPU) - Python implementation of the DDA, based on matrix inversion.
 
 See also
 
