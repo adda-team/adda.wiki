@@ -31,13 +31,13 @@ Eclipse have build configurations, build targets, and launch (run/debug/profile)
 * C/C++ Build -> (main window) -> 
   * Manage Configurations... -> rename `Default` into `seq` _(optional)_
   * Builder Settings -> (sub-window) -> 
-    * _(2019-03)_ Use default build command -> uncheck
-    * _(2019-03)_ Build command -> `make -s OPTIONS=DEBUG` (silent unless errors, and leave debugging symbols to use internal Eclipse capabilities)
+    * _(version 2019-03)_ Use default build command -> uncheck
+    * _(v. 2019-03)_ Build command -> `make -s OPTIONS=DEBUG` (silent unless errors, and leave debugging symbols to use internal Eclipse capabilities)
     * Makefile Generation -> Generate makefiles automatically -> uncheck
     * Build location -> Build directory -> `${workspace_loc:/ADDA/src}` or select path to `src/` folder after pressing Workspace... or "File system...".
   * Behavior -> (sub-window) -> 
-    * _(2021-12)_ Use custom build arguments -> uncheck
-    * _(2021-12)_ Build arguments -> `-s OPTIONS=DEBUG`
+    * _(v. 2021-12)_ Use custom build arguments -> uncheck
+    * _(v. 2021-12)_ Build arguments -> `-s OPTIONS=DEBUG`
     * Build (Incremental Build) -> seq _(optional)_
   
 Here and further, when updating settings, do not forget to apply them - look for buttons "Apply" or "Apply and Close".
