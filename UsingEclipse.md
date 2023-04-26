@@ -1,4 +1,4 @@
-The following summarizes our experience of using [Eclipse IDE](https://www.eclipse.org/) for developing ADDA. Hopefully, some of the information may be useful for other IDEs as well. Surely, we do not suggest that Eclipse is, in any sense, the best IDE, but it does fulfill our needs.
+The following summarizes our experience of using [Eclipse IDE](https://www.eclipse.org/) for developing ADDA. Hopefully, some of the information may be useful for other IDEs as well. Surely, we do not suggest that Eclipse is, in any sense, the best IDE, but it does fulfill our needs. Moreover, any IDE works on top of standard console compilation of ADDA, which need to be [set up separately](CompilingADDA).
 
 <!-- toc -->
 
@@ -17,7 +17,7 @@ The following summarizes our experience of using [Eclipse IDE](https://www.eclip
 
 # Basic installation
 
-Install Eclipse IDE for C/C++ Developers (CDT) from [Downloads](https://www.eclipse.org/downloads/) (first, get installer). It includes git integration (Egit) and WikiText editor plugin. Eclipse IDE for Scientific Computing also looks suitable (additionally includes tools for Fortran, MPI, and OpenMP), but we haven't tried it. The following is based on version 2019-03 (where it was thoroughly tested). But certain changes were required for version 2021-12, thus, several actions below need to be performed only for specific (and similar) Eclipse versions.
+Install Eclipse IDE for C/C++ Developers (CDT) from [Downloads](https://www.eclipse.org/downloads/) (first, get installer). It includes git integration (Egit) and WikiText editor plugin. Eclipse IDE for Scientific Computing also looks suitable (additionally includes tools for Fortran, MPI, and OpenMP), but we haven't tried it. The following is based on version 2019-03 (where it was thoroughly tested). But certain changes were required for version 2021-12, thus, several actions below need to be performed only for specific (and similar) Eclipse versions - they are marked by the corresponding version numbers.
 
 If upgrading, choose an existing workspace at the runtime (the project will appear automatically with most settings). 
 Otherwise, create a new workspace and do the following:
@@ -31,7 +31,7 @@ Eclipse have build configurations, build targets, and launch (run/debug/profile)
 * C/C++ Build -> (main window) -> 
   * Manage Configurations... -> rename `Default` into `seq` _(optional)_
   * Builder Settings -> (sub-window) -> 
-    * _(version 2019-03)_ Use default build command -> uncheck
+    * _(v. 2019-03)_ Use default build command -> uncheck
     * _(v. 2019-03)_ Build command -> `make -s OPTIONS=DEBUG` (silent unless errors, and leave debugging symbols to use internal Eclipse capabilities)
     * Makefile Generation -> Generate makefiles automatically -> uncheck
     * Build location -> Build directory -> `${workspace_loc:/ADDA/src}` or select path to `src/` folder after pressing Workspace... or "File system...".
