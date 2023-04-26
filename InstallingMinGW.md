@@ -13,7 +13,7 @@
 
 To be able to compile ADDA on Windows you need to install MinGW-w64 and MSYS. Other compilers are mentioned in [the end of this file](#other-compilers). Alternatively, we had a [limited success with MSYS2](UsingMSYS2), which automates package installation, but has some limitations.
 
-* Dowload and run [MinGW-w64 installer](https://iplogger.com/2VZeg4).
+* Dowload and run [MinGW-w64 installer](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe).
 * It will propose the latest version and other default options. **Important**, change `Architecture` to `x86_64` to compile native 64-bit application (see [below](#notes-on-32-bit-windows) for 32-bit options). Choice of `Threads` and `Exceptions` does not seem important for ADDA, but will affect the DLLs to be distributed together with ADDA executable. The default choice (`posix` and `seh`, respectively) is used for [releases](../releases) since version 1.4.
 * It will propose the default installation folder inside `C:\Program Files\mingw-w64`. We recommend to remove `Program Files\` from this path, so the installation will be in `C:\mingw-w64`.
 * Further installation will proceed automatically and should install all necessary compiler components, including `gfortran` and `gdb`.
