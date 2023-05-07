@@ -2,7 +2,7 @@
 
 **Welcome to ADDA wikis!**
 
-If you are not sure, what is ADDA (pronounced /ˈɑddɑ/) and whether it suits your needs, look first at its [Features](Features). If your are still unsure and have questions like "Can I use ADDA to ...?", look at the [Frequently asked questions](FAQ).
+If you are not sure, what is ADDA (pronounced /ˈɑddɑ/) and whether it suits your needs, look first at its [Features](Features). If your are still unsure and have questions like "Can I use ADDA to ...?", look at the [Frequently asked questions](FAQ). If you prefer a story-driven explanation, you may look at the slides of recent conference talks about ADDA ([1](https://www.researchgate.net/publication/365273781_Capabilities_of_the_ADDA_code_for_nanophotonics), [2](https://www.researchgate.net/publication/352901289_Slides_RSEMW21_ADDA)) or at [the recorded overview of the DDA](https://youtu.be/072TykearEw).
 
 When you decide to give ADDA a try, obtain one of the [releases](../releases). You may either get the source code and [compile](CompilingADDA) it yourself or get compiled executables for 64-bit Windows. The current source code can be obtained directly from the [repository](../), e.g., by cloning it with git.
 
