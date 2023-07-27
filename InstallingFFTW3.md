@@ -44,6 +44,6 @@ If you want to compile ADDA on Windows yourself, [install FFTW3 on Windows](http
     ```
     mklink libfftw3.dll libfftw3-3.dll
     ```
-    This is required because the FFTW3 DLL package do not contain appropriate import-library file to use during linking. The DLL itself can be used for that, but it needs to be named a little bit differently to be automatically found by the linker.
+    This is required because the FFTW3 DLL package does not contain appropriate import-library file to use during linking. The DLL itself can be used for that, but it needs to be named a little bit differently to be automatically found by the linker.
   * modify the initialization of internal variables `FFTW3_INC_PATH` and `FFTW3_LIB_PATH` in the [Makefile](../blob/master/src/Makefile) to point to the directory(ies) contating `fftw3.h` and `libfftw3.dll` respectively (see [CompilingADDA](CompilingADDA)).
   * To avoid need to move `libfftw3-3.dll` together with ADDA executables add the corresponding folder with to environmental variable `PATH`
