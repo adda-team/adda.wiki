@@ -84,7 +84,7 @@ It is defined as in Bohren & Huffman "Absorption and scattering of Light by Smal
 We are currently working to implement this feature in a convenient manner ([#10](../issues/10)). For now there are two possible workarounds:
 
 * (Recommended)  You may save dipole polarizations to file by ADDA and then use auxiliary package `misc/near_field` (see [description](../blob/master/misc/near_field/nearfield_manual.txt)).
-* Or you may extend the computational box with "dummy" dipoles located at points where you wish to calculate near-field. Saving the internal fields by ADDA will then produce the desired result, but at expense of extra computational time. Please see the section _Near-field_ of the [manual](../blob/master/doc/manual.pdf) for details.
+* Or you may extend the computational box with "dummy" dipoles located at points where you wish to calculate near-field (for a rectangular grid, see `embed_and_join` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools)). Saving the internal fields by ADDA will then produce the desired result, but at expense of extra computational time. Please see the section _Near-field_ of the [manual](../blob/master/doc/manual.pdf) for details.
 
 ## How to calculate the wavelength spectrum of extinction/scattering/etc.?
 
