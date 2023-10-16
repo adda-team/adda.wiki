@@ -56,6 +56,8 @@ The following are works in progress with varying degree of completeness. Use the
 * NetCDF support and front-end - described in [report](https://www.archer.ac.uk/community/eCSE/eCSE07-12/eCSE_Final_Report.pdf), partly reflected at the [fork](https://github.com/cirrusUH/adda).
 * Optimized calculation of Sommerfeld integrals (makes it negligibly fast for most problems) - [fork](https://github.com/anna-ae/adda), [#176](../issues/176).
 * Support for complex refractive index of host (outer) medium and/or complex frequency - [fork](https://github.com/Sunmosk/adda-complex_freq), [#91](../issues/91), [#219](../issues/219).
+* Efficient simulations for many refractive indices at once - [fork](https://github.com/inzhevatkin/adda/tree/Shifted_CG), [#121](../issues/121).
+* Efficient simulations for many incident fields/orientations at once - [fork](https://github.com/inzhevatkin/adda/tree/Bicg_block), [#54](../issues/54).
 
 # Other related (DDA) codes
 
@@ -74,7 +76,7 @@ The following are works in progress with varying degree of completeness. Use the
 * [VoxScatter](https://github.com/samuelpgroth/VoxScatter) - Matlab volume-integral-equation code. Can operate as standard DDA or as Method of Moments with evaluation of the double integrals of the Green's tensors. Employs circulant preconditioning.
 * [MARIE](https://github.com/thanospol/MARIE) - Matlab volume-integral-equation code, specialized for magnetic resonance imaging. Contains GUI.
 * [pyGDM](https://pypi.org/project/pyGDM2) - Python/Fortran implementation of Green's dyadic method (equivalent to the DDA), uses matrix inversion instead of FFT and iterative solvers.
-* [PyDScat-GPU](https://github.com/croningp/NanoDiscovery/tree/main/Theory/PyDScat-GPU) - Python implementation of the DDA, based on matrix inversion.
+* [PyDScat-GPU](https://github.com/croningp/NanoDiscovery/tree/main/Theory/PyDScat-GPU), [RD-DDA](https://github.com/croningp/RD-DDA) - Python implementation of the DDA, based on matrix inversion, and its extension to accelerate multiple simulations (for shapes different by only a single dipole) using rank-one decomposition.
 
 See also
 
