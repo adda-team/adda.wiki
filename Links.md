@@ -61,6 +61,8 @@ The following are works in progress with varying degree of completeness. Use the
 
 # Other related (DDA) codes
 
+This list is limited to the codes, which can simulate particle of finite sizes. Thus, it does not include many "coupled-dipoles" codes focusing on a set of small (nano-)particles, each being approximated by a single dipole (or a combination of electric and magnetic dipole). They can be found at other web sites mentioned at the end of this section.
+
 * [DDSCAT](http://ddscat.wikidot.com/) - popular general-purpose DDA code.
 * [DDscat.C++](http://space.univ.kiev.ua/Choliy/DDscatcpp/) - port of DDSCAT into C++.
 * [nanoDDSCAT+](https://nanohub.org/resources/ddaplus) - GUI front end for DDSCAT.
