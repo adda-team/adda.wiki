@@ -17,9 +17,9 @@ Below we list journal papers that use results of simulations using ADDA. They ar
 
 <!-- tocstop -->
 
-Based on these publications ADDA has been used in 29 countries, as shown in the following map.
+Based on these publications ADDA has been used in 31 countries, as shown in the following map.
 
-[![ADDA usage around the world](img/adda_map.png)](http://scattering.ru/adda_map.html)
+[![ADDA usage around the world](img/adda_map.jpg)](http://scattering.ru/adda_map.html)
 
 # 2016 (44)
 
