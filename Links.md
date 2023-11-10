@@ -29,8 +29,10 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
   * Python scripts to visualize particle shape, colored by x-position, [using Matplotlib](https://qiita.com/7of9/items/0ae5d739dd7276f3e1ca) or [using Povray](https://qiita.com/7of9/items/383dd7ffc630b31db082) (the latter is much faster).
   * `adda_geom_info` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) provides basic information about the shape (e.g., ranges along all axes and mean position).
   * `embed_and_join` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) joins several shapes or puts one into a rectangular box.
+  * `addaview` and `adda_shadow` from [SnowflakeToolkit](https://github.com/milasudril/snowflake-toolkit) - provides 3D visualization or a single oriented image of a shape.
 * Producing shape files:
   * [crystal_dda](https://github.com/rskschrom/crystal_dda) - Python script generating shape files of 2D planar branched ice crystals.
+  * [SnowflakeToolkit](https://github.com/milasudril/snowflake-toolkit) - C++ package for generating ice and snow particles (including aggregates, riming, and melting).
   * `MeshConvert` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) converts `.obj` files to shape ones. Similar to [misc/pip](../blob/master/misc/pip/).
 * Producing shape files for DDSCAT that can also be read by ADDA:
   * [DDSCAT File Conversion Tool](http://nanohub.org/resources/ddaconvert) converts `.obj` files to shape ones. Similar to [misc/pip](../blob/master/misc/pip/).
