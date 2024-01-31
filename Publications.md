@@ -2,7 +2,7 @@ Below we list journal papers that use results of simulations using ADDA, either 
 
 <!-- toc -->
 
-- [2016 (71)](#2016-71)
+- [2016 (70)](#2016-70)
 - [2015 (55)](#2015-55)
 - [2014 (30)](#2014-30)
 - [2013 (37)](#2013-37)
@@ -21,7 +21,7 @@ Based on these publications ADDA (or its results) has been used in 34 countries,
 
 [![ADDA usage around the world](img/adda_map.jpg)](http://scattering.ru/adda_map.html)
 
-# 2016 (71)
+# 2016 (70)
 
 1. Alpeggiani F., D’Agostino S., Sanvitto D., and Gerace D. Visible quantum plasmonics from metallic nanodimers, [_Sci. Rep._ **6**, 34772](http://doi.org/10.1038/srep34772) (2016).
 1. Arif K.M. Discrete dipole approximation simulation of bead enhanced diffraction grating biosensor, [_J. Quant. Spectrosc. Radiat. Transfer_ **179**, 105–111](http://doi.org/10.1016/j.jqsrt.2016.03.022) (2016).
@@ -48,7 +48,6 @@ Based on these publications ADDA (or its results) has been used in 34 countries,
 1. Hioki S., Yang P., Baum B.A., Platnick S., Meyer K.G., King M.D., and Riedi J. Degree of ice particle surface roughness inferred from polarimetric observations, [_Atmos. Chem. Phys._ **16**, 7545–7558](http://doi.org/10.5194/acp-16-7545-2016) (2016).
 1. Hioki S., Yang P., Kattawar G.W., and Hu Y. Truncation of the scattering phase matrix for vector radiative transfer simulation, [_J. Quant. Spectrosc. Radiat. Transfer_ **183**, 70–77](http://doi.org/10.1016/j.jqsrt.2016.06.011) (2016).
 1. Holz R.E., Platnick S., Meyer K., Vaughan M., Heidinger A., Yang P., Wind G., Dutcher S., Ackerman S., et al. Resolving ice cloud optical thickness biases between CALIOP and MODIS using infrared retrievals, [_Atmos. Chem. Phys._ **16**, 5075–5090](http://doi.org/10.5194/acp-16-5075-2016) (2016).
-1. Honeyager R., Liu G., and Nowell H. Voronoi diagram-based spheroid model for microwave scattering of complex snow aggregates, [_J. Quant. Spectrosc. Radiat. Transfer_ **170**, 28–44](http://doi.org/10.1016/j.jqsrt.2015.10.025) (2016).
 1. Iwabuchi H., Saito M., Tokoro Y., Putri N.S., and Sekiguchi M. Retrieval of radiative and microphysical properties of clouds from multispectral infrared measurements, [_Prog. in Earth and Planet. Sci._ **3**, 32](http://doi.org/10.1186/s40645-016-0108-3) (2016).
 1. Järvinen E., Kemppinen O., Nousiainen T., Kociok T., Möhler O., Leisner T., and Schnaiter M. Laboratory investigations of mineral dust near-backscattering depolarization ratios, [_J. Quant. Spectrosc. Radiat. Transfer_ **178**, 192–208](http://doi.org/10.1016/j.jqsrt.2016.02.003) (2016).
 1. Kneifel S., Kollias P., Battaglia A., Leinonen J., Maahn M., Kalesse H., and Tridon F. First observations of triple-frequency radar Doppler spectra in snowfall: Interpretation and applications, [_Geophys. Res. Lett._ **43**, 2015GL067618](http://doi.org/10.1002/2015GL067618) (2016).
