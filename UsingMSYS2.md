@@ -31,7 +31,7 @@ MS-MPI package can be omitted, but if used it replaces the separate installation
 
 clFFT package is not yet available inside MSYS2, but can be installed the same as [when using MinGW](https://github.com/adda-team/adda/wiki/InstallingclFFT#windows). The same applies to [clBLAS](https://github.com/adda-team/adda/wiki/InstallingclBLAS#windows). Thus, only the fallback Apple clFFT can be fully automated. GPU drivers supporting OpenCL are also required (see [instructions](https://github.com/adda-team/adda/wiki/OpenCL#windows)).
 
-The above receipt produces executables that can be run immediately from this terminal, with exception of MPI version, since `mpiexec` (can probably be manually added to `PATH` variable internal to MSYS2). To run them in any other Windows terminal, one needs to provide a number of libraries from `...\msys64\mingw64\bin\` (`...\msys64` is the installation path of MSYS2). Either add this path to the system `PATH` or copy the following files to the folder with ADDA binaries (suitable for distribution):
+The above receipt produces executables that can be run immediately from this terminal, with exception of MPI version, since `mpiexec` is not directly available (can probably be manually added to `PATH` variable internal to MSYS2). To run them in any other Windows terminal, one needs to provide a number of libraries from `...\msys64\mingw64\bin\` (`...\msys64` is the installation path of MSYS2). Either add this path to the system `PATH` or copy the following files to the folder with ADDA binaries (suitable for distribution):
 ```
 libfftw3-3.dll
 libgcc_s_seh-1.dll
