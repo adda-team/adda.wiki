@@ -19,6 +19,7 @@ A variety of links to different application examples of ADDA and to related code
 * [Python tool](https://github.com/yasokada/pySpherepts_171126) to generate spherical-quadrature points and wrappers/code snippets ([1](https://qiita.com/7of9/items/62151891b11b53857b46), [2](https://qiita.com/7of9/items/5c52189aba265d4c9d09)) to use them for orientation averaging with ADDA.
 * [Graphical user interface](https://github.com/adda-team/adda-gui) based on Java.
 * [Tutorial](https://github.com/rskschrom/dda_tutorial) for applying ADDA to complex ice crystals.
+* [addatmatrix](https://gitlab.com/k.czajkowski/addatmatrix/) - Python code to run ADDA with multiple incident fields and calculate the T-matrix. Can also automatically install ADDA as a dependency.
 
 # Tools that operate with ADDA input/output
 
@@ -92,11 +93,11 @@ See also
 # University courses
 
 * [Electromagnetic Scattering II](https://wiki.helsinki.fi/display/opetussuunnitelma/PAP316+Electromagnetic+Scattering+II), University of Helsinki.
-* [Small bodies in the Solar system I, comets](http://wiki.helsinki.fi/display/PSR/Comets), University of Helsinki.
-* [Atmospheric Radiative Transfer](http://irina.eas.gatech.edu/EAS8803_SPRING2012/) ([lecture 18](http://irina.eas.gatech.edu/EAS8803_SPRING2012/Lec18.pdf)), Georgia Institute of Technology.
+* [Small bodies in the Solar system I, comets](https://wiki.helsinki.fi/xwiki/bin/view/PSR/Planetary%20System%20Research%20group/Courses/Comets/), University of Helsinki.
+* [Atmospheric Radiative Transfer](https://eas.gatech.edu/courses/eas8803-5) ([lecture 18](http://web.archive.org/web/20170829155035/http://irina.eas.gatech.edu/EAS8803_SPRING2012/Lec18.pdf)), Georgia Institute of Technology.
 
 # Media
 
 * [History of Russian market of open-source software](http://www.opennet.ru/docs/RUS/fss_history2/) (in Russian, May 2010)
-* [Biophysicist from NSU developed a code for optical studies of interstellar dust, nanoparticles and blood cells](https://nsu.ru/Biofizik_NGU_razrabotal_kompyuternuyu_programmu_dlya_opticheskih_issledovanii_mejzvezdnoi_pili_nanochastic_i_kletok_krovi) (in Russian, May 2016)
+* [Biophysicist from NSU developed a code for optical studies of interstellar dust, nanoparticles and blood cells](https://www.nsu.ru/n/media/news/news-old-site/biofizik-ngu-razrabotal-kompyuternuyu-programmu-dlya-opticheskikh-issledovaniy-mezhzvyezdnoy-pyli-na/) (in Russian, May 2016)
 * [Computer code of Siberian scientists can detect the "decease signal"](http://www.nsktv.ru/news/technology/kompyuternaya_programma_novosibirskikh_uchenykh_pomozhet_raspoznat_signal_bolezni_270520161734/) (Video in Russian, May 2016)
