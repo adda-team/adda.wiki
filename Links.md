@@ -7,7 +7,7 @@ A variety of links to different application examples of ADDA and to related code
 - [Branches/forks of ADDA](#branchesforks-of-adda)
 - [Other related (DDA) codes](#other-related-dda-codes)
 - [University courses](#university-courses)
-- [Media](#media)
+- [Media and consolidated reports](#media-and-consolidated-reports)
 
 <!-- tocstop -->
 
@@ -96,8 +96,13 @@ See also
 * [Small bodies in the Solar system I, comets](https://wiki.helsinki.fi/xwiki/bin/view/PSR/Planetary%20System%20Research%20group/Courses/Comets/), University of Helsinki.
 * [Atmospheric Radiative Transfer](https://eas.gatech.edu/courses/eas8803-5) ([lecture 18](http://web.archive.org/web/20170829155035/http://irina.eas.gatech.edu/EAS8803_SPRING2012/Lec18.pdf)), Georgia Institute of Technology.
 
-# Media
+# Media and consolidated reports
 
 * [History of Russian market of open-source software](http://www.opennet.ru/docs/RUS/fss_history2/) (in Russian, May 2010)
+* McFarquhar G.M. and Um J. Influences of orientation averaging scheme on the scattering properties of atmospheric ice crystals: Applications to atmospheric halo formation, [_2014 Blue Waters Annual Report_](https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/BW_2014_AR.pdf), pp. 48–49.
+* Um J. and McFarquhar G.M. Applicability of geometric optics method for calculations of single scattering properties of atmospheric ice crystals, [_2015 Blue Waters Annual Report_](https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/BW%20Annual%20Report%202015/BW_AR_15.pdf), [pp. 56–57](https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/BW%20Annual%20Report%202015/ST%20PDFs/BWbook2015_Um.pdf).
 * [Biophysicist from NSU developed a code for optical studies of interstellar dust, nanoparticles and blood cells](https://www.nsu.ru/n/media/news/news-old-site/biofizik-ngu-razrabotal-kompyuternuyu-programmu-dlya-opticheskikh-issledovaniy-mezhzvyezdnoy-pyli-na/) (in Russian, May 2016)
 * [Computer code of Siberian scientists can detect the "decease signal"](http://www.nsktv.ru/news/technology/kompyuternaya_programma_novosibirskikh_uchenykh_pomozhet_raspoznat_signal_bolezni_270520161734/) (Video in Russian, May 2016)
+* Um J. and McFarquhar G.M. Dependence of the directional intensity and polarization of light scattered by small ice crystals on their shape and size: Applications for airborne cloud probes, [_2016 Blue Waters Annual Report_](https://bluewaters.ncsa.illinois.edu/portal_data_src/BW_AR_16_linked.pdf), [pp. 76–78](https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/BW%20Annual%20Report%202016/bwar16_um.pdf).
+* Um J. and McFarquhar G.M. Impacts of orientation and morphology of small atmospheric ice crystals on in-situ aircraft measurements: Scattering calculations, [_2017 Blue Waters Annual Report_](https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/BW_AR_2017.pdf), [pp. 92–93](https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/BW%20Annual%20Report%202017/bwar17_um.pdf).
+
