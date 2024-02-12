@@ -92,8 +92,9 @@ See also
 
 # University courses
 
-* [Electromagnetic Scattering II](https://wiki.helsinki.fi/display/opetussuunnitelma/PAP316+Electromagnetic+Scattering+II), University of Helsinki.
-* [Small bodies in the Solar system I, comets](https://wiki.helsinki.fi/xwiki/bin/view/PSR/Planetary%20System%20Research%20group/Courses/Comets/), University of Helsinki.
+* [Computational light scattering](https://wiki.helsinki.fi/xwiki/bin/view/PAP315/), University of Helsinki.
+* [Astrophysical light scattering problems](https://wiki.helsinki.fi/xwiki/bin/view/PAP316/), University of Helsinki.
+* [Small bodies in the Solar system I, comets](https://wiki.helsinki.fi/xwiki/bin/view/PSR/Planetary%20System%20Research%20group/Courses/Comets/), University of Helsinki (2008–2013).
 * [Atmospheric Radiative Transfer](https://eas.gatech.edu/courses/eas8803-5) ([lecture 18](http://web.archive.org/web/20170829155035/http://irina.eas.gatech.edu/EAS8803_SPRING2012/Lec18.pdf)), Georgia Institute of Technology.
 
 # Media and consolidated reports
