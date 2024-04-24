@@ -33,7 +33,7 @@
 
 # macOS
 
-* Get [the package from Homebrew](https://formulae.brew.sh/formula/clfft) or other package manager. Homebrew package is currently disabled (not maintained), but [workaround](https://stackoverflow.com/questions/73586208/can-you-install-disabled-homebrew-packages) exist.
+* Get [the package from Homebrew](https://formulae.brew.sh/formula/clfft) or other package manager. Homebrew package is currently disabled (not maintained), but a [workaround](https://stackoverflow.com/questions/73586208/can-you-install-disabled-homebrew-packages) exists.
 * Otherwise, follow the [Unix instructions](#unix).
 
 # Windows
