@@ -32,20 +32,32 @@ make ocl
 ```
 
 ## macOS
-The following is based on [Homebrew](https://brew.sh/), a popular package manager for macOS. But other managers may work similarly.
+The following is based on [Homebrew](https://brew.sh/), a popular package manager for macOS, while other managers may work similarly. Unfortunately, we are not aware of a perfect recipe for macOS, hence, describe three options, each having some drawbacks. **The first option** is for GCC 13.3 or later:
 ```
 brew install gcc fftw 
 export CPATH=`xcrun --show-sdk-path`/usr/include
 export LDFLAGS=-L`xcrun --show-sdk-path`/usr/lib
-make seq OPTIONS=HOMEBREW CC=gcc-11
+make seq OPTIONS=HOMEBREW CC=gcc-13
 brew install open-mpi
-make mpi OPTIONS=HOMEBREW CC=gcc-11
+make mpi OPTIONS=HOMEBREW CC=gcc-13
 brew install clfft
-make ocl OPTIONS=HOMEBREW CC=gcc-11
+make ocl OPTIONS=HOMEBREW CC=gcc-13
 ```
-The above commands use the GCC compiler instead of the default Clang for C and C++ sources. This is required for automatic linking of standard Fortran libraries (used by GFortran included in the latest `gcc` package), but may slightly decrease runtime performance and require changes with each major `gcc` update. Alternatively, replace `CC=gcc-11` by
-* `FORT_LIB_PATH=/opt/homebrew/Cellar/gcc/11.2.0/lib/gcc/11` (requires changes with each minor `gcc` update)
-* or `FORT_LIB_PATH=/usr/local/gfortran/lib` (requires installing `gfortran` with [standalone installer](https://github.com/fxcoudert/gfortran-for-macOS/releases))
+The above commands use the GCC compiler instead of the default Clang for C and C++ sources. This is required for automatic linking of standard Fortran libraries (used by GFortran included in the latest `gcc` package), but may slightly decrease runtime performance and require changes with each major `gcc` update. Moreover, it is broken by a [GCC bug](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=114007), which should be fixed in GCC 13.3 (all earlier versions [are affected](https://github.com/orgs/Homebrew/discussions/5223)). 
+
+**The second option** is to replace `CC=gcc-13` above by `FORT_LIB_PATH=/opt/homebrew/Cellar/gcc/13.2.0/lib/gcc/13` (requires changes with each minor `gcc` update). This employs Clang for C and C++ sources, and Gfortran from `gcc` package - for Fortran ones. 
+
+**The third option** is:
+* install `gfortran` with a [standalone installer](https://github.com/fxcoudert/gfortran-for-macOS/releases)
+* replace `CC=gcc-13` above by `FORT_LIB_PATH=/usr/local/gfortran/lib`
+* after compilation, update the paths to Gfortran library in the executables (can be replaced by environment setting or additional options to linker):
+```
+install_name_tool -add_rpath /usr/local/gfortran/lib seq/adda
+install_name_tool -add_rpath /usr/local/gfortran/lib mpi/adda_mpi
+install_name_tool -add_rpath /usr/local/gfortran/lib ocl/adda_ocl
+```
+
+Another issue with all these recipes is that OpenCL part, specifically clFFT package, [does not work out of the box](InstallingclFFT#macos).
 
 ## Windows
 
