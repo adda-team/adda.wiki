@@ -84,6 +84,7 @@ This list is limited to the codes, which can simulate particle of finite sizes. 
 * [PyDScat-GPU](https://github.com/croningp/NanoDiscovery/tree/main/Theory/PyDScat-GPU), [RD-DDA](https://github.com/croningp/RD-DDA) - Python implementation of the DDA, based on matrix inversion, and its extension to accelerate multiple simulations (for shapes different by only a single dipole) using rank-one decomposition.
 * [Topo-DDA](https://github.com/Raznov/Topo-DDA-forWin64) - Topological optimization using the DDA
 * [SGP-DDA](https://gitlab.com/MOGLI_BM/sgp-dda) - Multi-material optimization of particle composition based on the DDA and sequential global programming
+* [block-DDA](https://github.com/nmoteki/block-DDA) - C++ DDA code, including block-iterative solution for multiple incident fields
 
 See also
 
