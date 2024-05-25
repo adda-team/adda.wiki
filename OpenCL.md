@@ -42,7 +42,7 @@ To obtain headers and libraries there are several options:
 
 # Windows
 
-* Download and install recent GPU driver from the corresponding vendor ([Nvidia](http://www.nvidia.com/page/drivers.html) or [AMD](http://support.amd.com/us/gpudownload)). Most probably, it is already installed on your system.
+Download and install recent GPU driver from the corresponding vendor ([Nvidia](http://www.nvidia.com/page/drivers.html) or [AMD](http://support.amd.com/us/gpudownload)). Most probably, it is already installed on your system.
 
 The driver alone is sufficient to run ADDA OpenCL executables, e.g. those that are [provided for 64-bit Windows](../releases). To compile OpenCL version of ADDA you will need additionally headers and libraries, and we recommed to set up a [complete MinGW-w64 environment](InstallingMinGW#single-shell-installation).
 

@@ -32,11 +32,11 @@ The following seems to be the simplest way to compile the current ADDA source (m
 
 ## Additional notes
 
-* The recipe creates a fully portable folder `C:\w64devkit\adda-master\win64`, containing ADDA binary and the required DLL. You may then move/copy this folder anywhere (even to other systems) and execute `adda.exe` from any shell or script (similar to such folder in ADDA releases).
+* The recipe creates a fully portable folder `C:\w64devkit\adda-master\win64`, containing ADDA binary and the required DLL. You may then move/copy this folder anywhere (even to other systems) and execute `adda.exe` by any means (similar to such folder in ADDA releases).
 * If internet connection is not available, you need to download the arguments of `wget` on a different computer and then copy them to the production one.
 * You can extract w64devkit to any other path. However, avoid your `Downloads` folder due to the extra scrutiny exercised for it by anti-virus software, as well as any folder names with spaces or non-ASCII characters.
 * Anti-virus software may raise alarm for some components of w64devkit. Try to continue, since ADDA does not need many of these components (e.g., the debugger).
-* If MPI and/or OpenCL libraries are installed, the corresponding ADDA modes can also be compiled. But those libraries generally require administrative rigths, so we discuss them below.
+* If MPI and/or OpenCL libraries are installed, the corresponding ADDA modes can also be compiled. But those libraries generally require administrative rights, so we discuss them below.
 * The same can be applied to compile any released version of ADDA (here an example for v1.4.0), by adjusting the following three lines in the above. Note however, that previous ADDA versions may have issues with modern GCC versions (e.g., [1](../issues/284),[2](../commit/f6d6400)). Similarly, it can be adjusted to compile any fork/branch of ADDA.
   ```
   ...
@@ -80,7 +80,7 @@ had a limited success with automatic package installation by [MSYS2](UsingMSYS2)
 ```
   git clone https://github.com/KhronosGroup/OpenCL-Headers.git
 ```
-* Consolidate headers and libraries. This is against Unix philosophy, which suggests specifying include and linking paths to each of the external libraries separately, but is more convenient and copying of `OpenCL.dll` is [necessary](OpenCL#Windows) anyway. Hard links are used to save disk space, they can be replaced by symlinks (`-s` instead of `-l`) if the shell is executed with administrative rights. In this case, `OpenCL.dll` can also be copied through a symlink.
+* Consolidate headers and libraries. This cotradicts the Unix philosophy, which suggests specifying include and linking paths to each of the external libraries separately, but is more convenient, while copying of `OpenCL.dll` is [necessary](OpenCL#Windows) anyway. Hard links are used to save disk space, they can be replaced by symlinks (`-s` instead of `-l`) if the shell is executed with administrative rights. In this case, `OpenCL.dll` can also be copied through a symlink.
 ```  
   mkdir -p bin include lib
   cp -lR fftw-3.3.5/*.h clFFT-2.12.2/include/*.h clBLAS-2.12.0/include/*.h OpenCL-Headers/CL -t include
@@ -97,11 +97,11 @@ had a limited success with automatic package installation by [MSYS2](UsingMSYS2)
   echo 'home = c:/local' >> $W64DEVKIT_HOME/w64devkit.ini
 ```
 * Close the window and open again `C:\w64devkit\w64devkit.exe`. Now you can navigate to the path, where ADDA source is located (potentially under Git versioning), compile (`make all`) and run it (from this shell).
-* Other version of w64devkit (corresponding to different version of GCC) can be later installed instead or in a parallel to the existing one (in a different folder). The only extra setting is the specification of the home folder in `w64devkit.ini` (the last code line above).
+* Other version of w64devkit (corresponding to different version of GCC) can be later installed instead of or in parallel to the existing one (in a different folder). The only extra setting is the specification of the home folder in `w64devkit.ini` (the last code line above).
 
 # Advanced options
 
-The following aims to make both compilation and execution of ADDA binaries available from any shell or script (in contrast to that only inside w64devkit shell).
+The following aims to make both compilation and execution of ADDA binaries possible from any console, shell, or script (in contrast to that only inside w64devkit console).
 
 To run the compiled ADDA binaries from anywhere, you need either to move all DLLs from `C:\local\bin` into the same folder (as in the [Quick recipe](#quick-recipe) above) or add this path to the `PATH` environmental varialbe. This can be done by:
 * press Open Run (WindowsKey + R)
@@ -113,13 +113,13 @@ You may also add this path to system-wide `Path` (bottom list in the Window of e
 
 To be able to compile ADDA from anywhere:
 * Add `C:\w64devkit\bin` to the `PATH`.
-* Locate the library folder of your gcc installation, someting like `C:\w64devkit\lib\gcc\x86_64-w64-mingw32\14.1.0`
+* Locate the library folder of your GCC installation, someting like `C:\w64devkit\lib\gcc\x86_64-w64-mingw32\14.1.0`
 * Go into this folder and look for file `specs`. If it does not exist, execute
   ```
   gcc -dumpspecs > specs
   ```
 * Modify `specs` file:
-  * Add `-Ic:/local/include` to end of definition for `cpp` and `cc1plus`, changing them to, e.g.,
+  * Add `-Ic:/local/include` to end of definitions for `cpp` and `cc1plus`, changing them to, e.g.,
 
     ```
     *cpp:
@@ -137,7 +137,7 @@ To be able to compile ADDA from anywhere:
     ```
 * If you have several versions of w64devkit installed, the above should be repeated for each of them. The specific version used for compilation is determined by the folder, which appears first on the `PATH` environmental variable. Therefore, make sure that the correct version of `gcc` is found when executing `gcc -dumpspecs > specs` in the above script.
 
-After this set-up the compilation should work from any consoles. Specifically, apart from the w64devkit console, we have tested Windows `cmd` and PowerShell, as well as built-in console of [Far Manager](https://www.farmanager.com) (v3.0 x64). There is, however, an issue with Git Bash (installed with [Git for Windows](https://git-scm.com/download/win)) - it  breaks compilation in OpenCL mode, probably due to some inconsistent handling of line endings when `sed ...` is applied to `oclkernels.cl` in [ocl/Makefile](../blob/master/src/ocl/Makefile).
+After this set-up the compilation should work from any console. Specifically, apart from the w64devkit console, we have tested Windows `cmd` and PowerShell, as well as built-in console of [Far Manager](https://www.farmanager.com) (v3.0 x64). There is, however, an issue with Git Bash (installed with [Git for Windows](https://git-scm.com/download/win)) - it  breaks compilation in OpenCL mode, probably due to some inconsistent handling of line endings when `sed ...` is applied to `oclkernels.cl` in [ocl/Makefile](../blob/master/src/ocl/Makefile).
 
 # Notes on 32-bit Windows
 
