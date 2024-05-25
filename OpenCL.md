@@ -44,12 +44,12 @@ To obtain headers and libraries there are several options:
 
 * Download and install recent GPU driver from the corresponding vendor ([Nvidia](http://www.nvidia.com/page/drivers.html) or [AMD](http://support.amd.com/us/gpudownload)). Most probably, it is already installed on your system.
 
-The driver alone is sufficient to run ADDA OpenCL executables, e.g. those that are [provided for 64-bit Windows](../releases). To compile OpenCL version of ADDA you will need additionally headers and libraries. Potentially, they can be obtained from vendor SDK, e.g. ([Nvidia CUDA toolkit](http://developer.nvidia.com/cuda-toolkit-sdk), but we recommend another option: 
+The driver alone is sufficient to run ADDA OpenCL executables, e.g. those that are [provided for 64-bit Windows](../releases). To compile OpenCL version of ADDA you will need additionally headers and libraries, and we recommed to set up a [complete MinGW-w64 environment](InstallingMinGW#single-shell-installation).
+
+Alternatively, follow these steps:
 * Download headers from [official repository](https://github.com/KhronosGroup/OpenCL-Headers). They can also be obtained and further updated by `git`:
   ```
   git clone https://github.com/KhronosGroup/OpenCL-Headers.git
   ```
-* If you are setting up the MinGW/MSYS environment with [advanced instructions](InstallingMinGW#advanced-options) follow those instructions.  
-* Alternatively, do the following:
-  * GCC can link to `OpenCL.dll` (located in `C:\Windows\System32`). However, on 64-bit Windows this system folder is not accessible (substituted) for a 32-bit application (such as a compiler). Thus, it is necessary to move this DLL to (or create a link to it in) a non-system folder using a 64-bit application (Windows Explorer or a file manager) .
-  * specify paths to this non-system folder and folder with headers in [ocl/Makefile](../blob/master/src/ocl/Makefile), as described in [CompilingADDA](CompilingADDA).
+* GCC can link to `OpenCL.dll` (located in `C:\Windows\System32`). However, on 64-bit Windows this system folder is not accessible (substituted) for a 32-bit application (such as a compiler). Thus, it is necessary to move this DLL to (or create a link to it in) a non-system folder using a 64-bit application (Windows Explorer or a file manager) .
+* Specify paths to this non-system folder and folder with headers in [ocl/Makefile](../blob/master/src/ocl/Makefile), as described in [CompilingADDA](CompilingADDA).
