@@ -61,3 +61,4 @@ While ADDA can be executed alone, it is much more powerful when used together (l
 * Program of the Russian Government "Research and educational personnel of innovative Russia" - contract [P2497](https://4science.ru/project/09-P2497) (2009-2011) and grant [8752](https://4science.ru/project/8752/1) (2012-2013).
 * Russian Science Foundation - grants [14-15-00155](http://rscf.ru/en/enprjcard?rid=14-15-00155) (2014-2016) and [18-12-00052](http://rscf.ru/en/enprjcard?rid=18-12-00052) (2018-2022)
 * Russian Foundation for Basic Research - grant [18-01-00502](http://www.rfbr.ru/rffi/ru/project_search/o_2070758) (2018-2020)
+* Normandy Region (Chair of Excellence [Project RADDAERO](https://www.coria.fr/en/projects/raddaero/), 2024-2028) 
