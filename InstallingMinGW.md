@@ -137,7 +137,7 @@ To be able to compile ADDA from anywhere:
     ```
 * If you have several versions of w64devkit installed, the above should be repeated for each of them. The specific version used for compilation is determined by the folder, which appears first on the `PATH` environmental variable. Therefore, make sure that the correct version of `gcc` is found when executing `gcc -dumpspecs > specs` in the above script.
 
-After this set-up the compilation should work from any console. Specifically, apart from the w64devkit console, we have tested Windows `cmd` and PowerShell, as well as built-in console of [Far Manager](https://www.farmanager.com) (v3.0 x64). There is, however, an issue with Git Bash (installed with [Git for Windows](https://git-scm.com/download/win)) - it  breaks compilation in OpenCL mode, probably due to some inconsistent handling of line endings when `sed ...` is applied to `oclkernels.cl` in [ocl/Makefile](../blob/master/src/ocl/Makefile).
+After this set-up the compilation should work from any console. Specifically, apart from the w64devkit console, we have tested Windows `cmd` and PowerShell, as well as built-in console of [Far Manager](https://www.farmanager.com) (v3.0 x64). There is, however, an issue with Git Bash (installed with [Git for Windows](https://git-scm.com/download/win)) - it  breaks compilation in OpenCL mode, probably due to some inconsistent handling of line endings when `sed ...` is applied to `oclkernels.cl` in [ocl/Makefile](../blob/master/src/ocl/Makefile). The workaround for the latter is to use `OCL_READ_SOURCE_RUNTIME` [compilation option](CompilingADDA#compilation-options).
 
 # Notes on 32-bit Windows
 
