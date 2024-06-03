@@ -71,7 +71,7 @@ Alternatively, you can use:
 
 # Basic explanation and dependencies
 
-ADDA can be compiled on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed. Core parts of ADDA are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below). `make` command should be run in the `src/` directory of the ADDA repository (package) - possible targets are [listed below](#compilation-targets).
+ADDA can be compiled on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed. Core parts of ADDA are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below). `make` command should be run in the `src/` directory of the ADDA repository (package) - possible targets are [listed below](#compilation-targets). This page covers only the compilation itself; using IDEs (either for changing or exploring/debugging the source code) is mentioned in [wiki section for contributors](InstructionCommitters).
 
 The [Makefile](../blob/master/src/Makefile) is designed to work out of the box on many systems using [GNU compilers](http://www.gnu.org/software/gcc/) (intercompatible versions of `gcc` and `gfortran` are required). However, [FFTW3 package need to be installed](InstallingFFTW3) on your system. Moreover, MPI version of ADDA requires [installed MPI implementation](InstallingMPI). Using the latter, ADDA can run both on multiprocessor systems (clusters) and on multicore processors of a single PC, as well as on heterogeneous hardware.
 
