@@ -17,7 +17,7 @@ The following summarizes our experience of using [Eclipse IDE](https://www.eclip
 
 # Basic installation
 
-Install Eclipse IDE for C/C++ Developers (CDT) from [Downloads](https://www.eclipse.org/downloads/) (first, get installer). It includes git integration (Egit) and WikiText editor plugin. Eclipse IDE for Scientific Computing also looks suitable (additionally includes tools for Fortran, MPI, and OpenMP), but we haven't tried it. The following is based on version 2019-03 (where it was thoroughly tested). But certain changes were required for version 2021-12, thus, several actions below need to be performed only for specific (and similar) Eclipse versions - they are marked by the corresponding version numbers.
+Install Eclipse IDE for C/C++ Developers (CDT) from [Downloads](https://www.eclipse.org/downloads/) (first, get installer). It includes git integration (Egit) and WikiText editor plugin. The following was tested for version 2021-12 and later for 2024-06.
 
 If upgrading, choose an existing workspace at the runtime (the project will appear automatically with most settings). 
 Otherwise, create a new workspace and do the following:
@@ -31,13 +31,11 @@ Eclipse have build configurations, build targets, and launch (run/debug/profile)
 * C/C++ Build -> (main window) -> 
   * Manage Configurations... -> rename `Default` into `seq` _(optional)_
   * Builder Settings -> (sub-window) -> 
-    * _(v. 2019-03)_ Use default build command -> uncheck
-    * _(v. 2019-03)_ Build command -> `make -s OPTIONS=DEBUG` (silent unless errors, and leave debugging symbols to use internal Eclipse capabilities)
     * Makefile Generation -> Generate makefiles automatically -> uncheck
     * Build location -> Build directory -> `${workspace_loc:/ADDA/src}` or select path to `src/` folder after pressing Workspace... or "File system...".
   * Behavior -> (sub-window) -> 
-    * _(v. 2021-12)_ Use custom build arguments -> uncheck
-    * _(v. 2021-12)_ Build arguments -> `-s OPTIONS=DEBUG`
+    * Use custom build arguments -> uncheck
+    * Build arguments -> `-s OPTIONS=DEBUG` (silent unless errors, and leave debugging symbols to use internal Eclipse capabilities)
     * Build (Incremental Build) -> seq _(optional)_
   
 Here and further, when updating settings, do not forget to apply them - look for buttons "Apply" or "Apply and Close".
@@ -76,9 +74,13 @@ The build configurations can also be used to tune the code indexer to properly r
       * Build configuration for the indexer ->  Use active build configuration
     * or do the same for the whole workspace (then it is saved):
       * Configure Workspace Settings... -> Build configuration for the indexer ->  Use active build configuration
+    * Index all variants of the specific headers -> "vars.h, fft.h, prec_time.h"  
   * Preprocessor Include Paths, Macros etc. -> (repeat for each) Configuration: -> Entries -> GNU C -> CDT User Setting Entries -> Add
-    * Include Directory (and check "Contain system headers") - to locate header files. This is not needed if all library-header paths are specified in the gcc internal settings, like [described for MinGW](InstallingMinGW#advanced-options). The only exception is the path to Microsoft MPI headers on Windows. In the latter case add Include Directory `${MSMPI_INC}` to all MPI configurations.
-    * Preprocessor Macro - like `ADDA_MPI`, `OPENCL`, `SPARSE`, `FFT_TEMPERTON` (leave Value empty)
+    * Include Directory - to locate header files. This is not needed if all library-header paths are specified in the `gcc` internal settings, like [described for MinGW](InstallingMinGW#advanced-options). The only exception is the path to Microsoft MPI headers on Windows. For the latter, repeat the following for all MPI configurations:
+      * change "Project Path" to "File System Path"
+      * Variables -> MSMPI_INC -> OK
+      * Contains system headers
+    * Preprocessor Macro - like `ADDA_MPI`, `OPENCL`, `SPARSE`, `FFT_TEMPERTON` and others used as `OPTIONS` to `make` (leave Value empty)
 
 ## Launch configurations
 
@@ -93,7 +95,7 @@ To create launch configuration select in top menu Run -> Run Configurations ... 
   * C/C++ Application -> Browse... -> locate `mpiexec`, e.g., `C:\Program Files\Microsoft MPI\Bin\mpiexec.exe`
   * Build Configuration -> `mpi`
   * Arguments -> 
-    * Program arguments -> `-n 4 adda_mpi ...` (use, e.g., 2 or 4 processes)
+    * Program arguments -> `-n 8 adda_mpi ...` (e.g., for 8 processes)
     * Working directory -> `${workspace_loc:ADDA/src/mpi}`
 * adda_ocl  
   * C/C++ Application -> `src/ocl/adda_ocl.exe`
@@ -130,11 +132,11 @@ To set up user dictionary for spelling checks navigate: Window -> Preferences ->
 
 ## Bash scripts
 
-Makefiles scripts are edited in full power out of the box. For other bash scripts you need to install [Bash Editor plugin](https://marketplace.eclipse.org/content/bash-editor), which also allows debugging of scripts. Eclipse will suggest it, once you open any .sh file, e.g., in [devtools/](../tree/master/devtools). Unfortunately, this plugin associates itself automatically only with .sh files. For others it is recommended to create new content type `Shell` in Window -> Preferences -> General -> Content Types -> Content types -> Text -> Add Child ... (button to the right). In description of this content:
+Makefile scripts are edited in full power out of the box. For other bash scripts you need to install [Bash Editor plugin](https://marketplace.eclipse.org/content/bash-editor), which also allows debugging of scripts. Eclipse will suggest it, once you open any .sh file, e.g., in [devtools/](../tree/master/devtools). Unfortunately, this plugin associates itself automatically only with .sh files. For others it is recommended to create new content type `Shell` in Window -> Preferences -> General -> Content Types -> Content types -> Text -> Add Child ... (button to the right). In description of this content:
 * File associations -> add all scripts without extensions, e.g., from [devtools/](../tree/master/devtools) and [tests/2exec/](../tree/master/tests/2exec/).
 * Associated editors -> add "Bash Editor" as the first one.
 
-Eclipse also includes integration with system terminals - can be opened in any folder (in Project Explorer): Right click -> Show in Local Terminal -> choose one. On Windows the list includes Terminal (`cmd`) and Git Bash. One can add "MSYS bash" to this menu through Window -> Preferences -> Terminal -> Local Terminal -> "Show In ..." Custom Entries -> Add... (analogously to the existing Git Bash).
+Eclipse also includes integration with system terminals - can be opened in any folder (in Project Explorer): Right click -> Show in Local Terminal -> choose one. On Windows the list includes Terminal (`cmd`) and Git Bash. One can add "BusyBox bash" (shipped with w64devkit) to this menu through Window -> Preferences -> Terminal -> Local Terminal -> "Show In ..." Custom Entries -> Add... (analogously to the existing Git Bash). However, BusyBox shell doeen`t open in the specified folder (we do not understand why).
 
 ## Wiki pages
   
