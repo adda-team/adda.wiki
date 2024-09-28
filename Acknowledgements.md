@@ -49,6 +49,8 @@ While ADDA can be executed alone, it is much more powerful when used together (l
 * R. Scott Brock for ideas to greatly accelerate computation of the scattered field.
 * David de Kanter for maintaining the first version of the wiki page [Publications](Publications).
 * [Google Code](https://code.google.com/archive/) for hosting ADDA from 2008 to 2015.
+* [LISA cluster](https://userinfo.surfsara.nl/systems/lisa/description) for serving as a main testbed for MPI version of ADDA from 2003 to 2012
+* [Supercomputing center of the Novosibirsk State University](http://nusc.nsu.ru/) for serving as a main testbed for MPI version of ADDA from 2014 to 2024 
 * All ADDA users who provided bug reports and suggestions, especially Antti Penttila and Vitezslav Karasek.
 
 # Funding sources
