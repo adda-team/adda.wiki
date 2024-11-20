@@ -71,12 +71,6 @@ Configuring debugging in VS Code for ADDA allows you to execute the program dire
 
 VS Code includes built-in Git support, enabling basic functionality. Files in the project tree that differ from the previous committed revision are marked by `U`. In the left-click menu, the `Source Control` window (`Ctrl+Shift+G`) provides options to compare files with previous revisions, revert changes, or commit and push them.
 
-Add the following local ignore entry to the `.gitignore file` in the ADDA repository to exclude VS Code-specific files:
-```bash
-# VS Code
-.vscode
-```
-
 # Editor settings
 
 ## Main code
