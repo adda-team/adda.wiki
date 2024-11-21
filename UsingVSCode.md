@@ -25,16 +25,14 @@ Before starting, ensure the following tools are installed on your system:
 - **VS Code**: Download and install [Visual Studio Code](https://code.visualstudio.com/).  
 - **C Compiler**: Install GCC (`sudo apt install gcc`).  
 - **Make**: Ensure Make is installed (`sudo apt install make`).
-- **Clang-Format**: Install (`sudo apt install clang-format`).
 
 ## Install Recommended Extensions 
 
 To optimize VS Code, install these extensions:  
 1. **C/C++ Extension Pack**: Provides IntelliSense, debugging, and more.  
 2. **Code Spell Checker**: Highlights typos in code and comments.  
-3. **Clang-Format**: Automates consistent code formatting.
-4. **Makefile Tools**: Provides IntelliSense for Makefile projects.
-5. **Markdown Preview Enhanced**: Provides many useful functionalities (PDF export, preview, etc.).
+3. **Makefile Tools**: Provides IntelliSense for Makefile projects.
+4. **Markdown Preview Enhanced**: Provides many useful functionalities (PDF export, preview, etc.).
 
 You can install extensions from the Extensions view (`Ctrl+Shift+X`).
 
@@ -75,25 +73,25 @@ VS Code includes built-in Git support, enabling basic functionality. Files in th
 
 ## Main code
 
-ADDA adheres to a specific [code style](CodeStyleGuide), which can be enforced in VS Code using [Clang-Format](https://clang.llvm.org/docs/ClangFormatStyleOptions.html). To set this up:
-1. Download the [.clang-format configuration file](files/.clang-format) to the root of the ADDA project: `New File... -> .clang-format`. 
-2. (Optional) Specify files to ignore in a `.clang-format-ignore` file.
-3. Update your `settings.json` to enable Clang formatting on save and type:
-    - Open **Command Palette** (`Ctrl+Shift+P`).
-    - Select **Preferences: Open Settings (JSON)**.
-    - Add:
-        ```json
-        {
-            "editor.defaultFormatter": "xaver.clang-format",
-            "[c]": {
-                "editor.defaultFormatter": "xaver.clang-format",
-                "editor.formatOnType": true,
-                "editor.formatOnSave": true
-            }
-        }
-        ```
-    - **`editor.formatOnSave`:** Automatically formats your code when you save the file.
-    - **`editor.formatOnType`:** Automatically formats your code as you type (triggered by typing characters like semicolons or curly braces).
+ADDA adheres to a specific [code style](CodeStyleGuide), which can be enforced in VS Code using [Clang-Format](https://clang.llvm.org/docs/ClangFormatStyleOptions.html). However, `clang-format` is currently **not used** to enforce a code style due to incompatibilities with the existing ADDA formatting rules. Instead, developers can use visual aids in their editors to adhere to the column limit and other style preferences without automatic formatting.  
+
+### Suggested Visual Aids in VS Code  
+
+To assist with maintaining the code style in a non-intrusive way, you can configure VS Code to display a vertical guide for the column limit.  
+
+1. Open the **Command Palette** (`Ctrl+Shift+P`).  
+2. Select **Preferences: Open Settings (JSON)**.  
+3. Add the following line to create a guide at the 120-character column limit:  
+   ```json
+   "editor.rulers": [120],
+   ```  
+
+This does not modify the code but provides a helpful visual marker for the recommended column width.  
+
+### Optional: Online Clang-Format Configurator  
+
+For reference, you can use the [Clang-Format Configurator](https://zed0.co.uk/clang-format-configurator/) to experiment with different formatting options. However, note that none of the current `clang-format` styles perfectly match ADDA’s code style.  
+
 
 ## Spell Checking
 To set up user dictionary for spelling checks:
@@ -103,15 +101,22 @@ To set up user dictionary for spelling checks:
    - Edit the path to your custom dictionary file:  
         ```json
         {
+            "cSpell.dictionaries": ["custom"],
             "cSpell.dictionaryDefinitions": [
                 {
                     "name": "custom",
                     "path": "${workspaceFolder}/userdic.txt"
                 }
             ],
-            "cSpell.userWords": ["adda", "DDA", "electricField"]
         }
         ```
+3. Populate `userdic.txt` with one word per line:
+```txt
+ADDA
+crosssec
+userdic
+electricField
+```
 
 ## Terminal
 
