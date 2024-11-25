@@ -26,13 +26,13 @@ Otherwise, create a new workspace and do the following:
 
 # Build and launch configurations
 
-Eclipse have build configurations, build targets, and launch (run/debug/profile) configurations. To create the first operational build configuration, get into Project Properties. For that select the project (any folder) in Project Explorer (to the left) and in the top menu Project -> Properties. Alternatively, select top folder of the project and press Alt + Enter. There, starting from the left menu:
+Eclipse have build configurations, build targets, and launch (run/debug/profile) configurations. To create the first operational build configuration, get into Project Properties. For that select the project (any folder) in Project Explorer (to the left) and in the top menu Project -> Properties. Alternatively, select top folder of the project and press `Alt+Enter`. There, starting from the left menu:
 * C/C+ Build -> Tool Chain Editor -> (main window) -> Current Builder -> Gnu Make Builder
 * C/C++ Build -> (main window) -> 
   * Manage Configurations... -> rename `Default` into `seq` _(optional)_
   * Builder Settings -> (sub-window) -> 
     * Makefile Generation -> Generate makefiles automatically -> uncheck
-    * Build location -> Build directory -> `${workspace_loc:/ADDA/src}` or select path to `src/` folder after pressing Workspace... or "File system...".
+    * Build location -> Build directory -> `${workspace_loc:/ADDA/src}` or select path to `src/` folder after clicking Workspace... or "File system...".
   * Behavior -> (sub-window) -> 
     * Use custom build arguments -> uncheck
     * Build arguments -> `-s OPTIONS=DEBUG` (silent unless errors, and leave debugging symbols to use internal Eclipse capabilities)
@@ -44,7 +44,7 @@ Here and further, when updating settings, do not forget to apply them - look for
 
 Build targets are easy to set and is recommended as the first step. They can be created by right-clicking on the project name in Project Explorer (to the left) - Build Targets -> Create. However, we recommend:
 * Go into the sub-menu Build Targets to the right (near Outline). 
-* Right click on folder `src/` -> New... , input `seq` into the Target Name, leave everything else checked and press OK. 
+* Right click on folder `src/` -> New... , input `seq` into the Target Name, leave everything else checked and click OK. 
 * Repeat for other build targets (`mpi`, `ocl`, `clean`, `cleanseq`, `cleanmpi`, `cleanocl`.
 You can now click on the build targets to have three basic compilation regimes of ADDA with make options set above (although this build configuration is called `seq`). `clean...` targets are the first to try if something weird is happening during the compilation.
 
@@ -54,7 +54,7 @@ Similarly, you can make build targets in misc folder (for example, for `misc/hyp
 * Build command ->
   * Use builder settings -> uncheck
   * Build command -> `make`
-* Press OK
+* Click OK
 If you're interested in compiling only ADDA itself, right click on `src/` -> Go Into. You will see only the build targets for this folder. Similarly "Go Into" can be used in Project Explorer to limit oneself to `src/` folder.
 
 ## Advanced build configurations
@@ -110,17 +110,7 @@ The above works perfectly for running ADDA and observing output in the console. 
 
 # Interaction with git
 
-Eclipse includes EGit, which allows basic git functionality. The files in the project tree, which differ from the previous committed revision, are marked by `>` before their names. In the right-click menu there are option folders "Team", "Compare With", and "Replace With", which allows, among others, to compare the file again any previous revision or to revert the changes.   
-
-There was [a bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=535189) in interaction of EGit with Git for Windows (nonstandard location of config files). However, it was fixed by further development of Git for Windows. So if you're using the latest version of the latter, you should be safe.
-  
-It is recommended to add the following local ignores (Eclipse-specific) to the file `.git/info/exclude` in ADDA local repository
-```
-# Eclipse
-/.cproject
-/.project
-/.settings/
-```
+Eclipse includes EGit, which allows basic git functionality. The files in the project tree, which differ from the previous committed revision, are marked by `>` before their names. In the right-click menu there are option folders "Team", "Compare With", and "Replace With", which allows, among others, to compare the file again any previous revision or to revert the changes.
 
 # Editor settings
 
@@ -128,7 +118,17 @@ It is recommended to add the following local ignores (Eclipse-specific) to the f
 
 ADDA postulates a certain [code style](CodeStyleGuide), which can be automated with Eclipse. The easiest is to import a set of options from the [configuration file](files/eclipseCDT_style.xml). For that: Project -> Properties -> C/C+ General -> Formatter -> Import ... -> locate file
 
-To set up user dictionary for spelling checks navigate: Window -> Preferences -> General -> Editors -> Text Editors -> Spelling -> User defined dictionary -> Browse... . Any name will do (e.g., `userdic.txt`, but it is recommended to place it inside workspace (not in Eclipse installation directory) to simplify Eclipse updates.
+To set up user dictionary for spelling checks navigate: Window -> Preferences -> General -> Editors -> Text Editors -> Spelling -> User defined dictionary -> Browse... . The easiest is to use the provided [userdic.txt](files/userdic.txt), placing it inside workspace (not in Eclipse installation directory) to simplify Eclipse updates
+
+ADDA assumes ASCII encoding for all files, except Markdown (discussed below). To avoid warnings, set Project -> Properties -> Resource -> Text file encoding -> Other -> US-ASCII . Alternatively, copy [org.eclipse.core.resources.prefs](files/org.eclipse.core.resources.prefs) into `.settings/`.
+
+## Code analysis
+
+Eclipse CDT includes powerful static code analysis tools, which can be set using Project -> Properties -> C/C+ General -> Code Analysis. The default option works fine, except "Potential programming errors -> No return" (turn it off to avoid a lot of false warnings). On top of the default settings you may also enable "Missing cases in switch", "Missing default in switch", "Returning the address of a local variable", "Static variable in header file", "Symbol shadowing" from the block "Potential programming errors", as well as "Goto statement used", "Lack of copyright information", and "Nesting comments" from the block "Coding Style", and "Security Vulnerabilities -> Format String Vulnerability".
+
+The issues found by code analysis are collected in the Problems window in the bottom pane (`Alt+Shift+Q,X`). There are a number of warnings for the files in `cpp/`, related to Apple clFFT routines, which we do not maintain. These warnings can be suppressed by going into "Customize Problem..." in the right-click menu. Then press "Scope -> Exclusion patterns: -> Add..." and type-in specific filename or a pattern like `src/cpp/*`.
+
+The easiest way to set up code analysis is to copy the [org.eclipse.cdt.codan.core.prefs](files/org.eclipse.cdt.codan.core.prefs) into `.settings/` and then check Project -> Properties -> C/C+ General -> Code Analysis -> Use project settings.
 
 ## Bash scripts
 
@@ -142,7 +142,7 @@ Eclipse also includes integration with system terminals - can be opened in any f
   
 Built-in WikiText works reasonably well for ADDA wiki pages (Markdown files), both for editing and preview, with a few caveats:
 * ADDA uses UTF-8 for wiki pages (at least non-trivial ones). Thus, you need to specify it. Either:
-  * Put file [org.eclipse.core.resources.prefs](files/org.eclipse.core.resources.prefs) into `.settings/` or
+  * Put file [org.eclipse.core.resources.prefs](files/org.eclipse.core.resources.prefs) into `.settings/` (as advised above) or
   * Set options manually:
     * Right click on the `wiki` folder in project tree -> Properties -> Resource -> Text file encoding -> Other -> UTF-8
     * Do the same for `README.md` in the repository root folder.
