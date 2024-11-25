@@ -55,7 +55,7 @@ Developers will evaluate the patch and, if considered suitable, apply it. Your c
 
 This is recommended if you want to submit several patches or implement a complex new feature. To become ADDA contributor you need a Google account (you may use Gmail, or tie it to any other e-mail address) and to contact [Maxim Yurkin](mailto:yurkin@gmail.com) describing your plans for new code. Please note that your account name may be visible on some ADDA web pages (also you can control it to some extent at [Google Code settings](https://code.google.com/hosting/settings)).
 
-Next, your account name will be added to the project, and will be included in the [people list](http://code.google.com/p/a-dda/people/list). Please also add a short description of yourself to the right column of this list. You will also be subscribed to the [developers mailing list](http://groups.google.com/group/adda-develop) to be automatically notified of changes to the source code. Being a contributor adds some responsibility since you have access to the source code, issue tracker, and wiki pages. But do not worry - the main idea of the version control system is that anything can be undone. So you can not possibly break anything.
+Next, your account name will be added to the project, and will be included in the [people list](http://code.google.com/p/a-dda/people/list). Please also add a short description of yourself to the right column of this list. You will also be subscribed to the [developers mailing list](http://groups.google.com/group/adda-develop) to be automatically notified of changes to the source code. Being a contributor adds some responsibility since you have access to the source code, issue tracker, and wiki pages. But do not worry – the main idea of the version control system is that anything can be undone. So you can not possibly break anything.
 
 There are no strict rules on how to commit a new code, for instance, whether a large feature should be committed at once or it can be separated into several commits. A reasonable behavior is to commit as often as possible, but so that each commit is operational. In other words, please try to ensure that after each new commit the code at least compiles and its basic functions (unaffected by the new features) work as expected. In the following two possible examples of workflow are described.
 
@@ -82,7 +82,7 @@ The procedure is similar to submitting a patch (see above), but you commit the c
   ```
   svn commit -m "<commit log message>"
   ```
-  The larger the commit log message - the better. You may look at [existing logs](../commits) for examples. If the commit fixes a particular issue you may include something like `Fixes issue <#>.` in the message. Google Code will then automatically update the issue description ([details](http://code.google.com/p/support/wiki/IssueTracker#Integration_with_version_control)).
+  The larger the commit log message – the better. You may look at [existing logs](../commits) for examples. If the commit fixes a particular issue you may include something like `Fixes issue <#>.` in the message. Google Code will then automatically update the issue description ([details](http://code.google.com/p/support/wiki/IssueTracker#Integration_with_version_control)).
 * Update affected documentation (wiki pages) and issues.
 
 You may discover a minor fault (typo) in your code after the commit. Then do not hesitate to correct it immediately and commit again. It is better to have too many (minor) commits than to wait with correction till the next major commit, which makes it possible to forget about the correction at all. It is the final version that matters.
@@ -138,7 +138,7 @@ See [the chapter of Subversion book](http://svnbook.red-bean.com/en/1.6/svn.bran
 
 If you intensively use ADDA in your research, you probably have devised some tricks to make this process faster, more convenient, and less error-prone. Or you may have been so desperate to wait for implementation of a particular new ADDA feature that you devised a dirty but effective workaround. Either way, if you have something that anyhow enhances ADDA functionality, please consider sharing it with other users.
 
-There is a special place in ADDA repository for this purpose - [misc/](../blob/master/misc/) directory. It is distributed with ADDA but is not tightly integrated with the main code. The latter implies two advantages:
+There is a special place in ADDA repository for this purpose – [misc/](../blob/master/misc/) directory. It is distributed with ADDA but is not tightly integrated with the main code. The latter implies two advantages:
 
 * Almost anything can be contributed: bash or python scripts, Windows `*.bat` files, source codes in C, Fortran, Matlab, Mathematica, etc., even binary executables.
 * You do not need to worry about the future ADDA development and backward compatibility.

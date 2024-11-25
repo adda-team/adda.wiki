@@ -19,7 +19,7 @@ If you plan to run a parallel version of ADDA on a single computer using a multi
 
 # Unix
 
-The easiest is to install MPICH or Open MPI (or other implementation) through the package manager - see, e.g., [the full list for MPICH](https://www.mpich.org/downloads/).
+The easiest is to install MPICH or Open MPI (or other implementation) through the package manager – see, e.g., [the full list for MPICH](https://www.mpich.org/downloads/).
 
 Alternatively, here is a brief instructions for compiling MPICH yourself. Note, however, that they were tested on old [version 2-1.4](http://www.mpich.org/static/downloads/1.4/), but should work similarly for later versions as well. A detailed description for compiling MPICH yourself are given in its [Installer's Guide](https://www.mpich.org/documentation/guides/), see especially Section 2.2 "From A Standing Start to Running an MPI Program". Below we summarize the most important points.
 
@@ -51,7 +51,7 @@ Alternatively, here is a brief instructions for compiling MPICH yourself. Note, 
 
 # Windows
 
-It is recommended to use [Microsoft MPI (MS-MPI)](https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi) - a successor of MPICH2, which stopped its support for Windows long ago. The following are based on version 10.1.2.
+It is recommended to use [Microsoft MPI (MS-MPI)](https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi) – a successor of MPICH2, which stopped its support for Windows long ago. The following are based on version 10.1.2.
 
 Choose the latest download link [here](https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi#ms-mpi-downloads) and follow the instructions. You will be given the choice of two files: `msmpisetup.exe` and `msmpisdk.msi`. Installation of the first one is necessary to use precompiled `adda_mpi`, included in [64-bit Windows package](../releases). This applies to ADDA versions starting from 1.4.0. For earlier releases, see MPICH2 installation instructions in the [earlier version of this page](InstallingMPI/b006e5405f536360f5fb6a9e8e77068684bdff78#windows).
 

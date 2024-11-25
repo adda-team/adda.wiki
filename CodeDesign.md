@@ -1,4 +1,4 @@
-Modern software tools, like [doxygen](http://www.doxygen.org), allow automatic generation of docs, call graphs, etc. from the source. Thus, we supply the corresponding config file - `doc/doxy/Doxyfile`. Executing `doxygen` in `doc/doxy/` should produce a folder `html` with a lot of files. The first file in alphabetical order in this folder (`_a_d_d_amain_8c.html`), will be the head file for docs. We also plan to extend this feature in the future ([#165](../issues/165)). `Doxyfile` is set to use `dot` from [GraphViz package](http://www.graphviz.org/) to produce beautiful call and include graphs. Thus, it is recommended to install GraphViz before running `doxygen`.
+Modern software tools, like [doxygen](http://www.doxygen.org), allow automatic generation of docs, call graphs, etc. from the source. Thus, we supply the corresponding config file – `doc/doxy/Doxyfile`. Executing `doxygen` in `doc/doxy/` should produce a folder `html` with a lot of files. The first file in alphabetical order in this folder (`_a_d_d_amain_8c.html`), will be the head file for docs. We also plan to extend this feature in the future ([#165](../issues/165)). `Doxyfile` is set to use `dot` from [GraphViz package](http://www.graphviz.org/) to produce beautiful call and include graphs. Thus, it is recommended to install GraphViz before running `doxygen`.
 
 The description is illustrated by schemes created with `dot`. Bold red lines denote the main execution flow corresponding to sequential execution of functions, while blue lines correspond to the call dependence (i.e. one function is called during the execution of another one). Dashed lines denote alternative routes and calls, e.g. those that are relevant only for MPI or OpenCL versions. Different functions are denoted by white boxes, grouped by source (or header) files. Gold box denote the main (enclosing) function for the corresponding block, while cyan box denote a function which is described extensively on another (usually next) scheme. The sources for these schemes are available as `.gv` files in `doc/gv`.
 
@@ -78,18 +78,18 @@ Overall, the usage of FFT routines is very similar: initialization including cre
 # Auxiliary functions
 
 The following describes common auxiliary functions, headers, etc. which are used throughout the code (in alphabetical order):
-* `cmplx.h` - inline functions for complex arithmetics and operations on 3D vectors and matrices
-* `comm.c/h` - all MPI functionality (major functions are explicitly mentioned above)
-* `const.h` - main header file, containing a lot of constants (including version number) and a few macros
-* `debug.c/h` - simple debug functionality, used when compiled with `DEBUGFULL`
-* `function.h` - function attributes
-* `io.c/h` - IO functionality, including working with files and processing of messages and errors
-* `memory.c/h` - functions to allocate and free memory. When FFTW3 is used, complex vectors are handled differently for compatibility
-* `oclcore.c/h` - all OpenCL functionality, uses `oclkernels.cl`
-* `os.h` - determines the operation system
-* `param.h` - handy functions for testing the command line arguments
-* `parbas.h` - wrapper for `mpi.h`, which additionally test the version of the MPI
-* `prec_time.c/h` - functionality for precise timing of `initDmatrix` and `MatVec`, used when compiled with `PRECISE_TIMING`
-* `svnrev.h` - header containing revision number of the source, which is automatically generated (updated) by `updsvnrev.sh` during compilation
-* `types.h` - definitions of a few structures
-* `vars.c/h` - global variables
+* `cmplx.h` – inline functions for complex arithmetics and operations on 3D vectors and matrices
+* `comm.c/h` – all MPI functionality (major functions are explicitly mentioned above)
+* `const.h` – main header file, containing a lot of constants (including version number) and a few macros
+* `debug.c/h` – simple debug functionality, used when compiled with `DEBUGFULL`
+* `function.h` – function attributes
+* `io.c/h` – IO functionality, including working with files and processing of messages and errors
+* `memory.c/h` – functions to allocate and free memory. When FFTW3 is used, complex vectors are handled differently for compatibility
+* `oclcore.c/h` – all OpenCL functionality, uses `oclkernels.cl`
+* `os.h` – determines the operation system
+* `param.h` – handy functions for testing the command line arguments
+* `parbas.h` – wrapper for `mpi.h`, which additionally test the version of the MPI
+* `prec_time.c/h` – functionality for precise timing of `initDmatrix` and `MatVec`, used when compiled with `PRECISE_TIMING`
+* `svnrev.h` – header containing revision number of the source, which is automatically generated (updated) by `updsvnrev.sh` during compilation
+* `types.h` – definitions of a few structures
+* `vars.c/h` – global variables

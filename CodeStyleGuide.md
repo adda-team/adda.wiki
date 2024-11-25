@@ -31,7 +31,7 @@ Each source file has the following components:
    */
   ```
 * `#include` directives. Start with `const.h` (needed for all source files), followed by other project headers, and then system headers.
-* File-scope variable declarations.  First semi-global variables are defined (used in this and one more source file), then - local variables (declared as `static`).
+* File-scope variable declarations.  First semi-global variables are defined (used in this and one more source file), then – local variables (declared as `static`).
 * External function declarations (for some specific functions which do not have corresponding header files).
 * Function definitions, each preceded by a delimiter `//=====...=====` and with descriptive comment before opening `{`.
 
@@ -66,7 +66,7 @@ Header files follow the same structure (where applicable) and have everything ex
       x = (fun(a,b)+y)*z + (fun(b,c)+z)*y; 
   }
   ```
-* `else` is placed on a new line, `while` (after `do`) - not. Simple (one-statement) "then" statements (after `if`, `while`, `for`, etc.) are placed on the same line and not enclosed in `{}` (when this is semantically equivalent).
+* `else` is placed on a new line, `while` (after `do`) – not. Simple (one-statement) "then" statements (after `if`, `while`, `for`, etc.) are placed on the same line and not enclosed in `{}` (when this is semantically equivalent).
   ```c
   if (i==0) return;
   else if (j==0) return;
@@ -122,7 +122,7 @@ Most of the above format settings are available as [configuration file](files/ec
   [ADDA v1.2](../releases/tag/v1.2)
   ```
 * Note that these relative links do not appear properly in the preview (when editing wikis online). The latter would add `/<WikiName>` in the middle that would disappear after the edit is finalized.
-* To refer to a section inside the wiki page, use `WikiName#heading` (the link to a specific heading can be found by hovering the mouse to the left of it). Do not insert `/` before `#` - the corresponding link will work, but all relative links inside this page - will not.
+* To refer to a section inside the wiki page, use `WikiName#heading` (the link to a specific heading can be found by hovering the mouse to the left of it). Do not insert `/` before `#` – the corresponding link will work, but all relative links inside this page – will not.
 * New wiki page should also be specified in a proper section of the [sidebar](_Sidebar).
 * Publications in the text or in the reference lists are formatted using the same format, see ,e.g., [Publications](Publications) and [Comparison with other codes](ComparisonOtherCodes). We also provide [citation style](files/github_wiki.csl) in open format [CSL](https://citationstyles.org/).
 
@@ -157,7 +157,7 @@ This is relevant for release notes, found at GitHub-powered [releases](../releas
 
 ## Markdown files in the main repository
 
-This is relevant for [README.md](../blob/master/README.md) in the repository root and other folders (i.e. not wikis). The same general guidelines apply except for links. _Relative_ links are used for other source files, but _absolute_ - for issues, commits, wikis, and releases.
+This is relevant for [README.md](../blob/master/README.md) in the repository root and other folders (i.e. not wikis). The same general guidelines apply except for links. _Relative_ links are used for other source files, but _absolute_ – for issues, commits, wikis, and releases.
 ```markdown
 [manual](doc/manual.pdf)
 [#123](https://github.com/adda-team/adda/issues/123)

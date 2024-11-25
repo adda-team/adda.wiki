@@ -18,7 +18,7 @@ In the following we provide short recipes which may work out of the box on most 
 git clone https://github.com/adda-team/adda.git
 cd adda/src
 ```
-Each recipe consists of three parts. First two lines compile sequential ADDA, while the remaining lines are optional (for MPI and OCL parts). After the recipe is finished, compiled executables are `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl`, respectively. You can also combine all package installations into one command, and all ADDA compilations - into a single `make all`.
+Each recipe consists of three parts. First two lines compile sequential ADDA, while the remaining lines are optional (for MPI and OCL parts). After the recipe is finished, compiled executables are `src/seq/adda`, `src/mpi/adda_mpi`, and `src/ocl/adda_ocl`, respectively. You can also combine all package installations into one command, and all ADDA compilations – into a single `make all`.
 
 ## Unix
 The following is based on `apt`, the default package manager for Ubuntu. You can, naturally, use `apt-get` instead, while many other package manager on any Unix system will require only minor modifications of the package names.
@@ -45,7 +45,7 @@ make ocl OPTIONS=HOMEBREW CC=gcc-13
 ```
 The above commands use the GCC compiler instead of the default Clang for C and C++ sources. This is required for automatic linking of standard Fortran libraries (used by GFortran included in the latest `gcc` package), but may slightly decrease runtime performance and require changes with each major `gcc` update. Moreover, it is broken by a [GCC bug](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=114007), which should be fixed in GCC 13.3 (all earlier versions [are affected](https://github.com/orgs/Homebrew/discussions/5223)). 
 
-**The second option** is to replace `CC=gcc-13` above by `FORT_LIB_PATH=/opt/homebrew/Cellar/gcc/13.2.0/lib/gcc/13` (requires changes with each minor `gcc` update). This employs Clang for C and C++ sources, and Gfortran from `gcc` package - for Fortran ones. 
+**The second option** is to replace `CC=gcc-13` above by `FORT_LIB_PATH=/opt/homebrew/Cellar/gcc/13.2.0/lib/gcc/13` (requires changes with each minor `gcc` update). This employs Clang for C and C++ sources, and Gfortran from `gcc` package – for Fortran ones. 
 
 **The third option** is:
 * install `gfortran` with a [standalone installer](https://github.com/fxcoudert/gfortran-for-macOS/releases)
@@ -67,11 +67,11 @@ If you still want to compile ADDA yourself, we provide both [quick and detailed 
 
 Alternatively, you can use:
 * [MSYS2](https://www.msys2.org). It has a built-in package manager, simplifying the procedure, but has some limitations (see [our experience with it](UsingMSYS2)). 
-* [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl) (WSL). Then you will have Ubuntu inside Windows - just follow the instructions [above](#unix). Importantly, if you obtain the source by `git clone`, this should be done inside the WSL. And the compiled binaries can be executed only inside the WSL. OpenCL support inside the WSL is also limited - try it at your own risk.
+* [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl) (WSL). Then you will have Ubuntu inside Windows – just follow the instructions [above](#unix). Importantly, if you obtain the source by `git clone`, this should be done inside the WSL. And the compiled binaries can be executed only inside the WSL. OpenCL support inside the WSL is also limited – try it at your own risk.
 
 # Basic explanation and dependencies
 
-ADDA can be compiled on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed. Core parts of ADDA are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below). `make` command should be run in the `src/` directory of the ADDA repository (package) - possible targets are [listed below](#compilation-targets). This page covers only the compilation itself; using IDEs (either for changing or exploring/debugging the source code) is mentioned in [wiki section for contributors](InstructionCommitters).
+ADDA can be compiled on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed. Core parts of ADDA are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below). `make` command should be run in the `src/` directory of the ADDA repository (package) – possible targets are [listed below](#compilation-targets). This page covers only the compilation itself; using IDEs (either for changing or exploring/debugging the source code) is mentioned in [wiki section for contributors](InstructionCommitters).
 
 The [Makefile](../blob/master/src/Makefile) is designed to work out of the box on many systems using [GNU compilers](http://www.gnu.org/software/gcc/) (intercompatible versions of `gcc` and `gfortran` are required). However, [FFTW3 package need to be installed](InstallingFFTW3) on your system. Moreover, MPI version of ADDA requires [installed MPI implementation](InstallingMPI). Using the latter, ADDA can run both on multiprocessor systems (clusters) and on multicore processors of a single PC, as well as on heterogeneous hardware.
 

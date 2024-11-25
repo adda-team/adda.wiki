@@ -85,7 +85,7 @@ ADDA was compared with the improved geometric optics method (IGOM) for simulatio
 
 # Tsym for cubes
 
-ADDA was compared with Tsym, a T-matrix code employing discrete symmetries of the scatterer, for a number of cubes with _kD_=0.1 and 8 (_k_ is the wavenumber, _D_ is the cube edge) and refractive index _m_=1.6+0.01i, 0.1+i, and 10+10i ([Yurkin and Kahnert 2013](#yurkin2013)), pushing the accuracy of both codes to the limit. Here we present only the results for one case - _kD_=8 and _m_=1.6+0.01i. The cube is in fixed orientation with edges along the axes. ADDA v.0.78.2 was used with default settings, except for the FCD formulation and 10<sup>−10</sup> convergence threshold for the iterative solver. The command line was the following:
+ADDA was compared with Tsym, a T-matrix code employing discrete symmetries of the scatterer, for a number of cubes with _kD_=0.1 and 8 (_k_ is the wavenumber, _D_ is the cube edge) and refractive index _m_=1.6+0.01i, 0.1+i, and 10+10i ([Yurkin and Kahnert 2013](#yurkin2013)), pushing the accuracy of both codes to the limit. Here we present only the results for one case – _kD_=8 and _m_=1.6+0.01i. The cube is in fixed orientation with edges along the axes. ADDA v.0.78.2 was used with default settings, except for the FCD formulation and 10<sup>−10</sup> convergence threshold for the iterative solver. The command line was the following:
 ```
 adda_mpi -size 8 -m 1.6 0.01 -ntheta 180 -shape box -int fcd -pol fcd -eps 10 -grid <nx>
 ```
@@ -160,7 +160,7 @@ The agreement improves with increasing the number of layers. Moreover, if we use
 
 # Aggregate of spheres
 
-In the framework of the workshop ["One-Billion-Particle Problem"](http://wiki.helsinki.fi/display/PSR/OBPP) several numerically exact codes (ADDA, multiple-sphere T-matrix - [MSTM](http://www.eng.auburn.edu/%7Edmckwski/scatcodes/), fast superposition T-matrix method - [FaSTMM](http://wiki.helsinki.fi/display/PSR/), discrete exterior calculus - DEC) were compared with several radiative-transfer(RT)-type approximations (RT-CB, RT-CB-ic, R2T2) - see ([Penttilä et al. 2021](#penttila2021)) for details. The test particles were aggregates consisisting of a lot of spheres with size parameter 1.76 and refractive index 1.5 + 0.0001i, packed with volume fraction 20%. In the following the results for 100 000 spheres (aggregate size parameter equal to 140) are discussed.
+In the framework of the workshop ["One-Billion-Particle Problem"](http://wiki.helsinki.fi/display/PSR/OBPP) several numerically exact codes (ADDA, multiple-sphere T-matrix – [MSTM](http://www.eng.auburn.edu/%7Edmckwski/scatcodes/), fast superposition T-matrix method – [FaSTMM](http://wiki.helsinki.fi/display/PSR/), discrete exterior calculus – DEC) were compared with several radiative-transfer(RT)-type approximations (RT-CB, RT-CB-ic, R2T2) – see ([Penttilä et al. 2021](#penttila2021)) for details. The test particles were aggregates consisisting of a lot of spheres with size parameter 1.76 and refractive index 1.5 + 0.0001i, packed with volume fraction 20%. In the following the results for 100 000 spheres (aggregate size parameter equal to 140) are discussed.
 
 For DDA simulations a single random aggregate was used, the corresponding shape file was prepared beforehand. Ensemble averaging was replaced by orientation averaging, for which 512 steps over Euler angle _α_ were used (cheap to compute), but only 9 steps over the angles _β_ and _γ_ (in total 58 orientations requiring separate simulations).  ADDA 1.3b4 was executed with a command line:
 ```

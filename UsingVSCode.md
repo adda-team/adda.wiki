@@ -40,24 +40,24 @@ You can install extensions from the Extensions view (`Ctrl+Shift+X`).
 
 Open the ADDA Project Folder:  
 1. Launch VS Code.  
-2. Use `File -> Open Folder...` to select the root directory of the ADDA project.  
+2. Use `File → Open Folder...` to select the root directory of the ADDA project.  
 
 ## Build Configuration with Makefile  
 
 1. Create a `tasks.json` file in the `.vscode` folder.
-    - Use the menu: `Terminal -> Configure Tasks -> Create tasks.json file from template`.
+    - Use the menu: `Terminal → Configure Tasks → Create tasks.json file from template`.
     - Select `Others` from the prompt.
     - Copy the following [tasks.json](files/tasks.json) file inside.
-2. Run the tasks `Terminal -> Run Task...` and select one.
-3. The `Terminal -> Run Build Task...` menu runs the default task (e.g., `make clean`). 
+2. Run the tasks `Terminal → Run Task...` and select one.
+3. The `Terminal → Run Build Task...` menu runs the default task (e.g., `make clean`). 
 
 ## Debug Configuration
 
 Configuring debugging in VS Code for ADDA allows you to execute the program directly from the editor, step through code, and inspect variables.
-1. Open the **Command Palette** (`Ctrl+Shift+P`) -> `C/C++: Edit Configurations (JSON)`.
+1. Open the **Command Palette** (`Ctrl+Shift+P`) → `C/C++: Edit Configurations (JSON)`.
     - Set `"cStandard":` to `"c99"`.
 2. Create a `launch.json` file in the `.vscode` folder.
-    - Use the menu: `Run -> Add Configuration...`
+    - Use the menu: `Run → Add Configuration...`
     - Select `C++ (GDB/LLDB)`
     - Copy the following [launch.json](files/launch.json) file inside.
 3. Run and debug the configurations:
@@ -120,7 +120,7 @@ electricField
 
 ## Terminal
 
-VS Code's integrated terminal can be opened in any folder (in Project Explorer) via `Terminal -> New Terminal`. You can also add multiple terminals and split them.
+VS Code's integrated terminal can be opened in any folder (in Project Explorer) via `Terminal → New Terminal`. You can also add multiple terminals and split them.
 
 Key outputs visible in the terminal include: 
 - **Problems**: Errors and warnings from Clang-Format and the compiler.
