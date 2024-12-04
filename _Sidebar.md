@@ -33,7 +33,7 @@
 [Instruction for committers](InstructionCommitters)  
 [Code design & structure](CodeDesign)  
 [Style guide](CodeStyleGuide)  
-[Using Eclipse](UsingEclipse)  
+[Using VS Code](UsingVSCode)  
 [Early development history](EarlyHistory)  
 
 *Adding new ...*
