@@ -31,7 +31,7 @@ Each source file has the following components:
    */
   ```
 * `#include` directives. Start with `const.h` (needed for all source files), followed by other project headers, and then system headers.
-* File-scope variable declarations.  First semi-global variables are defined (used in this and one more source file), then - local variables (declared as `static`).
+* File-scope variable declarations.  First semi-global variables are defined (used in this and one more source file), then – local variables (declared as `static`).
 * External function declarations (for some specific functions which do not have corresponding header files).
 * Function definitions, each preceded by a delimiter `//=====...=====` and with descriptive comment before opening `{`.
 
@@ -45,6 +45,7 @@ Header files follow the same structure (where applicable) and have everything ex
 
 ## Format
 
+* ASCII encoding is used. Use of UTF-8 symbols in comments is potentially easy, but the code is definitely not ready for such symbols in the produced output. 
 * Indentation is done using tabs only. Tab size = 4. Spaces can only be used in (part of) indentation of multi-line expressions (see below). Function bodies and all blocks are indented. Preprocessor directives are also indented inside conditionals, but `#` is kept in the line beginning.
   ```c
   #ifdef AAA
@@ -66,7 +67,7 @@ Header files follow the same structure (where applicable) and have everything ex
       x = (fun(a,b)+y)*z + (fun(b,c)+z)*y; 
   }
   ```
-* `else` is placed on a new line, `while` (after `do`) - not. Simple (one-statement) "then" statements (after `if`, `while`, `for`, etc.) are placed on the same line and not enclosed in `{}` (when this is semantically equivalent).
+* `else` is placed on a new line, `while` (after `do`) – not. Simple (one-statement) "then" statements (after `if`, `while`, `for`, etc.) are placed on the same line and not enclosed in `{}` (when this is semantically equivalent).
   ```c
   if (i==0) return;
   else if (j==0) return;
@@ -93,6 +94,7 @@ Most of the above format settings are available as [configuration file](files/ec
 
 # Makefiles and other (shell) scripts
 
+* ASCII encoding is used.
 * Makefiles contain starting comment similar to source files.
 * All comments start with "# " (note the space).
 * Maximum line width = 120, wrapped by `\`.
@@ -122,12 +124,13 @@ Most of the above format settings are available as [configuration file](files/ec
   [ADDA v1.2](../releases/tag/v1.2)
   ```
 * Note that these relative links do not appear properly in the preview (when editing wikis online). The latter would add `/<WikiName>` in the middle that would disappear after the edit is finalized.
-* To refer to a section inside the wiki page, use `WikiName#heading` (the link to a specific heading can be found by hovering the mouse to the left of it). Do not insert `/` before `#` - the corresponding link will work, but all relative links inside this page - will not.
+* To refer to a section inside the wiki page, use `WikiName#heading` (the link to a specific heading can be found by hovering the mouse to the left of it). Do not insert `/` before `#` – the corresponding link will work, but all relative links inside this page – will not.
 * New wiki page should also be specified in a proper section of the [sidebar](_Sidebar).
 * Publications in the text or in the reference lists are formatted using the same format, see ,e.g., [Publications](Publications) and [Comparison with other codes](ComparisonOtherCodes). We also provide [citation style](files/github_wiki.csl) in open format [CSL](https://citationstyles.org/).
 
 ## Advanced
 
+* UTF-8 encoding is used for all wiki pages and [README.md](../blob/master/README.md) in the repository root. This encoding is helpful, in particular, for Greek letters and other math symbols, en-dash (–, `Alt+0150`), and right arrows (→, `Alt+26`). For other Markdown files in the repository (including all other `README.md`) we keep the simplicity of the ASCII encoding. The latter can be relaxed on a file-by-file basis, given sufficient rationale (e.g., use of math symbols), but that should be more significant than a few en-dashes.
 * If the page is longer than one screen and contains headings, it typically contains a table of contents (TOC). Unfortunately, Markdown does not support automatic TOC generation. However, we provide a special script [update-toc](update-toc) for that (read carefully the comments inside). Use it both for adding new pages and for editing existing one (if the headings are added or modified).
 * Bulk editing of wiki pages is best done locally after cloning the separate Git repository `adda.wiki.git` (see below the sidebar to the right). This way you will also have direct access to the script [update-toc](update-toc).
 * Git is also needed to add auxiliary files (referred to from the wiki pages). For that use existing directory structure, i.e. put images into `img/` and other files into `files/`.
@@ -157,7 +160,7 @@ This is relevant for release notes, found at GitHub-powered [releases](../releas
 
 ## Markdown files in the main repository
 
-This is relevant for [README.md](../blob/master/README.md) in the repository root and other folders (i.e. not wikis). The same general guidelines apply except for links. _Relative_ links are used for other source files, but _absolute_ - for issues, commits, wikis, and releases.
+This is relevant for [README.md](../blob/master/README.md) in the repository root and other folders (i.e. not wikis). The same general guidelines apply except for links. _Relative_ links are used for other source files, but _absolute_ – for issues, commits, wikis, and releases.
 ```markdown
 [manual](doc/manual.pdf)
 [#123](https://github.com/adda-team/adda/issues/123)

@@ -17,25 +17,25 @@ In the command lines of this tutorial it is assumed that [ADDA can be run](FAQ#h
 
 1. Most of the problem parameters can be specified in the command line. Try the following:
     ```
-    adda –grid 16 –m 1.5 0 –dpl 15
+    adda -grid 16 -m 1.5 0 -dpl 15
     ```
     The result is essentially the same as before, because the specified parameters (_n<sub>x</sub>_, _m_, and dpl) are set to the same as default values.
 
 1. To simulate the scattering of a sphere with diameter equal to _λ_ type in
     ```
-    adda –grid 16 –m 1.5 0 –size 1 –lambda 1
+    adda -grid 16 -m 1.5 0 -size 1 -lambda 1
     ```
     This sets both _D<sub>x</sub>_ (size of the computational box along the _x_-axis) and _λ_ equal to 1 µm. However, the relevant value is the _D<sub>x</sub>_/_λ_ or some kind of size parameter.
 
 1. If _λ_ is not given in the command line, the default value 2<i>π</i> µm is used. That means that `-size` effectively specifies the value of _kD<sub>x</sub>_ (_k_ is the free space wavenumber). The most natural way to run ADDA is to specify only the size parameter and the refractive index of a scatterer:
     ```
-    adda –m 1.5 0 –size 6
+    adda -m 1.5 0 -size 6
     ```
     This simulates light scattering by a sphere with _m_ = 1.5 and size parameter 3. The discretization of the scatterer is managed automatically by ADDA, for that the “rule of thumb” is used: dpl = 10|_m_|.
 
 1. The performance of ADDA significantly depends on the refractive index). Try the index-matching scatterer:
     ```
-    adda –m 1.05 0.1 –size 6
+    adda -m 1.05 0.1 -size 6
     ```
     The convergence is now much faster (5 instead of 18 iterations). Since you specified nonzero imaginary part of refractive index, nonzero _C_<sub>abs</sub> is obtained.
 
@@ -47,24 +47,24 @@ In the command lines of this tutorial it is assumed that [ADDA can be run](FAQ#h
 
 1. You are probably tired of spheres, since that is not what you want to use the DDA for. To see, which other shapes ADDA can handle, run:
     ```
-    adda –h shape
+    adda -h shape
     ```
     The list is quite short; however, it contains an option `-read`, which allows specifying almost any shape you like in a file.
 
 1. Get information on predefined shape, describing a coated sphere:
     ```
-    adda –h shape coated
+    adda -h shape coated
     ```
 
 1. Now you can simulate scattering by sphere with a spherical inclusion, not necessarily concentric. Run
     ```
-    adda –size 6 –shape coated 0.5 0.2 0 0
+    adda -size 6 -shape coated 0.5 0.2 0 0
     ```
     This should simulate a sphere with _x_ = 3, having spherical inclusion with twice less _x_. Inner sphere is also shifted by 20% of outer sphere diameter along the _x_-axis. However, the above command line results in an error! ADDA detects almost all possible errors in input parameters and produces informative error messages. Read carefully the error message.
 
 1. ADDA uses default _m_ = 1.5 if it is not specified, but only for single-domain scatterers. Hence, you must specify _m_ for both core and outer spheres:
     ```
-    adda –size 6 –shape coated 0.5 0.2 0 0 –m 1.05 0 1.2 0
+    adda -size 6 -shape coated 0.5 0.2 0 0 -m 1.05 0 1.2 0
     ```
     Now the simulation goes on fluently, but you see the output of two instances of the iterative solver. That is because the scatterer is not spherically symmetric, for the first time in the tutorial. In this general case scattering of two incident polarizations should be simulated to get the Mueller matrix. The good thing about ADDA is that it cuts the simulation time twice for scatterers that are symmetric with regard to rotation by 90° over the _z_-axis.
 
@@ -78,13 +78,13 @@ In the command lines of this tutorial it is assumed that [ADDA can be run](FAQ#h
 
 1. Decrease the required _ε_ to 10<sup>–10</sup>:
     ```
-    adda –Csca –eps 10
+    adda -Csca -eps 10
     ```
     The simulation time becomes about 1.5 times longer and results in _C_<sub>ext</sub> and _C_<sub>sca</sub> being identical up to all shown digits.
 
 1. Now switch to the orientation averaging. To make it non-trivial consider a general ellipsoid. First read the information on the predefined shape `ellipsoid`:
     ```
-    adda –h shape ellipsoid
+    adda -h shape ellipsoid
     ```
 
 1. Then simulate light scattering by an ellipsoid averaged over all possible orientations. Consider a small one to make it fast (computational grid 4×8×12 dipoles, dpl = 15):
@@ -97,7 +97,7 @@ In the command lines of this tutorial it is assumed that [ADDA can be run](FAQ#h
 
 1. One of the “jewels” in ADDA is the granule generator. You may never use it in the future, but it is extremely powerful for certain applications. Suppose you want to simulate light scattering by a sphere randomly filled with small spherical granules. You need only to specify diameters of the sphere and the granules, volume fraction of the granules, and two refractive indices:
     ```
-    adda –size 16 –granul 0.3 1 –m 1.05 0 1.2 0
+    adda -size 16 -granul 0.3 1 -m 1.05 0 1.2 0
     ```
     This corresponds to granules with size parameter 0.5, volume fraction 0.3, and _m_ = 1.2 in a sphere with _x_ = 8 and _m_ = 1.05. You can find some information about the progress of random granule placement in the output.
 

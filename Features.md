@@ -45,7 +45,7 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 * Scattering, absorption, and extinction cross sections.
 * Asymmetry parameter (or vector).
 * Angle-resolved amplitude and Mueller matrices. The latter can be automatically integrated over azimuthal angle.
-* Radiation forces - both total and for each single dipole.
+* Radiation forces – both total and for each single dipole.
 * Electric fields in and near the particle.
 * Emission (decay-rate) enhancements for point emitters near the particle (radiative and non-radiative parts).
 

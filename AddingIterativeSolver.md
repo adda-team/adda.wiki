@@ -14,7 +14,7 @@ All places in the code, where something should be added, are commented. These co
     * maximum allowed number of iterations without the residual decrease,
     * numbers of additional scalars and vectors required to describe the state of the iterative solver (see comments in the code),
     * name of a function, implementing the method (denoted by `_name_` above).
-  * Implement the function among the list of functions definitions for existing iterative solvers. For operations on complex numbers you are advised to use functions from [cmplx.h](../blob/master/src/cmplx.h), for switching vectors - function `SwapPointers`, for linear algebra - functions from [linalg.c](../blob/master/src/linalg.c), for multiplication of vector with matrix of the linear system - function `MatVec` from [matvec.c](../blob/master/src/matvec.c). A short template for the function is the following:
+  * Implement the function among the list of functions definitions for existing iterative solvers. For operations on complex numbers you are advised to use functions from [cmplx.h](../blob/master/src/cmplx.h), for switching vectors – function `SwapPointers`, for linear algebra – functions from [linalg.c](../blob/master/src/linalg.c), for multiplication of vector with matrix of the linear system – function `MatVec` from [matvec.c](../blob/master/src/matvec.c). A short template for the function is the following:
     ```c
     ITER_FUNC(_name_)
     // Short comment, providing full name of the iterative solver

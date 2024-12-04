@@ -32,7 +32,7 @@ To obtain headers and libraries there are several options:
     or install a special package, e.g., [opencl-headers](http://packages.ubuntu.com/search?keywords=opencl-headers).
   * Installed GPU driver always provides libraries, which are used at runtime. Compiler can link to them directly. 
   * update the environment:
-    * add headers location to environmental variables `C_INCLUDE_PATH` and `CPLUS_INCLUDE_PATH` and libraries location - to `LIBRARY_PATH` and `LD_LIBRARY_PATH` (for linking and runtime). Setting `LD_LIBRARY_PATH` can be replaced by modifying `/etc/ld.so.conf`, which sometimes is done automatically during driver installation.
+    * add headers location to environmental variables `C_INCLUDE_PATH` and `CPLUS_INCLUDE_PATH` and libraries location – to `LIBRARY_PATH` and `LD_LIBRARY_PATH` (for linking and runtime). Setting `LD_LIBRARY_PATH` can be replaced by modifying `/etc/ld.so.conf`, which sometimes is done automatically during driver installation.
     * or specify paths to corresponding `include` and `lib` folders in [ocl/Makefile](../blob/master/src/ocl/Makefile), as described in [CompilingADDA](CompilingADDA). You may also need updating `LD_LIBRARY_PATH` as described above.
     
 # macOS
