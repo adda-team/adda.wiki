@@ -31,10 +31,10 @@ Before starting, ensure the following tools are installed on your system:
 - **Libraries**: Install the following:`libfftw3-dev`, `libopenmpi-dev` for MPI Mode, and `ocl-icd-opencl-dev` `libclfft-dev` for OCL Mode.
 ```sh
 sudo snap install code --classic
-sudo apt install gcc gfortran make bear git
-sudo apt install libfftw3-dev
-sudo apt install libopenmpi-dev
-sudo apt install ocl-icd-opencl-dev libclfft-dev
+sudo apt install -y gcc gfortran make bear git
+sudo apt install -y libfftw3-dev
+sudo apt install -y libopenmpi-dev
+sudo apt install -y ocl-icd-opencl-dev libclfft-dev
 ```
 
 ## Install Recommended Extensions 
@@ -63,7 +63,8 @@ Follow these steps to quickly set up and start working with ADDA:
     ```sh
     mkdir .vscode && cd .vscode
     wget https://raw.githubusercontent.com/wiki/adda-team/adda/files/{tasks.json,launch.json,c_cpp_properties.json,settings.json,adda.code-snippets}
-    cd ../../ && code adda
+    cd ../ && wget https://raw.githubusercontent.com/wiki/adda-team/adda/files/userdic.txt
+    cd ../ && code adda
     ```
     - This folder contains:
         - IntelliSense configuration.
