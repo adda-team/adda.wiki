@@ -5,7 +5,8 @@ The following summarizes our experience of using [Visual Studio Code](https://co
 - [Basic Installation and Setup](#basic-installation-and-setup)
   * [Prerequisites ](#prerequisites)
   * [Install Recommended Extensions](#install-recommended-extensions)
-- [Build and Launch Configuration](#build-and-launch-configuration)
+  * [Quick Recipe](#quick-recipe)
+- [Additional Information](#additional-information)
   * [Build Configuration with Makefile ](#build-configuration-with-makefile)
   * [Debug Configuration](#debug-configuration)
 - [Interaction with git](#interaction-with-git)
@@ -23,8 +24,18 @@ The following summarizes our experience of using [Visual Studio Code](https://co
 
 Before starting, ensure the following tools are installed on your system:  
 - **VS Code**: Download and install [Visual Studio Code](https://code.visualstudio.com/).  
-- **C Compiler**: Install GCC (`sudo apt install gcc`).  
-- **Make**: Ensure Make is installed (`sudo apt install make`).
+- **C and Fortran Compilers**: Install GCC and GFORTRAN.  
+- **Make**: Ensure Make is installed.
+- **Bear**: Install Bear for generating the `compile_commands.json` file.
+- **git**: Install Git for cloning repositories.
+- **Libraries**: Install the following:`libfftw3-dev`, `libopenmpi-dev` for MPI Mode, and `ocl-icd-opencl-dev` `libclfft-dev` for OCL Mode.
+```sh
+sudo snap install code --classic
+sudo apt install gcc gfortran make bear git
+sudo apt install libfftw3-dev
+sudo apt install libopenmpi-dev
+sudo apt install ocl-icd-opencl-dev libclfft-dev
+```
 
 ## Install Recommended Extensions 
 
@@ -38,45 +49,93 @@ To optimize VS Code, install these extensions:
 
 You can install extensions from the Extensions view (`Ctrl+Shift+X`).
 
-# Build and Launch Configuration  
+## Quick Recipe
 
-Open the ADDA Project Folder:  
-1. Launch VS Code.  
-2. Use **File → Open Folder...** to select the root directory of the ADDA project.  
+Follow these steps to quickly set up and start working with ADDA:
+
+1. Download ADDA
+    ```sh
+    git clone https://github.com/adda-team/adda.git
+    cd adda
+    ```
+
+2. Download the `.vscode` folder and open ADDA inside VS Code
+    ```sh
+    mkdir .vscode && cd .vscode
+    wget https://raw.githubusercontent.com/wiki/adda-team/adda/files/{tasks.json,launch.json,c_cpp_properties.json,settings.json,adda.code-snippets}
+    cd ../../ && code adda
+    ```
+    - This folder contains:
+        - IntelliSense configuration.
+        - Code analysis setup.
+        - **cSpell** configuration for spell-checking.
+        - Pre-configured build and task setups.
+
+3. Build the Project
+    The build tasks are pre-configured in the `.vscode/tasks.json` file:
+    - To build the project, run the tasks **Terminal → Run Task...** and select the appropriate task.
+    - You can also use the shortcut (`Ctrl+Shift+B`) to run the default task (e.g., `make clean`).
+
+4. Debug the Project
+    - To debug the project, select **Run and Debug** from the left sidebar.
+    - Ensure the correct debug configuration is selected from the configuration dropdown.
+    - Press `F5` to start the debugging session.
+
+# Additional Information
 
 ## Build Configuration with Makefile  
 
-A build configuration defines the set of instructions and parameters used to compile and build the ADDA project. It controls the tools and flags passed to the compiler, allowing you to specify various settings, such as debug or release builds, optimization levels, or specific features (like internal debugging or FFT usage). This section explains how to set up and customize the build configuration in VS Code:
-1. Create a `tasks.json` file in the `.vscode` folder.
-    - Use the menu: **Terminal → Configure Tasks → Create tasks.json file from template**.
-    - Select **Others** from the prompt.
-    - Copy the following [tasks.json](files/tasks.json) file inside.
-2. Run the tasks **Terminal → Run Task...** and select one.
-3. The **Terminal → Run Build Task...** menu runs the default task (e.g., `make clean`). 
-4. To customize the compilation parameters, particularly the ones provided in the `OPTIONS=...` argument to `make`, modify the **"args"** section in the `tasks.json` file. Common options include:
+A build configuration defines the set of instructions and parameters used to compile and build the ADDA project. It controls the tools and flags passed to the compiler, allowing you to specify various settings, such as debug or release builds, optimization levels, or specific features (like internal debugging or FFT usage). This section explains how to customize the build configuration in VS Code:
+
+- To customize the compilation parameters, particularly the ones provided in the `OPTIONS=...` argument to `make`, modify the **"args"** section in the `.vscode/tasks.json` file.
+    ```json
+    "args": [
+        "-s",
+        "OPTIONS=DEBUG"
+    ]
+    ```
+    Common options include:
    - `DEBUGFULL` (to enable ADDA internal debugging)
    - `DEBUG FFT_TEMPERTON` (to use built-in FFT)
 
 ## Debug Configuration
 
 Configuring debugging in VS Code for ADDA allows you to execute the program directly from the editor, step through code, and inspect variables.
-1. Open the **Command Palette** (`Ctrl+Shift+P`) **→ C/C++: Edit Configurations (JSON)**.
-    - Set `"cStandard":` to `"c99"`.
-2. Create a `launch.json` file in the `.vscode` folder.
-    - Use the menu: **Run → Add Configuration...**
-    - Select **C++ (GDB/LLDB)**
-    - Copy the following [launch.json](files/launch.json) file inside.
-3. Run and debug the configurations:
-    - Open the **Run and Debug** view in the left bar (`Ctrl+Shift+D`).
-    - Select the desired configuration.
-    - Start debugging (`F5`)
-4. To customize the debugging session, you can add command-line arguments directly to the program (e.g., `"-store_int_field"`) by editing the **args** section in the `launch.json` file:
+
+- To customize the debugging session, you can add command-line arguments directly to the program (e.g., `"-store_int_field"`) by editing the **args** section in the `.vscode/launch.json` file:
     ```json
     "args": [
         "-store_int_field"
-        ]
+    ]
     ```
     This passes `"store_int_field"` as a command-line argument to the ADDA program when debugging.
+
+### Using Breakpoints
+
+To effectively debug your code, you can set breakpoints at specific lines in your source code. Follow these steps:
+
+1. Setting a Breakpoint:
+   - Open the source file where you want to set a breakpoint.
+   - Click in the **gutter** (the left margin) next to the line number where you want to pause execution. A red dot will appear, indicating the breakpoint.
+
+2. Start Debugging:
+   - To start debugging, ensure the correct configuration is selected in the **Run and Debug** panel, then press `F5` or click on the **Start Debugging** button.
+
+3. View Breakpoint Information:
+   - Once the code hits a breakpoint during execution, VS Code will pause the program.
+   - You can inspect variable values, step through the code, and view the call stack in the **Run and Debug** panel.
+
+4. Navigating through Code During Debugging:
+   - **Step Over (`F10`)**: When the program is paused at a breakpoint, press `F10` to step over the current line of code. This runs the current line without going into any functions called within it.
+   - **Step Into (`F11`)**: Press `F11` to step into the function or method being called on the current line. This allows you to debug inside the function line by line.
+   - **Step Out (`Shift+F11`)**: If you've stepped into a function and want to exit it, press `Shift+F11` to step out and return to the caller.
+
+5. Removing a Breakpoint:
+   - To remove a breakpoint, simply click on the red dot again, or right-click and choose **Remove Breakpoint**.
+
+6. Conditional Breakpoints (Optional):
+   - Right-click a breakpoint and select **Edit Breakpoint** to add conditions (e.g., break only when a variable reaches a specific value).
+   - This allows you to pause execution only under certain circumstances, helping to target specific issues.
 
 # Interaction with git
 
@@ -90,13 +149,9 @@ ADDA adheres to a specific [code style](CodeStyleGuide), which can be enforced i
 
 ### Suggested Visual Aids in VS Code  
 
-To assist with maintaining the code style in a non-intrusive way, you can configure VS Code to display a vertical guide for the column limit.  
-
-1. Open the **Command Palette** (`Ctrl+Shift+P`).  
-2. Select **Preferences: Open Settings (JSON)**.  
-3. Add the following line to create a guide at the 120-character column limit:  
+To assist with maintaining the code style in a non-intrusive way, we configure VS Code to display a vertical guide for the column limit (120 characters). This is done using the following line in `.vscode/settings.json`:   
    ```json
-   "editor.rulers": [120],
+   "editor.rulers": [120]
    ```  
 
 This does not modify the code but provides a helpful visual marker for the recommended column width.  
@@ -109,12 +164,7 @@ For reference, you can use the [Clang-Format Configurator](https://zed0.co.uk/cl
 
 We propose using Snippets to replace auto code formatting while adhering to ADDA’s code style. Snippets in VS Code allow you to quickly insert predefined code templates, which can help automate repetitive tasks, maintain consistent code structure, and increase development speed.
 
-To use snippets in your code:
-
-1. Open the Command Palette (`Ctrl+Shift+P`), search for **Snippets: Configure User Snippets**, select **New Snippets file for 'adda'...**, and name it `adda`.
-2. Go to the file in the `.vscode` folder.
-3. Copy the provided [snippet file](files/adda.code-snippets) into it. This will automatically enable the snippets to be used within your project.
-4. To access and use a snippet, simply type its trigger keyword in your code and press `Tab` to expand it into the full snippet:
+To access and use a snippet, simply type its trigger keyword in your code and press `Tab` to expand it into the full snippet:
    ```
    newFunc
    newFile
@@ -124,33 +174,19 @@ To use snippets in your code:
 These snippets are designed to streamline development and ensure consistent formatting and structure throughout the code.
 
 ## Spell Checking
-To set up user dictionary for spelling checks:
-1. Use the **Code Spell Checker** extension to catch typos in comments and variable names.  
-2. Add a custom dictionary file `userdic.txt`:  
-   - Open `Settings,json`.   
-   - Edit the path to your custom dictionary file:  
-        ```json
+To set up user dictionary for spelling checks we used the **Code Spell Checker** extension to catch typos in comments and variable names. This setup includes a custom dictionary [`userdic.txt`](files/userdic.txt) to handle project-specific terms and the following lines in `.vscode/settings,json`:   
+```json
+{
+    "cSpell.dictionaries": ["custom"],
+    "cSpell.dictionaryDefinitions": [
         {
-            "cSpell.dictionaries": ["custom"],
-            "cSpell.dictionaryDefinitions": [
-                {
-                    "name": "custom",
-                    "path": "${workspaceFolder}/userdic.txt"
-                }
-            ],
+            "name": "custom",
+            "path": "${workspaceFolder}/userdic.txt"
         }
-        ```
-3. Populate `userdic.txt` with one word per line:
-```txt
-ADDA
-crosssec
-userdic
-electricField
+    ]
+}
 ```
-4. To reduce clutter in the Problems window by lowering the visibility of spelling-related issues:  
-   - Navigate to **File → Preferences → Settings → Extensions** and search for **Code Spell Checker → Reporting and Display → Diagnostic Level**.  
-   - Set the **Diagnostic Level** to **Hint**.  
-     - This ensures that spelling-related information will still be visible but less intrusive compared to warnings or errors.  
+You can also populate `userdic.txt` with flagged words **Spell Checker Terminal Window → words with issues → Add Word to Dictionary**.
 
 ## Terminal
 
