@@ -15,47 +15,52 @@ This page outlines the steps for setting up and installing ADDa using Spack, inc
     sudo apt install bzip2 ca-certificates file g++ gcc gfortran git gzip lsb-release patch python3 tar unzip xz-utils zstd make
     ```
 
-2. **Clone the Spack Repository:**
+2. **Download the necessary files:**
+    ```bash
+    wget https://raw.githubusercontent.com/wiki/adda-team/adda/files/{package.py,spack.yaml}
+    ```
+
+3. **Clone the Spack Repository:**
     ```bash
     git clone -c feature.manyFiles=true --depth=2 https://github.com/spack/spack.git
     ```
 
-3. **Set Up the Spack Environment:**
+4. **Set Up the Spack Environment:**
     ```bash
     . spack/share/spack/setup-env.sh
     ```
 
-4. **Create the ADDA Package:**
+5. **Create the ADDA Package:**
     Create the ADDa package from the GitHub repository:
     ```bash
     spack create --name adda https://github.com/adda-team/adda/archive/refs/heads/master.zip
     ```
 
-5. **Customize the ADDA Package:**
+6. **Customize the ADDA Package:**
     Remove the default `package.py` file from Spack's built-in packages and replace it with your custom version:
     ```bash
     rm spack/var/spack/repos/builtin/packages/adda/package.py
     cp package.py spack/var/spack/repos/builtin/packages/adda/
     ```
 
-6. **Create and Activate a Spack Environment:**
+7. **Create and Activate a Spack Environment:**
     ```bash
     spack env create adda-env spack.yaml
     spack env activate adda-env
     ```
 
-7. **Install ADDA within the environment:**
+8. **Install ADDA within the environment:**
     ```bash
     spack install --add adda
     ```
     Note: You can install additional variants (see [Variants of ADDA](#variants-of-adda)).
 
-8. **Load ADDA into your environment:**
+9. **Load ADDA into your environment:**
     ```bash
     spack load adda
     ```
     Note: Regardless of the variant installed in the previous step, this command will remain true.
-9. **Run ADDA:**
+10. **Run ADDA:**
     ```bash
     adda
     ```

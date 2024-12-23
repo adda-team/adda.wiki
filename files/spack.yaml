@@ -1,0 +1,6 @@
+spack:
+  specs:
+  -
+  view: false
+  concretizer:
+    unify: false
