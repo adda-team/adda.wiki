@@ -43,6 +43,7 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
   * [DDSCAT-inputgen](https://github.com/JustinEMoore/ddscat-inputgen) generates roughened spheres and spheroids.
   * [CrystalCreatorGUI](https://github.com/ChristinaBoukouvala/CrystalCreatorGUI) – a GUI for generating shape files of nanoparticles, based on Wulff constructions.
   * [EMBS](https://doi.org/10.6084/m9.figshare.13606304) - Python plugin for Blender to generate shape models of black carbon particles, potentially with coating.
+  * [TEM2DDSCAT](https://github.com/DanielGueckelhorn/TEM2DDSCAT) generates 3D shape files from 2D TEM images by extrapolation. 
 * Producing incident-beam files for ADDA:
   * Python scripts to produce paraxial versions of Hermite-Gaussian, Laguerre-Gaussian, Bessel, and Airy beams are given in ([Hui et al. 2022](https://doi.org/10.1364/JOSAA.458093)).
 * `coherent_incoherent` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) calculates average and difference from average for internal fields from several ADDA runs.
