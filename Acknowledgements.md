@@ -13,7 +13,7 @@
 
 We do not list here ADDA contributors recognized by GitHub, i.e. [commit authors](../graphs/contributors), and those who develop separate [branches/forks of ADDA](Links#branchesforks-of-adda) (until they are merged into the `master` branch).
 
-* Alfons Hoesktra is the author of the [original DDA code](EarlyHistory) that evolved into ADDA.
+* Alfons Hoesktra is the author of the [original DDA code](EarlyHistory) that evolved into ADDA. He also contributed greatly to the first versions of the ADDA manual.
 * Clive Temperton is the author of the CFFT99 Fortran routine ([cfft99D.f](../blob/master/src/fort/cfft99D.f)).
 * Makoto Matsumoto and Takuji Nishimura are the authors of the Mersenne twister random number generator ([mt19937ar.c](../blob/master/src/mt19937ar.c)).
 * Michel D. Grimminck implemented the first versions of FFT part of ADDA ([fft.c](../blob/master/src/fft.c)), matrix–vector product ([matvec.c](../blob/master/src/matvec.c)), and most of the non-standard beam types ([GenerateB.c](../blob/master/src/GenerateB.c)). He also contributed to the particle generation routines ([make\_particle.c](../blob/master/src/make_particle.c)).
