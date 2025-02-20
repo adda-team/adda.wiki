@@ -18,7 +18,7 @@
 [Installing clBLAS](InstallingclBLAS)  
 [Using sparse mode](SparseMode)  
 [Installing MinGW](InstallingMinGW)  
-[Using MSYS2](UsingMSYS2)
+[Using MSYS2](UsingMSYS2)  
 [Using Spack](UsingSpack)
 
 ### Publications, etc.
