@@ -103,13 +103,13 @@ A build configuration defines the set of instructions and parameters used to com
 
 Configuring debugging in VS Code for ADDA allows you to execute the program directly from the editor, step through code, and inspect variables.
 
-- To customize the debugging session, you can add command-line arguments directly to the program (e.g., `"-store_int_field"`) by editing the **args** section in the `.vscode/launch.json` file:
+- To customize the debugging session, you can add command-line arguments directly to the program (e.g., `"-store_int_field"`) by editing the **"args"** section in the `.vscode/launch.json` file:
     ```json
     "args": [
         "-store_int_field"
     ]
     ```
-    This passes `"store_int_field"` as a command-line argument to the ADDA program when debugging.
+    This passes `-store_int_field` as a command-line argument to the ADDA program when debugging.
 
 ### Using Breakpoints
 
@@ -127,9 +127,9 @@ To effectively debug your code, you can set breakpoints at specific lines in you
    - You can inspect variable values, step through the code, and view the call stack in the **Run and Debug** panel.
 
 4. Navigating through Code During Debugging:
-   - **Step Over (`F10`)**: When the program is paused at a breakpoint, press `F10` to step over the current line of code. This runs the current line without going into any functions called within it.
-   - **Step Into (`F11`)**: Press `F11` to step into the function or method being called on the current line. This allows you to debug inside the function line by line.
-   - **Step Out (`Shift+F11`)**: If you've stepped into a function and want to exit it, press `Shift+F11` to step out and return to the caller.
+   - **Step Over** (`F10`): When the program is paused at a breakpoint, press `F10` to step over the current line of code. This runs the current line without going into any functions called within it.
+   - **Step Into** (`F11`): Press `F11` to step into the function or method being called on the current line. This allows you to debug inside the function line by line.
+   - **Step Out** (`Shift+F11`): If you've stepped into a function and want to exit it, press `Shift+F11` to step out and return to the caller.
 
 5. Removing a Breakpoint:
    - To remove a breakpoint, simply click on the red dot again, or right-click and choose **Remove Breakpoint**.
@@ -200,5 +200,5 @@ Key outputs visible in the terminal include:
 
 ## Wiki pages
 
-VS Code is suitable for editing ADDA wiki pages (Markdown files) offering live preview functionality. The **Markdown Preview Enhanced** extension allows for advanced features like exporting to PDF and previewing Markdown files in split windows (`Ctrl+K V`).
+VS Code is suitable for editing ADDA wiki pages (Markdown files) offering live preview functionality. The **Markdown Preview Enhanced** extension allows for advanced features like exporting to PDF and previewing Markdown files in split windows (`Ctrl+K, V`).
 
