@@ -12,7 +12,7 @@ Development of ADDA is mostly performed in the framework of scientific projects.
   * [Particles much larger than the wavelength](#particles-much-larger-than-the-wavelength)
   * [Gold nanoparticles](#gold-nanoparticles)
   * [Surface mode](#surface-mode)
-  * [Rectangular dipoles](#rectangular-dipoles)
+  * [Rectangular dipoles (cuboid voxels)](#rectangular-dipoles-cuboid-voxels)
   * [WKB approximation as initial guess](#wkb-approximation-as-initial-guess)
   * [Shapes](#shapes)
     + [Axisymmetric](#axisymmetric)
@@ -90,7 +90,7 @@ Yurkin M.A., de Kanter D., and Hoekstra A.G. Accuracy of the discrete dipole app
 
 Yurkin M.A. and Huntemann M. Rigorous and fast discrete dipole approximation for particles near a plane interface, [_J. Phys. Chem. C_ **119**, 29088–29094](http://doi.org/10.1021/acs.jpcc.5b09271) (2015).
 
-## Rectangular dipoles
+## Rectangular dipoles (cuboid voxels)
 
 Smunev D.A., Chaumet P.C., and Yurkin M.A. Rectangular dipoles in the discrete dipole approximation, [_J. Quant. Spectrosc. Radiat. Transfer_ **156**, 67–79](http://doi.org/10.1016/j.jqsrt.2015.01.019) (2015).
 

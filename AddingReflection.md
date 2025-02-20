@@ -1,4 +1,4 @@
-Here "reflection" denotes the part of the total Green's tensor for two interacting dipoles, which comes from the surface. So if you want to implement a new formulation of the total Green's tensor, you may also consider the [direct interaction](AddingInteraction).
+Here "reflection" denotes the part of the total Green's tensor for two interacting voxels, which comes from the surface. So if you want to implement a new formulation of the total Green's tensor, you may also consider the [direct interaction](AddingInteraction).
 
 All places in the code, where something should be added, are commented. These comments start with `TO ADD NEW REFLECTION FORMULATION` and contain detailed description; the text below is less detailed. Added code should be analogous to reflection formulations already present. The procedure is the following:
 

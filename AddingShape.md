@@ -1,4 +1,4 @@
-This page describes how to add new shape, defined by a relatively small number of parameters. These shapes provide a high-level description, which is automatically discretized by ADDA into a set of dipoles (voxels). If you just want ADDA to read voxel structure from file, please consider [adding support for new format of shape file](AddingShapeFileFormat) instead.
+This page describes how to add new shape, defined by a relatively small number of parameters. These shapes provide a high-level description, which is automatically discretized by ADDA into a set of voxels. If you just want ADDA to read voxel structure from file, please consider [adding support for new format of shape file](AddingShapeFileFormat) instead.
 
 All places in the code, where something should be added, are commented. These comments start with `TO ADD NEW SHAPE` and contain detailed description; the text below is less detailed. Added code should be analogous to shapes already present. The procedure is the following:
 
@@ -16,7 +16,7 @@ All places in the code, where something should be added, are commented. These co
 
   If you do not initialize `yx_ratio` and/or `zx_ratio` set it explicitly to `UNDEF`. If you need temporary local variables (which are used only in this part of the code), either use `tmp1` – `tmp3` or declare your own (with more informative names) in the beginning of `InitShape` function. You may also declare variables inside a specific case (but first, surround the whole case with braces).
   
-* Add definition of the new shape as a new case in the long switch in function `MakeParticle` in file [make\_particle.c](../blob/master/src/make_particle.c) (in alphabetical order). This definition should set the variable `mat` – index of domain – for each point, specified by (`xr`,`yr`,`zr`) – coordinates divided by _D<sub>x</sub>_. Do not set `mat` for void dipoles. If you need temporary local variables (which are used only in this part of the code), either use `tmp1` – `tmp3` or declare your own (with more informative names) in the beginning of `MakeParticle` function.
+* Add definition of the new shape as a new case in the long switch in function `MakeParticle` in file [make\_particle.c](../blob/master/src/make_particle.c) (in alphabetical order). This definition should set the variable `mat` – index of domain – for each point, specified by (`xr`,`yr`,`zr`) – coordinates divided by _D<sub>x</sub>_. Do not set `mat` for void voxels. If you need temporary local variables (which are used only in this part of the code), either use `tmp1` – `tmp3` or declare your own (with more informative names) in the beginning of `MakeParticle` function.
 
 Please refer to section _Defining a Scatterer_ of the [manual](../blob/master/doc/manual.pdf) for description of the above-mentioned variables and for general overview of how the particle shape is treated inside ADDA.
 

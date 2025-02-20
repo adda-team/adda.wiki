@@ -39,7 +39,7 @@ Finally, the described comparison is already outdated. Both ADDA and DDSCAT have
 
 # Multiple multipole program (Gaussian beam)
 
-To validate the part of ADDA, which simulates scattering by a Gaussian beam, we conducted a simple test and compared results with that of the [multiple multipole program](http://www.scattport.org/index.php/programs-menu/generalized-multipole-menu/49-3d-mmp). The latter were provided by Roman Schuh and Thomas Wriedt. Sphere with size parameter 5 and refractive index 1.5 is illuminated with a Gaussian beam with wavelength 1 µm, width 2 µm, and position of the beam center (1,1,1) µm. The beam propagates along the _z_-axis. We calculated _S_<sub>11</sub>(_θ_) in the _yz_-plane, scattering angle _θ_ was considered from the _z_-axis to the _y_-axis. We used 64 dipoles per diameter of the sphere. ADDA 0.76 was used with a command line:
+To validate the part of ADDA, which simulates scattering by a Gaussian beam, we conducted a simple test and compared results with that of the [multiple multipole program](http://www.scattport.org/index.php/programs-menu/generalized-multipole-menu/49-3d-mmp). The latter were provided by Roman Schuh and Thomas Wriedt. Sphere with size parameter 5 and refractive index 1.5 is illuminated with a Gaussian beam with wavelength 1 µm, width 2 µm, and position of the beam center (1,1,1) µm. The beam propagates along the _z_-axis. We calculated _S_<sub>11</sub>(_θ_) in the _yz_-plane, scattering angle _θ_ was considered from the _z_-axis to the _y_-axis. We used 64 voxels per diameter of the sphere. ADDA 0.76 was used with a command line:
 ```
 adda -grid 64 -lambda 1 -size 1.59155 -beam barton5 2 1 1 1 -ntheta 180
 ```
@@ -142,13 +142,13 @@ where `<nx>` is either 80 or 160, `<lam>` is the wavelength (in nm), and `<mre>`
 
 ![Decay rate enhancement vs. wavelength](img/DRE_lambda.svg)
 
-The agreement with EET becomes better with refining discretization. Moreover, if we use the simplest Richardson-type extrapolation of the DDA results to zero dipole size, see ([Yurkin et al. 2006](#yurkin2006)) for justification, i.e. 2×(result for _n<sub>x</sub>_=160) − (result for _n<sub>x</sub>_=80), the agreement (green vs. blue line in the figure) is almost perfect (mostly within the line width).
+The agreement with EET becomes better with refining discretization. Moreover, if we use the simplest Richardson-type extrapolation of the DDA results to zero voxel size, see ([Yurkin et al. 2006](#yurkin2006)) for justification, i.e. 2×(result for _n<sub>x</sub>_=160) − (result for _n<sub>x</sub>_=80), the agreement (green vs. blue line in the figure) is almost perfect (mostly within the line width).
 
 # Inhomogeneous anisotropic sphere
 
 A new method was developed to simulate light scattering by spheres with radially varying anisotropic dielectric permittivity ([Zouros and Kokkorakis 2015](#zouros2015)). It solves the electric-field volume-integral equation using Dini-type spherical basis functions. It was compared with ADDA for a sphere with size parameter _ka_=_π_ and the following diagonal permittivity tensor: _ε<sub>xx</sub>_(_r_) = _ε<sub>yy</sub>_(_r_) = 4/[1+(_r_/_a_)<sup>2</sup>], _ε<sub>zz</sub>_(_r_) = [4−(_r_/_a_)<sup>2</sup>].
 
-For DDA simulations the sphere was divided into _n_<sub>L</sub> 1-dipole-wide layers, each having a constant permittivity equal to its value at the layer middle. ADDA 1.3b4 was modified (recompiled) to support up to 192 different values of refractive index (up to 64 anisotropic layers). The command line is like
+For DDA simulations the sphere was divided into _n_<sub>L</sub> 1-voxel-wide layers, each having a constant permittivity equal to its value at the layer middle. ADDA 1.3b4 was modified (recompiled) to support up to 192 different values of refractive index (up to 64 anisotropic layers). The command line is like
 ```
 adda -lambda 1 -size 1 -shape read 64layers.geom -ntheta 180 -sym enf -anisotr -m <mxx1> 0 <myy1> 0 <mzz1> 0 ... <mzz64> 0
 ```
@@ -156,7 +156,7 @@ where both shape file and the list of different refractive indices was generated
 
 ![Inhomogeneous anisotropic sphere](img/inhom_anis_sphere.svg)
 
-The agreement improves with increasing the number of layers. Moreover, if we use the simplest Richardson-type extrapolation of the DDA results to zero layer (dipole) size, see ([Yurkin et al. 2006](#yurkin2006)) for justification, i.e. 2×(result for _n_<sub>L</sub>=64) − (result for _n_<sub>L</sub>=32), the agreement (green vs. blue line in the figure) is almost perfect (mostly within the line width).
+The agreement improves with increasing the number of layers. Moreover, if we use the simplest Richardson-type extrapolation of the DDA results to zero layer (voxel) size, see ([Yurkin et al. 2006](#yurkin2006)) for justification, i.e. 2×(result for _n_<sub>L</sub>=64) − (result for _n_<sub>L</sub>=32), the agreement (green vs. blue line in the figure) is almost perfect (mostly within the line width).
 
 # Aggregate of spheres
 

@@ -1,4 +1,4 @@
-The aim of this page is to give a feeling of how large light scattering simulations can be done using ADDA. Hopefully, it will also present a variety of different applications, so that each example will tell an interesting short story by itself. Complexity of the light scattering simulation with ADDA depends on the many (connected) factors: scatterer size parameter, required discretization or accuracy, number of the dipoles in a computational grid, convergence speed of the iterative solver, and need for repeated calculations (e.g. orientation averaging). Therefore, this page consists of several categories (nominations) with several examples in each of them.
+The aim of this page is to give a feeling of how large light scattering simulations can be done using ADDA. Hopefully, it will also present a variety of different applications, so that each example will tell an interesting short story by itself. Complexity of the light scattering simulation with ADDA depends on the many (connected) factors: scatterer size parameter, required discretization or accuracy, number of voxels in a computational grid, convergence speed of the iterative solver, and need for repeated calculations (e.g. orientation averaging). Therefore, this page consists of several categories (nominations) with several examples in each of them.
 
 <!-- toc -->
 
@@ -6,7 +6,7 @@ The aim of this page is to give a feeling of how large light scattering simulati
 - [Largest size parameter](#largest-size-parameter)
   * [X1. Sphere with size parameter 320 and refractive index 1.05](#x1-sphere-with-size-parameter-320-and-refractive-index-105)
   * [X2. Aggregate of 1 million spheres](#x2-aggregate-of-1-million-spheres)
-- [Largest number of dipoles](#largest-number-of-dipoles)
+- [Largest number of voxels](#largest-number-of-voxels)
   * [N1. Truncated slab](#n1-truncated-slab)
   * [N2. Red blood cell with very fine discretization](#n2-red-blood-cell-with-very-fine-discretization)
 - [Largest processor time](#largest-processor-time)
@@ -24,10 +24,10 @@ Currently there are only a very small number of examples. Users are encouraged t
 | Shape         | sphere | aggregate | slab   | red blood cell | sphere | aggregate |
 | Volume-equivalent size parameter | **320** | 176 | 16 | 36 | 130 | 82 |
 | Refractive index (average) | 1.05 | **1.5+10<sup>−4</sup>i** | 1.31+0.1i | 1.03 | 1.2 | **1.5+10<sup>−4</sup>i** |
-| Dipoles per wavelength | 10 | 10 | **257** | 93 | 12 | 10 |
+| Dipoles (voxels) per wavelength | 10 | 10 | **257** | 93 | 12 | 10 |
 | Largest 1D grid size | 1024 | 958 | **8192** | 1408 | 512 | 444 |
-| Number of dipoles in a grid, 10<sup>6</sup> | **1073** | 879 | **1073** | 1035 | 134 | 87 |
-| Number of occupied dipoles, 10<sup>6</sup> | 562 | 92 | **1073** | 619 | 70 | 9.2 |
+| Number of voxels in a grid, 10<sup>6</sup> | **1073** | 879 | **1073** | 1035 | 134 | 87 |
+| Number of occupied voxels, 10<sup>6</sup> | 562 | 92 | **1073** | 619 | 70 | 9.2 |
 | Relative residual norm (`-eps`) | 10<sup>−4</sup> | 10<sup>−3</sup> | **10<sup>−5</sup>** | **10<sup>−5</sup>** | **10<sup>−5</sup>** | 10<sup>−2</sup> |
 | Iterative solver used | Bi-CGStab | QMR | QMR | QMR | Bi-CGStab | QMR |
 | Number of iterations (average) | 334 | 9200 | 23 | 10 | **29200** | 1100 |
@@ -57,7 +57,7 @@ adda_mpi -m 1.5 0.0001 -shape read n1000000_dpl10.geom -dpl 10.0003 -ntheta 1800
 ```
 This is the maximum size we could reach, but it was only for a single aggregate in fixed orientation. Thus, it was not included in the paper in contrast to the results for [10<sup>5</sup> spheres](#t2-aggregate-of-105-spheres-averaged-over-orientations), where we could peform orientation averaging. 
 
-# Largest number of dipoles
+# Largest number of voxels
 
 ## N1. Truncated slab
 
@@ -65,7 +65,7 @@ This was a part of a scalability study of ADDA on [Sisu](https://research.csc.fi
 ```
 adda_mpi -size 100 -m 1.31 0.1 -grid 4096 32 8192 -shape box 0.0078125 2 
 ```
-The size was chosen relatively small (corresponding to very large number of dipoles per wavelength) to keep the simulations fast. However, at least 10 times larger sizes seem feasible with such hardware. In particular, such simulations can be used to study optical properties of effectively infinite inhomogeneous (particulate) slabs.
+The size was chosen relatively small (corresponding to very large number of dipoles/voxels per wavelength) to keep the simulations fast. However, at least 10 times larger sizes seem feasible with such hardware. In particular, such simulations can be used to study optical properties of effectively infinite inhomogeneous (particulate) slabs.
 
 ## N2. Red blood cell with very fine discretization
 

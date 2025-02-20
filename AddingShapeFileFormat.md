@@ -1,4 +1,4 @@
-This page describes how to add support of new format of file with discretized volumetric description of the shape, i.e. the one which directly describes a set of dipoles to be used in DDA simulations. If you want to implement a more high-level shape option, which require discretization by ADDA (even if arguments of this shape are provided by file), look at [adding a new predefined shape](AddingShape) instead.
+This page describes how to add support of new format of file with discretized volumetric description of the shape, i.e. the one which directly describes a set of voxels to be used in DDA simulations. If you want to implement a more high-level shape option, which require discretization by ADDA (even if arguments of this shape are provided by file), look at [adding a new predefined shape](AddingShape) instead.
 
 Currently all formats supported by ADDA are two-way (both for reading and writing). It is very desirable to keep it this way. So the instructions below describe adding full support for a new format. However, it should be trivial to locate parts specific to reading or writing. Moreover, currently ADDA automatically detects the file format. If that is problematic for the new format, you may either hard-link the format to file extension or [add additional command line option](AddingCommandLineOption) to give more control to the user.
 
@@ -11,13 +11,13 @@ All places in the code, where something should be added, are commented. These co
 * Implement write support of new format in function `SaveGeometry` in [make\_particle.c](../blob/master/src/make_particle.c). It should include:
   * Definition of default filename (by supplying an appropriate extension).
   * Writing header to the beginning of the file.
-  * Writing a single line for each dipole (this is done in parallel).
+  * Writing a single line for each voxel (this is done in parallel).
 * Implement automatic detection of new shape format and first scan through the file in function `InitDipFile` in [make\_particle.c](../blob/master/src/make_particle.c), including:
   * Scanning the beginning of file detecting the correct format and assigning the following common variables: `read_format`, `rf_text`, `mustbe`, and `skiplines`. The code for new format should be incorporated into existent auto-detection logic.
   * Scanning each data line and assigning the following common variables: `x`,`y`,`z` and possibly `mat`. Variable `scanned` should be set to return value of `sscanf`.
   * Consistency checks, both for every scanned data line and for the whole file.
 * Add code to scan and process a single data line during second (main) scan through the file in function `ReadDipFile` in [make\_particle.c](../blob/master/src/make_particle.c). The code is similar to the one in previous section, but can be simpler because consistency checks are no longer required.
 
-Please refer to section _Construction of a dipole set_ of the [manual](../blob/master/doc/manual.pdf) for general overview of how ADDA interacts with shape files.
+Please refer to section _Construction of a voxel set_ of the [manual](../blob/master/doc/manual.pdf) for general overview of how ADDA interacts with shape files.
 
 If you add a new format of shape file to ADDA according to the described procedure, please consider [contributing your code](InstructionCommitters) to be incorporated in future releases.
