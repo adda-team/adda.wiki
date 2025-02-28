@@ -73,6 +73,7 @@ Follow these steps to quickly set up and start working with ADDA:
         - Pre-configured build and task setups.
 
 3. Build the Project
+
     The build tasks are pre-configured in the `.vscode/tasks.json` file:
     - To build the project, run the tasks **Terminal → Run Task...** and select the appropriate task.
     - You can also use the shortcut (`Ctrl+Shift+B`) to run the default task (e.g., `make clean`).
