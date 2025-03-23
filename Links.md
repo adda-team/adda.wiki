@@ -63,6 +63,7 @@ The following are works in progress with varying degree of completeness. Use the
 * Support for complex refractive index of host (outer) medium and/or complex frequency – [fork](https://github.com/Sunmosk/adda-complex_freq), [#91](../issues/91), [#219](../issues/219).
 * Efficient simulations for many refractive indices at once – [fork](https://github.com/inzhevatkin/adda/tree/Shifted_CG), [#121](../issues/121).
 * Efficient simulations for many incident fields/orientations at once – [fork](https://github.com/inzhevatkin/adda/tree/Bicg_block), [#54](../issues/54).
+* Multi-layered substrate (currently, two-layered in image approximation) - [fork](https://github.com/palatni/adda/tree/multi-surface), [#312](../issues/312), [#235](../issues/235).
 
 # Other related (DDA) codes
 
