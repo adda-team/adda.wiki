@@ -89,6 +89,7 @@ This list is limited to the codes, which can simulate particle of finite sizes. 
 * [SGP-DDA](https://gitlab.com/MOGLI_BM/sgp-dda) – Multi-material optimization of particle composition based on the DDA and sequential global programming
 * [block-DDA](https://github.com/nmoteki/block-DDA) – C++ DDA code, including block-iterative solution for multiple incident fields
 * [CoupledElectricMagneticDipoles.jl](https://github.com/augustinmuster/CoupledElectricMagneticDipoles.jl) – Julia implementation of DDA and CEMD, based on matrix inversion
+* [CPDDA](https://gitlab.com/dmcxu1/cpdda) - Python implementation of the DDA, including GPU acceleration (with CuPy)
 
 See also
 
