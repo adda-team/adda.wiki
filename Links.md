@@ -48,7 +48,7 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
 * Producing incident-beam files for ADDA:
   * Python scripts to produce paraxial versions of Hermite-Gaussian, Laguerre-Gaussian, Bessel, and Airy beams are given in ([Hui et al. 2022](https://doi.org/10.1364/JOSAA.458093)).
 * Processing scattered fields:
-  * [Python codes] to plot scattering-matrix elements in computed over all scattering mueller_scatgrid files computed using the ADDA code 
+  * [Python codes](https://github.com/a-virkki/ADDA-grid-plot-codes) to make spherical and standard plots of scattering-matrix elements computed over the whole sphere of scattering directions. 
 * Processing internal fields:
   * `coherent_incoherent` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) calculates average and difference from average for internal fields from several ADDA runs.
   * [T-DDA](http://faculty.washington.edu/masiello/codes/t-dda/) – a code to compute the steady-state temperature distribution for a set of nanoparticles in a host medium. It starts from distributed absorption (heat) rates that can be computed by any standard DDA code, including ADDA. Those absorption rates are related to internal fields, but the specific input file format is not specified.
