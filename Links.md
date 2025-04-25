@@ -20,12 +20,13 @@ A variety of links to different application examples of ADDA and to related code
 * [Graphical user interface](https://github.com/adda-team/adda-gui) based on Java.
 * [Tutorial](https://github.com/rskschrom/dda_tutorial) for applying ADDA to complex ice crystals.
 * [addatmatrix](https://gitlab.com/k.czajkowski/addatmatrix/) – Python code to run ADDA with multiple incident fields and calculate the T-matrix. Can also automatically install ADDA as a dependency.
+* [C99 code](https://github.com/Kifye/Polarization) to calculates polarization of light scattered by dust particles in magnetic field using ADDA.
 
 # Tools that operate with ADDA input/output
 
 Here we do not list tools/workflows that are supplied in [misc/](../blob/master/misc/) folder.
 
-* Processing of shape files:
+* Processing shape files:
   * [LiteBil](http://users.abo.fi/jkniivil/litebil/) allows visualization of ADDA and DDSCAT shape files.
   * Python scripts to visualize particle shape, colored by x-position, [using Matplotlib](https://qiita.com/7of9/items/0ae5d739dd7276f3e1ca) or [using Povray](https://qiita.com/7of9/items/383dd7ffc630b31db082) (the latter is much faster).
   * `adda_geom_info` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) provides basic information about the shape (e.g., ranges along all axes and mean position).
@@ -39,15 +40,18 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
   * [DDSCAT File Conversion Tool](http://nanohub.org/resources/ddaconvert) converts `.obj` files to shape ones. Similar to [misc/pip](../blob/master/misc/pip/).
   * [DDA polyhedral targets](http://www.fisica.unam.mx/cecilia/codes.html) – a collection of codes to generate shape files of polyhedra.
   * [DDSCAT-tools](https://github.com/feranick/ddscat-tools) generate a sphere randomly covered by smaller spheres, and a slab with a sphere on top of it.
-  * [ScatPy](https://github.com/benvial/ScatPy) generates and visualizes complex shapes (among others).
+  * [ScatPy](https://github.com/hohlraum/ScatPy) and its successor [pyddscat](https://github.com/benvial/pyddscat) generate and visualize complex shapes (among others).
   * [DDSCAT-inputgen](https://github.com/JustinEMoore/ddscat-inputgen) generates roughened spheres and spheroids.
   * [CrystalCreatorGUI](https://github.com/ChristinaBoukouvala/CrystalCreatorGUI) – a GUI for generating shape files of nanoparticles, based on Wulff constructions.
   * [EMBS](https://doi.org/10.6084/m9.figshare.13606304) - Python plugin for Blender to generate shape models of black carbon particles, potentially with coating.
   * [TEM2DDSCAT](https://github.com/DanielGueckelhorn/TEM2DDSCAT) generates 3D shape files from 2D TEM images by extrapolation. 
 * Producing incident-beam files for ADDA:
   * Python scripts to produce paraxial versions of Hermite-Gaussian, Laguerre-Gaussian, Bessel, and Airy beams are given in ([Hui et al. 2022](https://doi.org/10.1364/JOSAA.458093)).
-* `coherent_incoherent` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) calculates average and difference from average for internal fields from several ADDA runs.
-* [T-DDA](http://faculty.washington.edu/masiello/codes/t-dda/) – a code to compute the steady-state temperature distribution for a set of nanoparticles in a host medium. It starts from distributed absorption (heat) rates that can be computed by any standard DDA code, including ADDA (the code itself doesn't include DDA simulations). Those absorption rates are related to internal fields, but the specific input file format is not specified.
+* Processing scattered fields:
+  * [Python codes] to plot scattering-matrix elements in computed over all scattering mueller_scatgrid files computed using the ADDA code 
+* Processing internal fields:
+  * `coherent_incoherent` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) calculates average and difference from average for internal fields from several ADDA runs.
+  * [T-DDA](http://faculty.washington.edu/masiello/codes/t-dda/) – a code to compute the steady-state temperature distribution for a set of nanoparticles in a host medium. It starts from distributed absorption (heat) rates that can be computed by any standard DDA code, including ADDA. Those absorption rates are related to internal fields, but the specific input file format is not specified.
 
 # Branches/forks of ADDA
 
