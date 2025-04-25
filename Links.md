@@ -39,7 +39,7 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
   * [DDSCAT File Conversion Tool](http://nanohub.org/resources/ddaconvert) converts `.obj` files to shape ones. Similar to [misc/pip](../blob/master/misc/pip/).
   * [DDA polyhedral targets](http://www.fisica.unam.mx/cecilia/codes.html) – a collection of codes to generate shape files of polyhedra.
   * [DDSCAT-tools](https://github.com/feranick/ddscat-tools) generate a sphere randomly covered by smaller spheres, and a slab with a sphere on top of it.
-  * [ScatPy](https://github.com/hohlraum/ScatPy) generates and visualizes complex shapes (among others).
+  * [ScatPy](https://github.com/benvial/ScatPy) generates and visualizes complex shapes (among others).
   * [DDSCAT-inputgen](https://github.com/JustinEMoore/ddscat-inputgen) generates roughened spheres and spheroids.
   * [CrystalCreatorGUI](https://github.com/ChristinaBoukouvala/CrystalCreatorGUI) – a GUI for generating shape files of nanoparticles, based on Wulff constructions.
   * [EMBS](https://doi.org/10.6084/m9.figshare.13606304) - Python plugin for Blender to generate shape models of black carbon particles, potentially with coating.
