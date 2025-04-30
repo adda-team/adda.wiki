@@ -94,6 +94,7 @@ This list is limited to the codes, which can simulate particle of finite sizes. 
 * [block-DDA](https://github.com/nmoteki/block-DDA) – C++ DDA code, including block-iterative solution for multiple incident fields
 * [CoupledElectricMagneticDipoles.jl](https://github.com/augustinmuster/CoupledElectricMagneticDipoles.jl) – Julia implementation of DDA and CEMD, based on matrix inversion
 * [CPDDA](https://gitlab.com/dmcxu1/cpdda) - Python implementation of the DDA, including GPU acceleration (with CuPy)
+* [CORAL](https://github.com/mglodge/CORAL) - C implementation of the DDA (and other methods), including FCD polarizability and orientation averaging.
 
 See also
 
