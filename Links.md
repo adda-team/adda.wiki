@@ -77,8 +77,8 @@ This list is limited to the codes, which can simulate particle of finite sizes. 
 * [DDscat.C++](http://space.univ.kiev.ua/Choliy/DDscatcpp/) – port of DDSCAT into C++.
 * [nanoDDSCAT+](https://nanohub.org/resources/ddaplus) – GUI front end for DDSCAT.
 * [OpenDDA](https://github.com/drjmcdonald/OpenDDA/) – highly-optimized DDA code, uses both MPI and OpenMP parallelization.
-* [IF-DDA](https://github.com/pchaumet/IF-DDA) – idiot-friendly DDA, a Fortran code (uses FFT and OpenMP) with GUI front end.
-* [IF-DDAM](https://github.com/pchaumet/IF-DDAM) – same as IF-DDA, but for multilayered host medium (and only 2D FFT is used).
+* [IFDDA](https://gitlab.com/ifdda/if-dda) – idiot-friendly DDA, a Fortran code (uses FFT and OpenMP) with GUI front end.
+* [IFDDAM](https://gitlab.com/ifdda/if-ddam) – same as IF-DDA, but for multilayered host medium (and only 2D FFT is used).
 * [DDA-GPU](https://github.com/steffen-kiess/dda) – GPU-accelerated (using OpenCL) DDA code. Algorithms are partly based on ADDA.
 * [DDA-SI](https://scattport.org/index.php/light-scattering-software/volume-integral/list/448-dda-si-home-page) – Matlab DDA code which includes surface interaction (by Sommerfeld integrals), but lacks FFT acceleration.
 * [pyDDA](https://github.com/kitchenknif/PyDDA) – port of DDA-SI into Python.
