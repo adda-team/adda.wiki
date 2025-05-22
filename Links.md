@@ -27,7 +27,7 @@ A variety of links to different application examples of ADDA and to related code
 Here we do not list tools/workflows that are supplied in [misc/](../blob/master/misc/) folder.
 
 * Processing shape files:
-  * [LiteBil](http://users.abo.fi/jkniivil/litebil/) allows visualization of ADDA and DDSCAT shape files.
+  * [LiteBil](http://users.abo.fi/jkniivil/litebil/) allows visualization of ADDA and DDSCAT shape files (only on Windows).
   * Python scripts to visualize particle shape, colored by x-position, [using Matplotlib](https://qiita.com/7of9/items/0ae5d739dd7276f3e1ca) or [using Povray](https://qiita.com/7of9/items/383dd7ffc630b31db082) (the latter is much faster).
   * `adda_geom_info` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) provides basic information about the shape (e.g., ranges along all axes and mean position).
   * `embed_and_join` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) joins several shapes or puts one into a rectangular box.
