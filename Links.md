@@ -36,6 +36,7 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
   * [crystal_dda](https://github.com/rskschrom/crystal_dda) – Python script generating shape files of 2D planar branched ice crystals.
   * [SnowflakeToolkit](https://github.com/milasudril/snowflake-toolkit) – C++ package for generating ice and snow particles (including aggregates, riming, and melting).
   * `MeshConvert` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) converts `.obj` files to shape ones. Similar to [misc/pip](../blob/master/misc/pip/).
+  * `SphereConvert` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) generates shape files for a set of spheres (based on text file listing sphere coordinates and radii).
 * Producing shape files for DDSCAT that can also be read by ADDA:
   * [DDSCAT File Conversion Tool](http://nanohub.org/resources/ddaconvert) converts `.obj` files to shape ones. Similar to [misc/pip](../blob/master/misc/pip/).
   * [DDA polyhedral targets](http://www.fisica.unam.mx/cecilia/codes.html) – a collection of codes to generate shape files of polyhedra.
