@@ -69,6 +69,8 @@ The following are works in progress with varying degree of completeness. Use the
 * Efficient simulations for many refractive indices at once – [fork](https://github.com/inzhevatkin/adda/tree/Shifted_CG), [#121](../issues/121).
 * Efficient simulations for many incident fields/orientations at once – [fork](https://github.com/inzhevatkin/adda/tree/Bicg_block), [#54](../issues/54).
 * Multi-layered substrate (currently, two-layered in image approximation) - [fork](https://github.com/palatni/adda/tree/multi-surface), [#312](../issues/312), [#235](../issues/235).
+* Bessel beams through angular-spectrum decomposition (compatible with the surface mode), [fork](https://github.com/stefaniagl/adda/tree/besselASD), [#339](../issues/339).
+* Gaussian beams through angular-spectrum decomposition (compatible with the surface mode), [fork](https://github.com/stefaniagl/adda/tree/gaussianASD), [#339](../issues/339).
 
 # Other related (DDA) codes
 
