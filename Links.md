@@ -88,7 +88,7 @@ This list is limited to the codes, which can simulate particle of finite sizes. 
 * [MPDDA](https://github.com/MasoudShabani/MPDDA-1.0) – basic DDA implementation on Matlab, which uses FFT and GPU.
 * [_e_-DDA](http://faculty.washington.edu/masiello/codes/e-dda/) – DDA with electron excitation, simulates electron-energy loss spectroscopy (EELS) and cathodoluminescence (CL). Built upon DDSCAT 7.1. There is also an [outdated fork](https://github.com/gravitationalwave01/eDDA), built upon DDSCAT 7.3.
 * [DDEELS](https://perso.unamur.be/~lhenrard/ddeels/ddeels.php) – similar to the above (simulates EELS and CL), but independent of other codes. Lacks FFT acceleration, but can account for substrate through image approximation.
-* [VoxScatter](https://github.com/samuelpgroth/VoxScatter) – Matlab volume-integral-equation code. Can operate as standard DDA or as Method of Moments with evaluation of the double integrals of the Green's tensors. Employs circulant preconditioning.
+* [VoxScatter](https://github.com/samuelpgroth/VoxScatter) – Matlab volume-integral-equation code. Can operate as standard DDA or as Method of Moments with evaluation of the double integrals of the Green's tensors. Employs 2D circulant preconditioning.
 * [MARIE](https://github.com/thanospol/MARIE) – Matlab volume-integral-equation code, specialized for magnetic resonance imaging. Contains GUI.
 * [pyGDM](https://pypi.org/project/pyGDM2) – Python/Fortran implementation of Green's dyadic method (equivalent to the DDA), uses matrix inversion instead of FFT and iterative solvers.
 * [PyDScat-GPU](https://github.com/croningp/NanoDiscovery/tree/main/Theory/PyDScat-GPU), [RD-DDA](https://github.com/croningp/RD-DDA) – Python implementation of the DDA, based on matrix inversion, and its extension to accelerate multiple simulations (for shapes different by only a single dipole) using rank-one decomposition.
@@ -98,6 +98,7 @@ This list is limited to the codes, which can simulate particle of finite sizes. 
 * [CoupledElectricMagneticDipoles.jl](https://github.com/augustinmuster/CoupledElectricMagneticDipoles.jl) – Julia implementation of DDA and CEMD, based on matrix inversion
 * [CPDDA](https://gitlab.com/dmcxu1/cpdda) - Python implementation of the DDA, including GPU acceleration (with CuPy)
 * [CORAL](https://github.com/mglodge/CORAL) - C implementation of the DDA (and other methods), including FCD polarizability and orientation averaging.
+* [preconDDA](https://github.com/Toastlovesjam/preconDDA) - Python implementation of the DDA, running on GPU (with CuPy and PyTorch) and including 3D circulant preconditioning.
 
 See also
 
