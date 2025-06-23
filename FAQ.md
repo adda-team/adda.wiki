@@ -3,7 +3,7 @@ This list is far from being complete, therefore please send your questions to [a
 <!-- toc -->
 
 - [General](#general)
-  * [What is the official name of the code?](#what-is-the-official-name-of-the-code)
+  * [What is the official name of the code? What does A stands for?](#what-is-the-official-name-of-the-code-What-does-a-stands-for)
   * [I am new to ADDA and want to simulate ... What should I start with?](#i-am-new-to-adda-and-want-to-simulate--what-should-i-start-with)
   * [How to actually run ADDA?](#how-to-actually-run-adda)
   * [Do you have GUI/wrapper for ADDA? Can ADDA plot its results?](#do-you-have-guiwrapper-for-adda-can-adda-plot-its-results)
@@ -26,9 +26,9 @@ This list is far from being complete, therefore please send your questions to [a
 
 # General
 
-## What is the official name of the code?
+## What is the official name of the code? What does A stands for?
 
-It is ADDA, traditionally pronounced /ˈɑddɑ/.
+It is ADDA, traditionally pronounced /ˈɑddɑ/. Historically, it was "Amsterdam DDA", while "Advanced DDA" has been proposed by the community. The latter is flattering, but we still recommend just ADDA in any usage (e.g., "the ADDA code" or "the open-source code ADDA").
 
 ## I am new to ADDA and want to simulate ... What should I start with?
 
