@@ -69,6 +69,19 @@ Alternatively, you can use:
 * [MSYS2](https://www.msys2.org). It has a built-in package manager, simplifying the procedure, but has some limitations (see [our experience with it](UsingMSYS2)). 
 * [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl) (WSL). Then you will have Ubuntu inside Windows – just follow the instructions [above](#unix). Importantly, if you obtain the source by `git clone`, this should be done inside the WSL. And the compiled binaries can be executed only inside the WSL. OpenCL support inside the WSL is also limited – try it at your own risk.
 
+## Alternative: Using Spack or Nix
+
+In addition to manual compilation, ADDA can also be installed using **package managers** like [Spack](https://spack.io/) or [Nix](https://nixos.org), which handle dependencies and reproducible builds.
+
+* **Spack** is a popular tool in the scientific computing community. A guide for ADDA with Spack is available [here](https://github.com/adda-team/adda/wiki/UsingSpack).
+* **Nix** enables fully reproducible builds and can also generate portable binaries (e.g., [AppImages](https://appimage.org/)). A working Nix flake has been shared and discussed in [this issue](https://github.com/adda-team/adda/issues/340).
+
+These approaches are useful if:
+
+* You want to avoid dealing with dependencies manually,
+* You are working in an HPC environment,
+* You need portable, reproducible setups across machines.
+
 # Basic explanation and dependencies
 
 ADDA can be compiled on any system with [GNU make](http://www.gnu.org/software/make/) (version 3.81 or higher) and C, Fortran, and C++ compilers installed. Core parts of ADDA are written in C, while Fortran and C++ are used for relatively small parts that are not always required (see below). `make` command should be run in the `src/` directory of the ADDA repository (package) – possible targets are [listed below](#compilation-targets). This page covers only the compilation itself; using IDEs (either for changing or exploring/debugging the source code) is mentioned in [wiki section for contributors](InstructionCommitters).
