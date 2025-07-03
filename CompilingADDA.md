@@ -4,6 +4,7 @@
   * [Unix](#unix)
   * [macOS](#macos)
   * [Windows](#windows)
+  * [ADDA as a package](#adda-as-a-package)
 - [Basic explanation and dependencies](#basic-explanation-and-dependencies)
 - [Compilation targets](#compilation-targets)
 - [Compilation options](#compilation-options)
@@ -69,9 +70,9 @@ Alternatively, you can use:
 * [MSYS2](https://www.msys2.org). It has a built-in package manager, simplifying the procedure, but has some limitations (see [our experience with it](UsingMSYS2)). 
 * [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl) (WSL). Then you will have Ubuntu inside Windows – just follow the instructions [above](#unix). Importantly, if you obtain the source by `git clone`, this should be done inside the WSL. And the compiled binaries can be executed only inside the WSL. OpenCL support inside the WSL is also limited – try it at your own risk.
 
-## Alternative: Using Spack or Nix
+## ADDA as a package
 
-In addition to manual compilation, ADDA can also be installed using **package managers** like [Spack](https://spack.io/) or [Nix](https://nixos.org), which handle dependencies and reproducible builds.
+In addition to manual compilation, ADDA can also be installed using **package managers** like [Spack](https://spack.io/) or [Nix](https://nixos.org), which handle dependencies and reproducible builds. These should be considered as proof-of-principle, but they are already operational and we plan to develop them further.
 
 * **Spack** is a popular tool in the scientific computing community. A guide for ADDA with Spack is available [here](https://github.com/adda-team/adda/wiki/UsingSpack).
 * **Nix** enables fully reproducible builds and can also generate portable binaries (e.g., [AppImages](https://appimage.org/)). A working Nix flake has been shared and discussed in [this issue](https://github.com/adda-team/adda/issues/340).
