@@ -24,7 +24,7 @@ Each recipe consists of three parts. First two lines compile sequential ADDA, wh
 ## Unix
 The following is based on `apt`, the default package manager for Ubuntu. You can, naturally, use `apt-get` instead, while many other package manager on any Unix system will require only minor modifications of the package names.
 ```
-sudo apt install gcc gfortran libfftw3-dev
+sudo apt install make gcc gfortran libfftw3-dev
 make seq
 sudo apt install libopenmpi-dev
 make mpi
@@ -68,7 +68,7 @@ If you still want to compile ADDA yourself, we provide both [quick and detailed 
 
 Alternatively, you can use:
 * [MSYS2](https://www.msys2.org). It has a built-in package manager, simplifying the procedure, but has some limitations (see [our experience with it](UsingMSYS2)). 
-* [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl) (WSL). Then you will have Ubuntu inside Windows – just follow the instructions [above](#unix). Importantly, if you obtain the source by `git clone`, this should be done inside the WSL. And the compiled binaries can be executed only inside the WSL. OpenCL support inside the WSL is also limited – try it at your own risk.
+* [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl) (WSL). Then you will have Ubuntu inside Windows – just follow the instructions [above](#unix). Importantly, if you obtain the source by `git clone`, this should be done inside the WSL. And the compiled binaries can be executed only inside the WSL. OpenCL support inside the WSL is also limited – try it at your own risk. The same applies to any other virtual machine, e.g., created with VirtualBox.
 
 ## ADDA as a package
 
