@@ -2,7 +2,10 @@
 
 - [Introduction](#introduction)
 - [GitHub flow](#github-flow)
-- [Contributing additional tools, scripts, etc.](#contributing-additional-tools-scripts-etc)
+- [Beyond main ADDA source](#beyond-main-adda-source)
+  * [Miscellaneous tools](#miscellaneous-tools)
+  * [Examples](#examples)
+  * [Others](#others)
 
 <!-- tocstop -->
 
@@ -55,7 +58,9 @@ The following describes a workflow based on a separate branch and several commit
   * [Delete the branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository#deleting-a-branch). For a new change, create a new branch and repeat the above.
   * Your contribution will become visible at [list of contributors](https://github.com/adda-team/adda/graphs/contributors). 
 
-# Contributing additional tools, scripts, etc.
+# Beyond main ADDA source
+
+## Miscellaneous tools
 
 If you intensively use ADDA in your research, you probably have devised some tricks to make this process faster, more convenient, and less error-prone. Or you may have been so desperate to wait for implementation of a particular new ADDA feature that you devised a dirty but effective workaround. Either way, if you have something that anyhow enhances ADDA functionality, please consider sharing it with other users.
 
@@ -68,4 +73,10 @@ Of course, the amount of potential users of your tool depends on its portability
 
 While you can host the tool anywhere and give a link through the [discussion group](http://groups.google.com/group/adda-discuss) or [issue tracker](../issues), the recommended approach is to follow the above procedure with the only difference that the changes are limited to [misc/](../blob/master/misc/) directory instead of [src/](../blob/master/src/) one. We only ask that you include a short description of the tool, e.g. in a text file. Please also specify examples of usage and a particular version of ADDA, with which the tool was used (tested). If you have a relevant publication, in which your tool is described or used, include it in the description and ask others to cite your paper when they use your tool.
 
-The same applies to ADDA examples, where additions are always welcome. See the corresponding [README.md](https://github.com/adda-team/adda/tree/master/examples#readme) and those in child directories for details. Other directories (e.g., [tests/](../blob/master/tests/)) are also open to contributions - it is open source after all!
+## Examples
+
+The same applies to ADDA examples, where additions are always welcome. See the corresponding [README.md](https://github.com/adda-team/adda/tree/master/examples#readme) and those in child directories for details. 
+
+## Others
+
+Other directories (e.g., [tests/](../blob/master/tests/)) are also open to contributions - it is open source after all!
