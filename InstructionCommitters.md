@@ -77,7 +77,7 @@ After your contribution is ready on your branch, submit a pull request and selec
 
 ## Examples
 
-The same applies to ADDA examples, where additions are always welcome. See the corresponding [README.md](https://github.com/adda-team/adda/tree/master/examples#readme) and those in child directories for details. We also provide a dedicate pull-request template for examples.
+The same applies to ADDA examples, where additions are always welcome. See the corresponding [README.md](https://github.com/adda-team/adda/tree/master/examples#readme) and those in child directories for details. We also provide a dedicated pull-request template for examples.
 
 ## Others
 
