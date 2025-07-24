@@ -73,9 +73,11 @@ Of course, the amount of potential users of your tool depends on its portability
 
 While you can host the tool anywhere and give a link through the [discussion group](http://groups.google.com/group/adda-discuss) or [issue tracker](../issues), the recommended approach is to follow the above procedure with the only difference that the changes are limited to [misc/](../blob/master/misc/) directory instead of [src/](../blob/master/src/) one. We only ask that you include a short description of the tool, e.g. in a text file. Please also specify examples of usage and a particular version of ADDA, with which the tool was used (tested). If you have a relevant publication, in which your tool is described or used, include it in the description and ask others to cite your paper when they use your tool.
 
+After your contribution is ready on your branch, submit a pull request and select appropriate template (given as a link at the top of the input field of the default pull request).
+
 ## Examples
 
-The same applies to ADDA examples, where additions are always welcome. See the corresponding [README.md](https://github.com/adda-team/adda/tree/master/examples#readme) and those in child directories for details. 
+The same applies to ADDA examples, where additions are always welcome. See the corresponding [README.md](https://github.com/adda-team/adda/tree/master/examples#readme) and those in child directories for details. We also provide a dedicate pull-request template for examples.
 
 ## Others
 
