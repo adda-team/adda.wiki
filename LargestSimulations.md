@@ -4,7 +4,7 @@ The aim of this page is to give a feeling of how large light scattering simulati
 
 - [Overview](#overview)
 - [Largest size parameter](#largest-size-parameter)
-  * [X1/N1. Cube with _kD_=2000 and refractive index 1.02](#x1-n1-cube-with-kd-2000-and-refractive-index-105)
+  * [X1/N1. Cube with _kD_=2000 and refractive index 1.02](#x1n1-cube-with-kd2000-and-refractive-index-102)
   * [X2. Sphere with size parameter 320 and refractive index 1.05](#x2-sphere-with-size-parameter-320-and-refractive-index-105)
   * [X3. Aggregate of 1 million spheres](#x3-aggregate-of-1-million-spheres)
 - [Largest number of voxels](#largest-number-of-voxels)
@@ -48,12 +48,12 @@ _The values in bold are the largest (the hardest to reach) ones for a particular
 
 ## X1/N1. Cube with _kD_=2000 and refractive index 1.02
 
-Currently, this case wins by a large margin in both size and number of voxels, but is only a test simulation on a modern cluster. The major limitations is the refractive index, which had to be low (1.02) to ensure reasonable convergence of the iterative solver. The option `-init_field wkb` helped to extend the limit to some extent, but significantly larger values of refractive index still remain unreachable. Specifically, ADDA was executed with a command line:
+Currently, this case wins by a large margin in both size and number of voxels, but is only a test simulation on a modern cluster. The major limitation is the refractive index, which had to be low (1.02) to ensure reasonable convergence of the iterative solver. The option `-init_field wkb` helped to extend the limit to some extent, but significantly larger values of refractive index still remain unreachable. Specifically, ADDA was executed with a command line:
 ```
 adda_mpi -shape box -size 2000 -m 1.02 0 -grid 3168 -ntheta 9000 -eps 4 -init_field wkb -maxiter 300 -pol fcd -int fcd -iter bicg
 ```
 
-To reach the record size we used the maximum available memory for a single job, occupying 44 192-core nodes, but could effectively employ only 3168 of the available cores (based on grid size). For the same reason, we used the least-memory-consuming iterative solver (Bi-CG), which is known to be not optimal with respect to wall time. Moreover, we limited number of iterations to 300 and only reached the relative residual norm of 4×10<sup>−2</sup>, which is hardly sufficient. Reaching the standard norm of 10<sup>−4</sup> is possible, but will require at least 3 times larger processor time. These results were presented at [ELS XXI](https://portale2.unime.it/els2025/) conference, see slide 11 of [the presentation](https://www.researchgate.net/publication/393146069_Slides_ELS21-2025_ADDA).
+To reach the record size we used the maximum available memory for a single job, occupying 44 192-core nodes, but could effectively employ only 3168 of the available cores (based on grid size). For the same reason, we used the least-memory-consuming iterative solver (Bi-CG), which is known to be not optimal with respect to wall time. Moreover, we limited the number of iterations to 300 and only reached the relative residual norm of 4×10<sup>−2</sup>, which is hardly sufficient. Reaching the standard norm of 10<sup>−4</sup> is possible, but will require at least 3 times larger processor time. These results were presented at [ELS XXI](https://portale2.unime.it/els2025/) conference, see slide 11 of [the presentation](https://www.researchgate.net/publication/393146069_Slides_ELS21-2025_ADDA).
 
 ## X2. Sphere with size parameter 320 and refractive index 1.05
 
