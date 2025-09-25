@@ -3,13 +3,13 @@ Below we list journal papers that use results of simulations using ADDA, either 
 <!-- toc -->
 
 - [2018 (61)](#2018-61)
-- [2017 (53)](#2017-53)
+- [2017 (54)](#2017-54)
 - [2016 (70)](#2016-70)
 - [2015 (55)](#2015-55)
 - [2014 (30)](#2014-30)
 - [2013 (37)](#2013-37)
 - [2012 (17)](#2012-17)
-- [2011 (22)](#2011-22)
+- [2011 (23)](#2011-23)
 - [2010 (11)](#2010-11)
 - [2009 (11)](#2009-11)
 - [2008 (8)](#2008-8)
@@ -87,7 +87,7 @@ Based on these publications ADDA (or its results) has been used in 34 countries,
 1. Zhao W., Peng Y., Wang B., Yi B., Lin Y., and Li J. Comparison of three ice cloud optical schemes in climate simulations with community atmospheric model version 5, [_Atmos. Res._ **204**, 37–53](http://doi.org/10.1016/j.atmosres.2018.01.004) (2018).
 1. Zhou Y., Sun X., Mielonen T., Li H., Zhang R., Li Y., and Zhang C. Cirrus cloud optical thickness and effective diameter retrieved by MODIS: Impacts of single habit assumption, 3-D radiative effects, and cloud inhomogeneity, [_J. Geophys. Res. Atmos._ **123**, 1195–1210](http://doi.org/10.1002/2017JD027232) (2018).
 
-# 2017 (53)
+# 2017 (54)
 
 1. Amanatidis S., Yoder B.L., and Signorell R. Low-energy photoelectron transmission through aerosol overlayers, [_J. Chem. Phys._ **146**, 224204](http://doi.org/10.1063/1.4983995) (2017).
 1. Asenchik O.D. Using the method of discrete dipoles to approximate solutions of the problems of light scattering and absorption by particles, [_Opt. Spectrosc._ **122**, 294–302](http://doi.org/10.1134/S0030400X17020035) (2017).
@@ -111,6 +111,7 @@ Based on these publications ADDA (or its results) has been used in 34 countries,
 1. Goerke M., Ulanowski Z., Ritter G., Hesse E., Neely R.R., Taylor L., Stillwell R.A., and Kaye P.H. Characterizing ice particles using two-dimensional reflections of a lidar beam, [_Appl. Opt._ **56**, G188–G196](http://doi.org/10.1364/AO.56.00G188) (2017).
 1. Gong J. and Wu D.L. Microphysical properties of frozen particles inferred from Global Precipitation Measurement (GPM) Microwave Imager (GMI) polarimetric measurements, [_Atmos. Chem. Phys._ **17**, 2741–2757](http://doi.org/10.5194/acp-17-2741-2017) (2017).
 1. Haapanala P., Räisänen P., McFarquhar G.M., Tiira J., Macke A., Kahnert M., DeVore J., and Nousiainen T. Disk and circumsolar radiances in the presence of ice clouds, [_Atmos. Chem. Phys._ **17**, 6865–6882](http://doi.org/10.5194/acp-17-6865-2017) (2017).
+1. Haarig M., Ansmann A., Gasteiger J., Kandler K., Althausen D., Baars H., Radenz M., and Farrell D.A. Dry versus wet marine particle optical properties: RH dependence of depolarization ratio, backscatter, and extinction from multiwavelength lidar measurements during SALTRACE, [_Atmos. Chem. Phys._ **17**, 14199–14217](http://doi.org/10.5194/acp-17-14199-2017) (2017).
 1. Haspel C. and Adler G. The concept of apparent polarizability for calculating the extinction of electromagnetic radiation by porous aerosol particles, [_J. Geophys. Res. Atmos._ **122**, 3944–3952](http://doi.org/10.1002/2016JD026249) (2017).
 1. Haspel C. and Tzabari M. Sensitivity tests on the convergence tendency of the scattering order formulation of the discrete dipole approximation, [_Appl. Opt._ **56**, 3547–3555](http://doi.org/10.1364/AO.56.003547) (2017).
 1. Hogan R.J., Honeyager R., Tyynelä J., and Kneifel S. Calculating the millimetre-wave scattering phase function of snowflakes using the self-similar Rayleigh–Gans Approximation, [_Quart. J. Royal Meteor. Soc._ **143**, 834–844](http://doi.org/10.1002/qj.2968) (2017).
@@ -368,7 +369,7 @@ Based on these publications ADDA (or its results) has been used in 34 countries,
 1. Zijlstra P., Paulo P.M.R., and Orrit M. Optical detection of single non-absorbing molecules using the surface plasmon resonance of a gold nanorod, [_Nat. Nanotech._ **7**, 379–382](http://doi.org/10.1038/nnano.2012.51) (2012).
 1. Zimmermann M., Tausendfreund A., Patzelt S., Goch G., Kieß S., Shaikh M.Z., Gregoire M., and Simon S. In-process measuring procedure for sub-100 nm structures, [_J. Laser Appl._ **24**, 042010](http://doi.org/10.2351/1.4719936) (2012).
 
-# 2011 (22)
+# 2011 (23)
 
 1. Bi L., Yang P., Kattawar G.W., Hu Y., and Baum B.A. Diffraction and external reflection by dielectric faceted particles, [_J. Quant. Spectrosc. Radiat. Transfer_ **112**, 163–173](http://doi.org/10.1016/j.jqsrt.2010.02.007) (2011).
 1. Bi L., Yang P., Kattawar G.W., Hu Y., and Baum B.A. Scattering and absorption of light by ice particles: Solution by a new physical-geometric optics hybrid method, [_J. Quant. Spectrosc. Radiat. Transfer_ **112**, 1492–1508](http://doi.org/10.1016/j.jqsrt.2011.02.015) (2011).
@@ -387,6 +388,7 @@ Based on these publications ADDA (or its results) has been used in 34 countries,
 1. Muinonen K., Tyynelä J., Zubko E., Lindqvist H., Penttilä A., and Videen G. Polarization of light backscattered by small particles, [_J. Quant. Spectrosc. Radiat. Transfer_ **112**, 2193–2212](http://doi.org/10.1016/j.jqsrt.2011.06.009) (2011).
 1. Shaikh M.Z., Kieß S., Grégoire M., Simon S., Tausendfreund A., Zimmermann M., and Goch G. In-process characterization tool for optically produced sub-100-nm structures, [_J. Vacuum Sci. Tech. B_ **29**, 051807](http://doi.org/10.1116/1.3635404) (2011).
 1. Shaviv E., Schubert O., Alves-Santos M., Goldoni G., Di Felice R., Vallée F., Del Fatti N., Banin U., and Sönnichsen C. Absorption properties of metal–semiconductor hybrid nanoparticles, [_ACS Nano_ **5**, 4712–4719](http://doi.org/10.1021/nn200645h) (2011).
+1. Teixeira R., Paulo P.M.R., Viana A.S., and Costa S.M.B. Plasmon-enhanced emission of a phthalocyanine in polyelectrolyte films induced by gold nanoparticles, [_J. Phys. Chem. C_ **115**, 24674–24680](http://doi.org/10.1021/jp209605v) (2011).
 1. Tyynelä J., Leinonen J., Moisseev D., and Nousiainen T. Radar backscattering from snowflakes: comparison of fractal, aggregate, and soft spheroid models, [_J. Atmos. Oceanic Technol._ **28**, 1365–1372](http://doi.org/10.1175/JTECH-D-11-00004.1) (2011).
 1. Xie Y., Yang P., Kattawar G.W., Baum B.A., and Hu Y. Simulation of the optical properties of plate aggregates for application to the remote sensing of cirrus clouds, [_Appl. Opt._ **50**, 1065–1081](http://doi.org/10.1364/AO.50.001065) (2011).
 1. Yang P., Wendisch M., Bi L., Kattawar G., Mishchenko M., and Hu Y. Dependence of extinction cross-section on incident polarization state and particle orientation, [_J. Quant. Spectrosc. Radiat. Transfer_ **112**, 2035–2039](http://doi.org/10.1016/j.jqsrt.2011.04.012) (2011).
