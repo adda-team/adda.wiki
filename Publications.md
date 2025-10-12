@@ -4,7 +4,7 @@ Below we list journal papers that use results of simulations using ADDA, either 
 
 - [2018 (61)](#2018-61)
 - [2017 (54)](#2017-54)
-- [2016 (70)](#2016-70)
+- [2016 (71)](#2016-71)
 - [2015 (55)](#2015-55)
 - [2014 (30)](#2014-30)
 - [2013 (37)](#2013-37)
@@ -145,7 +145,7 @@ Based on these publications ADDA (or its results) has been used in 34 countries,
 1. Zhou Y., Sun X., Zhang R., Zhang C., Li H., Zhou J., and Li S. Influences of cloud heterogeneity on cirrus optical properties retrieved from the visible and near-infrared channels of MODIS/SEVIRI for flat and optically thick cirrus clouds, [_J. Quant. Spectrosc. Radiat. Transfer_ **187**, 232–246](http://doi.org/10.1016/j.jqsrt.2016.09.020) (2017).
 
 
-# 2016 (70)
+# 2016 (71)
 
 1. Alpeggiani F., D’Agostino S., Sanvitto D., and Gerace D. Visible quantum plasmonics from metallic nanodimers, [_Sci. Rep._ **6**, 34772](http://doi.org/10.1038/srep34772) (2016).
 1. Arif K.M. Discrete dipole approximation simulation of bead enhanced diffraction grating biosensor, [_J. Quant. Spectrosc. Radiat. Transfer_ **179**, 105–111](http://doi.org/10.1016/j.jqsrt.2016.03.022) (2016).
@@ -196,6 +196,7 @@ Based on these publications ADDA (or its results) has been used in 34 countries,
 1. Rowe P.M., Cox C.J., and Walden V.P. Toward autonomous surface-based infrared remote sensing of polar clouds: cloud-height retrievals, [_Atmos. Meas. Tech._ **9**, 3641–3659](http://doi.org/10.5194/amt-9-3641-2016) (2016).
 1. Sayer A.M., Hsu N.C., Bettenhausen C., Lee J., Redemann J., Schmid B., and Shinozuka Y. Extending “Deep Blue” aerosol retrieval coverage to cases of absorbing aerosols above clouds: Sensitivity analysis and first case studies, [_J. Geophys. Res. Atmos._ **121**, 4830–4854](http://doi.org/10.1002/2015JD024729) (2016).
 1. Schnaiter M., Järvinen E., Vochezer P., Abdelmonem A., Wagner R., Jourdan O., Mioche G., Shcherbakov V.N., Schmitt C.G., et al. Cloud chamber experiments on the origin of ice crystal complexity in cirrus clouds, [_Atmos. Chem. Phys._ **16**, 5091–5110](http://doi.org/10.5194/acp-16-5091-2016) (2016).
+1. Signorell R., Goldmann M., Yoder B.L., Bodi A., Chasovskikh E., Lang L., and Luckhaus D. Nanofocusing, shadowing, and electron mean free path in the photoemission from aerosol droplets, [_Chem. Phys. Lett._ **658**, 1–6](http://doi.org/10.1016/j.cplett.2016.05.046) (2016).
 1. Sun B., Kattawar G.W., Yang P., Twardowski M.S., and Sullivan J.M. Simulation of the scattering properties of a chain-forming triangular prism oceanic diatom, [_J. Quant. Spectrosc. Radiat. Transfer_ **178**, 390–399](http://doi.org/10.1016/j.jqsrt.2016.02.035) (2016).
 1. Thompson D.R., McCubbin I., Gao B.C., Green R.O., Matthews A.A., Mei F., Meyer K.G., Platnick S., Schmid B., et al. Measuring cloud thermodynamic phase with shortwave infrared imaging spectroscopy, [_J. Geophys. Res. Atmos._ **121**, 9174–9190](http://doi.org/10.1002/2016JD024999) (2016).
 1. Vartia O.S., Ylä-Oijala P., Markkanen J., Puupponen S., Seppälä A., Sihvola A., and Ala-Nissila T. On the applicability of discrete dipole approximation for plasmonic particles, [_J. Quant. Spectrosc. Radiat. Transfer_ **169**, 23–35](http://doi.org/10.1016/j.jqsrt.2015.10.003) (2016).
