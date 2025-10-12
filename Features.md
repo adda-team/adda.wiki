@@ -15,9 +15,9 @@ ADDA is an open-source parallel implementation of the discrete dipole approximat
 
 # Parallel implementation
 
-Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in parallel on a cluster or supercomputer, using [MPI](http://www.mpi-forum.org/). Computational grid of 1024×1024×1024 voxels (1 Gvox) and even larger can be used.
+Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in parallel on a cluster or supercomputer, using [MPI](http://www.mpi-forum.org/). Computational grid of 3168×3168×3168 voxels (32 Gvox) and even larger can be used.
 
-* Very large particle sizes can be handled. For instance, light scattering by a sphere with size parameter 320 (diameter equal to 100 wavelengths) can be accurately simulated (see [Largest Simulations](LargestSimulations)).
+* Very large particle sizes can be handled. For instance, light scattering by a cube with size parameter 1240 (edge equal to 318 wavelengths) can be accurately simulated (see [Largest Simulations](LargestSimulations)).
 * Very fine discretization can be used when high accuracy or extra reliability is required.
 * Simple sequential execution is also possible, as well as running on a multi-core processor.
 * Another option is to use [OpenCL version of ADDA](OpenCL) to effectively employ modern GPUs.
@@ -35,7 +35,7 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 # Full control over scattering geometry/environment
 
 * Outer medium can be either vacuum or non-absorbing homogeneous one.
-* The particle can also be placed near a plane substrate.
+* The particle can also be placed near a plane substrate (including absorbing or metallic).
 * Orientation of the particle and/or direction of the incident beam can be varied.
 * Orientation averaging is possible (performed by an efficient algorithm based on Romberg integration).
 * Incident beam can be a plane wave, a (tightly-focused) Gaussian beam, field of a point dipole, or arbitrary one read from file.
@@ -74,7 +74,7 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 
 # Reliable
 
-* Tested and trusted by the community. By end of 2016 it was used in [more than 200 journal papers from 29 countries](Publications). By 2023 there are more than 400 papers.
+* Tested and trusted by the community. By end of 2018 it was used in [about 400 journal papers from 34 countries](Publications). By 2025 there are more than 800 papers.
 * Tested by [comparison with other methods and codes](ComparisonOtherCodes).
 * New releases are tested against the previous ones by automatic testing suites.
 * Open development process, including [issue tracker](../issues) and availability of the [current source](../), allows pre-release testing.
@@ -82,6 +82,6 @@ Distinctive feature of ADDA is the ability to run a _single_ DDA simulation in p
 # Actively developed
 
 * Although ADDA is already a mature package, there are large [plans for further development](../issues).
-* [Development process](../commits) is ongoing albeit irregular. The goal is to make at least one release per year.
-* Number of [contributors](../graphs/contributors) is slowly increasing due to the open nature of GitHub platform. Some have contributed only to [development branches](../branches) or [forks](../network), that have not yet been incorporated into the master branch.
+* [Development process](../commits) is ongoing albeit irregular.
+* More than 10 [contributors to the master branch](../graphs/contributors). Some others have contributed to [development branches](../branches) or [forks](../network), that have not yet been incorporated into the master branch.
 * New contributors are [welcome](InstructionCommitters)! In particular, there are extensive instructions, how to make simple changes to the code (e.g. [adding new predefined shape](AddingShape)).
