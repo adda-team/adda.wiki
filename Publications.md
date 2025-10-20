@@ -27,9 +27,10 @@ Based on these publications ADDA (or its results) has been used in 34 countries,
 
 # 2020 (57)
 
+
 1. Adebiyi A.A., Kok J.F., Wang Y., Ito A., Ridley D.A., Nabat P., and Zhao C. Dust Constraints from joint Observational-Modelling-experiMental analysis (DustCOMM): Comparison with measurements and model simulations, [_Atmos. Chem. Phys._ **20**, 829–863](http://doi.org/10.5194/acp-20-829-2020) (2020).
 1. Alexander R., Leahy B., and Manoharan V.N. Precise measurements in digital holographic microscopy by modeling the optical train, [_J. Appl. Phys._ **128**, 060902](http://doi.org/10.1063/5.0015976) (2020).
-1. Altman L.E. and Grier D.G. Interpreting holographic molecular binding assays with effective medium theory, [_Biomed. Opt. Express, BOE_ **11**, 5225–5236](http://doi.org/10.1364/BOE.401103) (2020).
+1. Altman L.E. and Grier D.G. Interpreting holographic molecular binding assays with effective medium theory, [_Biomed. Opt. Express_ **11**, 5225–5236](http://doi.org/10.1364/BOE.401103) (2020).
 1. Ban L., Gartmann T.E., Yoder B.L., and Signorell R. Low-energy electron escape from liquid interfaces: Charge and quantum effects, [_Phys. Rev. Lett._ **124**, 013402](http://doi.org/10.1103/PhysRevLett.124.013402) (2020).
 1. Bantges R.J., Brindley H.E., Murray J.E., Last A.E., Russell J.E., Fox C., Fox S., Harlow C., O’Shea S.J., et al. A test of the ability of current bulk optical models to represent the radiative properties of cirrus cloud across the mid- and far-infrared, [_Atmos. Chem. Phys._ **20**, 12889–12903](http://doi.org/10.5194/acp-20-12889-2020) (2020).
 1. Barlakas V. and Eriksson P. Three dimensional radiative effects in passive millimeter/sub-millimeter all-sky observations, [_Remote Sens._ **12**, 531](http://doi.org/10.3390/rs12030531) (2020).
