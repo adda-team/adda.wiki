@@ -22,6 +22,7 @@ A variety of links to different application examples of ADDA and to related code
 * [addatmatrix](https://gitlab.com/k.czajkowski/addatmatrix/) – Python code to run ADDA with multiple incident fields and calculate the T-matrix. Can also automatically install ADDA as a dependency.
 * [C99 code](https://github.com/Kifye/Polarization) to calculates polarization of light scattered by dust particles in magnetic field using ADDA.
 * [Python code](https://github.com/Danil169/Applying-ADDA-to-NFRHT) to calculate near-field radiative heat transfer between two particles using ADDA (proof of principle).
+* [pyADDA-spectrum](https://github.com/JKoenig-spec/pyADDA-spectrum) - Python wrapper to calculate the spectra of granulated particles.
 
 # Tools that operate with ADDA input/output
 
