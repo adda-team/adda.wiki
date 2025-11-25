@@ -45,7 +45,7 @@ Development of ADDA is mostly performed in the framework of scientific projects.
 - [General DDA theory](#general-dda-theory)
   * [Review of the DDA theory](#review-of-the-dda-theory)
   * [Underlying volume-integral equation](#underlying-volume-integral-equation)
-  * [Convergence of the DDA](#convergence-of-the-dda)
+  * [Convergence of DDA](#convergence-of-dda)
   * [Extrapolation technique](#extrapolation-technique)
   * [Symmetry tests for the DDA results](#symmetry-tests-for-the-dda-results)
   * [Review of a point dipole](#review-of-a-point-dipole)
@@ -219,7 +219,7 @@ Yurkin M.A. and Hoekstra A.G. The discrete dipole approximation: an overview and
 
 Yurkin M.A. and Mishchenko M.I. Volume integral equation for electromagnetic scattering: Rigorous derivation and analysis for a set of multilayered particles with piecewise-smooth boundaries in a passive host medium, [_Phys. Rev. A_ **97**, 043824](http://doi.org/10.1103/physreva.97.043824) (2018).
 
-## Convergence of the DDA
+## Convergence of DDA
 
 Yurkin M.A., Maltsev V.P., and Hoekstra A.G. Convergence of the discrete dipole approximation. I. Theoretical analysis, [_J. Opt. Soc. Am. A_ **23**, 2578–2591](http://doi.org/10.1364/JOSAA.23.002578) (2006).
 

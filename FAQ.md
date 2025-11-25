@@ -67,11 +67,11 @@ The simplest is to specify your incident field by a beam file. This file can be 
 
 ## How to simulate light scattering by a particle embedded in a homogeneous non-absorbing medium?
 
-Just apply ADDA to an equivalent problem of a particle in vacuum with both wavelength and particle refractive index divided by the refractive index of the medium. Most of the calculated scattering quantities can then be used without modification. See section _Applicability of the DDA_ of the [manual](../blob/master/doc/manual.pdf) for details.
+Just apply ADDA to an equivalent problem of a particle in vacuum with both wavelength and particle refractive index divided by the refractive index of the medium. Most of the calculated scattering quantities can then be used without modification. See section _Applicability of DDA_ of the [manual](../blob/master/doc/manual.pdf) for details.
 
 ## How to calculate scattering by a particle near or inside the infinite plane-parallel plane substrate?
 
-Starting from v.1.3b4 ADDA can rigorously and efficiently handle particles near the plane homogeneous substrate. Possible approximate approaches for more complicated cases, like multi-layered substrates or particles crossing the substrate, are discussed in Section _Extensions of the DDA_ of the [manual](../blob/master/doc/manual.pdf). See also [remaining issues](../labels/surf).
+Starting from v.1.3b4 ADDA can rigorously and efficiently handle particles near the plane homogeneous substrate. Possible approximate approaches for more complicated cases, like multi-layered substrates or particles crossing the substrate, are discussed in Section _Extensions of DDA_ of the [manual](../blob/master/doc/manual.pdf). See also [remaining issues](../labels/surf).
 
 # Calculated quantities
 

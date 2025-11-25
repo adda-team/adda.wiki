@@ -1,4 +1,4 @@
-This tutorial is a slightly modified version of the one, carried out for participants of the DDA workshop in Bremen at 23.03.2007. It was based on the ADDA v.0.76, but we try to ensure that it applies to the current version. The tutorial is designed to be self-contained and we believe it is best enjoyed this way. However, feel free to refer to the [manual](../blob/master/doc/manual.pdf), if you are stuck. It is assumed that you [have compiled](CompilingADDA) the sequential version of ADDA or [have downloaded](../releases) Windows executables. Before starting please make sure that you have the following files in your working directory:
+This tutorial is a slightly modified version of the one, carried out for participants of the DDA workshop in Bremen at 23.03.2007. It was based on ADDA v.0.76, but we try to ensure that it applies to the current version. The tutorial is designed to be self-contained and we believe it is best enjoyed this way. However, feel free to refer to the [manual](../blob/master/doc/manual.pdf), if you are stuck. It is assumed that you [have compiled](CompilingADDA) the sequential version of ADDA or [have downloaded](../releases) Windows executables. Before starting please make sure that you have the following files in your working directory:
 ```
 adda or adda.exe
 alldir_params.dat
@@ -45,7 +45,7 @@ In the command lines of this tutorial it is assumed that [ADDA can be run](FAQ#h
     ```
     As expected, you get help, more specifically a list of all possible command line options. ADDA also informs you, how you can get more detailed help on any option .
 
-1. You are probably tired of spheres, since that is not what you want to use the DDA for. To see, which other shapes ADDA can handle, run:
+1. You are probably tired of spheres, since that is not what you want to use DDA for. To see, which other shapes ADDA can handle, run:
     ```
     adda -h shape
     ```

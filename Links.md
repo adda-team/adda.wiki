@@ -92,15 +92,15 @@ This list is limited to the codes, which can simulate particle of finite sizes. 
 * [DDEELS](https://perso.unamur.be/~lhenrard/ddeels/ddeels.php) – similar to the above (simulates EELS and CL), but independent of other codes. Lacks FFT acceleration, but can account for substrate through image approximation.
 * [VoxScatter](https://github.com/samuelpgroth/VoxScatter) – Matlab volume-integral-equation code. Can operate as standard DDA or as Method of Moments with evaluation of the double integrals of the Green's tensors. Employs 2D circulant preconditioning.
 * [MARIE](https://github.com/thanospol/MARIE) – Matlab volume-integral-equation code, specialized for magnetic resonance imaging. Contains GUI.
-* [pyGDM](https://pypi.org/project/pyGDM2), [torchGDM](https://pypi.org/project/torchgdm/) – Python/Fortran and Python/Torch (GPU accelerated) implementation of Green's dyadic method (equivalent to the DDA), uses matrix inversion instead of FFT and iterative solvers.
-* [PyDScat-GPU](https://github.com/croningp/NanoDiscovery/tree/main/Theory/PyDScat-GPU), [RD-DDA](https://github.com/croningp/RD-DDA) – Python implementation of the DDA, based on matrix inversion, and its extension to accelerate multiple simulations (for shapes different by only a single dipole) using rank-one decomposition.
-* [Topo-DDA](https://github.com/Raznov/Topo-DDA-forWin64) – Topological optimization using the DDA
-* [SGP-DDA](https://gitlab.com/MOGLI_BM/sgp-dda) – Multi-material optimization of particle composition based on the DDA and sequential global programming
+* [pyGDM](https://pypi.org/project/pyGDM2), [torchGDM](https://pypi.org/project/torchgdm/) – Python/Fortran and Python/Torch (GPU accelerated) implementation of Green's dyadic method (equivalent to DDA), uses matrix inversion instead of FFT and iterative solvers.
+* [PyDScat-GPU](https://github.com/croningp/NanoDiscovery/tree/main/Theory/PyDScat-GPU), [RD-DDA](https://github.com/croningp/RD-DDA) – Python implementation of DDA, based on matrix inversion, and its extension to accelerate multiple simulations (for shapes different by only a single dipole) using rank-one decomposition.
+* [Topo-DDA](https://github.com/Raznov/Topo-DDA-forWin64) – Topological optimization using DDA
+* [SGP-DDA](https://gitlab.com/MOGLI_BM/sgp-dda) – Multi-material optimization of particle composition based on DDA and sequential global programming
 * [block-DDA](https://github.com/nmoteki/block-DDA) – C++ DDA code, including block-iterative solution for multiple incident fields
 * [CoupledElectricMagneticDipoles.jl](https://github.com/augustinmuster/CoupledElectricMagneticDipoles.jl) – Julia implementation of DDA and CEMD, based on matrix inversion
-* [CPDDA](https://gitlab.com/dmcxu1/cpdda) - Python implementation of the DDA, including GPU acceleration (with CuPy)
-* [CORAL](https://github.com/mglodge/CORAL) - C implementation of the DDA (and other methods), including FCD polarizability and orientation averaging.
-* [preconDDA](https://github.com/Toastlovesjam/preconDDA) - Python implementation of the DDA, running on GPU (with CuPy and PyTorch) and including 3D circulant preconditioning.
+* [CPDDA](https://gitlab.com/dmcxu1/cpdda) - Python implementation of DDA, including GPU acceleration (with CuPy)
+* [CORAL](https://github.com/mglodge/CORAL) - C implementation of DDA (and other methods), including FCD polarizability and orientation averaging.
+* [preconDDA](https://github.com/Toastlovesjam/preconDDA) - Python implementation of DDA, running on GPU (with CuPy and PyTorch) and including 3D circulant preconditioning.
 
 See also
 

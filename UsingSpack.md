@@ -31,7 +31,7 @@ This page outlines the steps for setting up and installing ADDa using Spack, inc
     ```
 
 5. **Create the ADDA Package:**
-    Create the ADDa package from the GitHub repository:
+    Create the ADDA package from the GitHub repository:
     ```bash
     spack create --name adda https://github.com/adda-team/adda/archive/refs/heads/master.zip
     ```
