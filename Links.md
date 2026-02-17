@@ -13,6 +13,8 @@ A variety of links to different application examples of ADDA and to related code
 
 # Codes that use ADDA
 
+Here we do not list wrappers that are supplied in [examples/](../blob/master/examples/) folder.
+
 * [HoloPy](https://github.com/manoharan-lab/holopy) can be used as a Python wrapper for ADDA ([tutorial](https://holopy.readthedocs.io/en/latest/tutorial/dda_tutorial.html)).
 * [R wrapper for ADDA](https://github.com/baptiste/adda/wiki/wrapper_primer).
 * [plasmon_adda](https://github.com/aquilesC/plasmon_adda) - Python wrapper to calculate spectra of nanoparticles ([tutorial](https://github.com/aquilesC/plasmon_adda/blob/main/docs/tutorial.md)).
