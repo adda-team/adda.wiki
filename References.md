@@ -9,6 +9,7 @@ Development of ADDA is mostly performed in the framework of scientific projects.
   * [Different implemented DDA formulations](#different-implemented-dda-formulations)
     + [Filtered coupled dipoles (FCD)](#filtered-coupled-dipoles-fcd)
     + [Integration of Green's tensor (IGT)](#integration-of-greens-tensor-igt)
+    + [Lattice-dispersion relation (LDR)](#lattice-dispersion-relation-ldr)
   * [Particles much larger than the wavelength](#particles-much-larger-than-the-wavelength)
   * [Gold nanoparticles](#gold-nanoparticles)
   * [Surface mode](#surface-mode)
@@ -60,7 +61,8 @@ Yurkin M.A. and Hoekstra A.G. The discrete-dipole-approximation code ADDA: capab
 
 ## OpenCL (GPU-accelerated) version
 
-Huntemann M., Heygster G., and Hong G. Discrete dipole approximation simulations on GPUs using OpenCL – Application on cloud ice particles, [_J. Comput. Sci._ **2**, 262–271](http://doi.org/10.1016/j.jocs.2011.05.011) (2011).
+* Huntemann M., Heygster G., and Hong G. Discrete dipole approximation simulations on GPUs using OpenCL – Application on cloud ice particles, [_J. Comput. Sci._ **2**, 262–271](http://doi.org/10.1016/j.jocs.2011.05.011) (2011).
+* Argentin C., Chaumet P.C., Gross M., and Yurkin M.A. Floating-point–consistent cross-verification framework for reproducible and interoperable DDA solvers with fair benchmarking, [_Comput. Phys. Commun._ **325**, 110172](http://doi.org/10.1016/j.cpc.2026.110172) (2026).
 
 ## Sparse (non-FFT) mode
 
@@ -77,6 +79,11 @@ Leinonen J., Moisseev D., and Nousiainen T. Linking snowflake microstructure to 
 
 * Chaumet P.C., Sentenac A., and Rahmani A. Coupled dipole method for scatterers with large permittivity, [_Phys. Rev. E_ **70**, 036606](http://doi.org/10.1103/PhysRevE.70.036606) (2004).
 * Smunev D.A., Chaumet P.C., and Yurkin M.A. Rectangular dipoles in the discrete dipole approximation, [_J. Quant. Spectrosc. Radiat. Transfer_ **156**, 67–79](http://doi.org/10.1016/j.jqsrt.2015.01.019) (2015).
+
+### Lattice-dispersion relation (LDR)
+
+* Draine B.T. and Goodman J.J. Beyond Clausius–Mossotti: wave propagation on a polarizable point lattice and the discrete dipole approximation, [_Astrophys. J._ **405**, 685–697](http://doi.org/10.1086/172396) (1993).
+* Argentin C., Chaumet P.C., Gross M., and Yurkin M.A. Floating-point–consistent cross-verification framework for reproducible and interoperable DDA solvers with fair benchmarking, [_Comput. Phys. Commun._ **325**, 110172](http://doi.org/10.1016/j.cpc.2026.110172) (2026).
 
 ## Particles much larger than the wavelength
 
@@ -184,7 +191,8 @@ Kichigin A.A. and Yurkin M.A. Simulating electron energy-loss spectroscopy and c
 
 ### with other DDA codes
 
-Penttila A., Zubko E., Lumme K., Muinonen K., Yurkin M.A., Draine B.T., Rahola J., Hoekstra A.G., and Shkuratov Y. Comparison between discrete dipole implementations and exact techniques, [_J. Quant. Spectrosc. Radiat. Transfer_ **106**, 417–436](http://doi.org/10.1016/j.jqsrt.2007.01.026) (2007).
+* Penttila A., Zubko E., Lumme K., Muinonen K., Yurkin M.A., Draine B.T., Rahola J., Hoekstra A.G., and Shkuratov Y. Comparison between discrete dipole implementations and exact techniques, [_J. Quant. Spectrosc. Radiat. Transfer_ **106**, 417–436](http://doi.org/10.1016/j.jqsrt.2007.01.026) (2007).
+* Argentin C., Chaumet P.C., Gross M., and Yurkin M.A. Floating-point–consistent cross-verification framework for reproducible and interoperable DDA solvers with fair benchmarking, [_Comput. Phys. Commun._ **325**, 110172](http://doi.org/10.1016/j.cpc.2026.110172) (2026).
 
 ### with other light-scattering methods
 
@@ -213,7 +221,8 @@ Schuh R. Arbitrary particle shape modeling in DDSCAT and validation of simulatio
 
 ## Review of the DDA theory
 
-Yurkin M.A. and Hoekstra A.G. The discrete dipole approximation: an overview and recent developments, [_J. Quant. Spectrosc. Radiat. Transfer_ **106**, 558–589](http://doi.org/10.1016/j.jqsrt.2007.01.034) (2007).
+* Yurkin M.A. and Hoekstra A.G. The discrete dipole approximation: an overview and recent developments, [_J. Quant. Spectrosc. Radiat. Transfer_ **106**, 558–589](http://doi.org/10.1016/j.jqsrt.2007.01.034) (2007).
+* Yurkin M.A. Discrete dipole approximation, _Light, Plasmonics and Particles_, eds. Menguc M.P. and Francoeur M., Elsevier, Amsterdam, [pp. 167–198](http://doi.org/10.1016/B978-0-323-99901-4.00020-2) (2023).
 
 ## Underlying volume-integral equation
 
