@@ -11,7 +11,7 @@ Development of ADDA is mostly performed in the framework of scientific projects.
     + [Integration of Green's tensor (IGT)](#integration-of-greens-tensor-igt)
     + [Lattice-dispersion relation (LDR)](#lattice-dispersion-relation-ldr)
   * [Particles much larger than the wavelength](#particles-much-larger-than-the-wavelength)
-  * [Gold nanoparticles](#gold-nanoparticles)
+  * [Metallic nanoparticles](#metallic-nanoparticles)
   * [Surface mode](#surface-mode)
   * [Rectangular dipoles (cuboid voxels)](#rectangular-dipoles-cuboid-voxels)
   * [WKB approximation as initial guess](#wkb-approximation-as-initial-guess)
@@ -89,9 +89,11 @@ Leinonen J., Moisseev D., and Nousiainen T. Linking snowflake microstructure to 
 
 Yurkin M.A., Maltsev V.P., and Hoekstra A.G. The discrete dipole approximation for simulation of light scattering by particles much larger than the wavelength, [_J. Quant. Spectrosc. Radiat. Transfer_ **106**, 546–557](http://doi.org/10.1016/j.jqsrt.2007.01.033) (2007).
 
-## Gold nanoparticles
+## Metallic nanoparticles
 
-Yurkin M.A., de Kanter D., and Hoekstra A.G. Accuracy of the discrete dipole approximation for simulation of optical properties of gold nanoparticles, [_J. Nanophoton._ **4**, 041585](http://doi.org/10.1117/1.3335329) (2010).
+* Yurkin M.A., de Kanter D., and Hoekstra A.G. Accuracy of the discrete dipole approximation for simulation of optical properties of gold nanoparticles, [_J. Nanophoton._ **4**, 041585](http://doi.org/10.1117/1.3335329) (2010).
+* Makarenko A.O., Yurkin M.A., Shcherbakov A.A., and Lapine M. Electromagnetics of deeply subwavelength metamaterial particles, [_Phys. Rev. B_ **113**, 195153](http://doi.org/10.1103/5tkn-vst4) (2026).
+
 
 ## Surface mode
 
@@ -134,7 +136,8 @@ Tyynelä J., Nousiainen T., Göke S., and Muinonen K. Modeling C-band single sca
 
 ### Cube (box)
 
-Yurkin M.A. and Kahnert M. Light scattering by a cube: accuracy limits of the discrete dipole approximation and the T-matrix method, [_J. Quant. Spectrosc. Radiat. Transfer_ **123**, 176–183](http://doi.org/10.1016/j.jqsrt.2012.10.001) (2013).
+* Yurkin M.A. and Kahnert M. Light scattering by a cube: accuracy limits of the discrete dipole approximation and the T-matrix method, [_J. Quant. Spectrosc. Radiat. Transfer_ **123**, 176–183](http://doi.org/10.1016/j.jqsrt.2012.10.001) (2013).
+* Makarenko A.O., Yurkin M.A., Shcherbakov A.A., and Lapine M. Electromagnetics of deeply subwavelength metamaterial particles, [_Phys. Rev. B_ **113**, 195153](http://doi.org/10.1103/5tkn-vst4) (2026).
 
 ### Egg
 
