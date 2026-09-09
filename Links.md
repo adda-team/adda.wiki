@@ -25,6 +25,7 @@ Here we do not list wrappers that are supplied in [examples/](../blob/master/exa
 * [C99 code](https://github.com/Kifye/Polarization) to calculates polarization of light scattered by dust particles in magnetic field using ADDA.
 * [Python code](https://github.com/Danil169/Applying-ADDA-to-NFRHT) to calculate near-field radiative heat transfer between two particles using ADDA (proof of principle).
 * [pyADDA-spectrum](https://github.com/JKoenig-spec/pyADDA-spectrum) - Python wrapper to calculate the spectra of granulated particles.
+* [patch of ADDA](https://github.com/hazraatrayee/Beyond-Shell-Growth-Temporal-Evolution-of-the-Au-Ag-core-shell) to simulate spectra of Au@Ag core@shell nanoparticles.
 
 # Tools that operate with ADDA input/output
 
