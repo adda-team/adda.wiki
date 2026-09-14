@@ -59,7 +59,7 @@ Here we do not list tools/workflows that are supplied in [misc/](../blob/master/
   * `coherent_incoherent` from [ADDA geometry tools](https://bitbucket.org/planetarysystemresearch/adda-geometry-tools) calculates average and difference from average for internal fields from several ADDA runs.
   * [T-DDA](http://faculty.washington.edu/masiello/codes/t-dda/) – a code to compute the steady-state temperature distribution for a set of nanoparticles in a host medium. It starts from distributed absorption (heat) rates that can be computed by any standard DDA code, including ADDA. Those absorption rates are related to internal fields, but the specific input file format is not specified.
 
-# Branches/forks of ADDA
+# Branches/forks/ports of ADDA
 
 The following are works in progress with varying degree of completeness. Use them at your own risk and refer to corresponding developers for further information. Due to the nature of project-driven scientific software, some of them stay dormant for years, but we still hope to merge them into the `master` repository someday.
 
@@ -76,6 +76,7 @@ The following are works in progress with varying degree of completeness. Use the
 * Multi-layered substrate (currently, two-layered in image approximation) - [fork](https://github.com/palatni/adda/tree/multi-surface), [#312](../issues/312), [#235](../issues/235).
 * Bessel beams through angular-spectrum decomposition (compatible with the surface mode), [fork](https://github.com/stefaniagl/adda/tree/besselASD), [#339](../issues/339).
 * Gaussian beams through angular-spectrum decomposition (compatible with the surface mode), [fork](https://github.com/stefaniagl/adda/tree/gaussianASD), [#339](../issues/339).
+* CUDA support, including single-precision, optimized memory handling, and a few new iterative solvers, [port](https://github.com/michelgross34/adda-cuda).
 
 # Other related (DDA) codes
 
