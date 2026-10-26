@@ -71,7 +71,7 @@ The following are works in progress with varying degree of completeness. Use the
 * NetCDF support and front-end – described in [report](https://www.archer.ac.uk/community/eCSE/eCSE07-12/eCSE_Final_Report.pdf), partly reflected at the [fork](https://github.com/cirrusUH/adda).
 * Optimized calculation of Sommerfeld integrals (makes it negligibly fast for most problems) – [fork](https://github.com/anna-ae/adda), [#176](../issues/176).
 * Support for complex refractive index of host (outer) medium and/or complex frequency – [fork](https://github.com/Sunmosk/adda-complex_freq), [#91](../issues/91), [#219](../issues/219).
-* Efficient simulations for many refractive indices at once – [fork](https://github.com/inzhevatkin/adda/tree/Shifted_CG), [#121](../issues/121).
+* Efficient simulations for many refractive indices at once – [fork](https://github.com/Argencle/adda/tree/feature/shifted-cg-v2), [#121](../issues/121).
 * Efficient simulations for many incident fields/orientations at once – [fork](https://github.com/inzhevatkin/adda/tree/Bicg_block), [#54](../issues/54).
 * Multi-layered substrate (currently, two-layered in image approximation) - [fork](https://github.com/palatni/adda/tree/multi-surface), [#312](../issues/312), [#235](../issues/235).
 * Bessel beams through angular-spectrum decomposition (compatible with the surface mode), [fork](https://github.com/stefaniagl/adda/tree/besselASD), [#339](../issues/339).
